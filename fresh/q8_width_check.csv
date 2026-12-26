@@ -1,0 +1,5 @@
+a,b,n,text,first,parsed,term,before,after,fixed,spoiled,old_text,both_text_diff
+clean0,inverse0,54,0,0,0,0,45,45,0,0,22,0
+clean1,inverse1,54,0,0,0,0,45,45,0,0,22,0
+clean0,clean1,54,20,0,0,0,45,45,0,0,22,19
+inverse0,inverse1,54,20,0,0,0,45,45,0,0,22,19

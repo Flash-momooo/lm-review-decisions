@@ -1,0 +1,120 @@
+{
+  "assignments": [
+    {
+      "actual_a": "4",
+      "actual_b": "0",
+      "base_price": "96",
+      "batch": "0",
+      "cell": "1",
+      "g": "0",
+      "h": "1",
+      "i": "1",
+      "lower_a": "0",
+      "lower_b": "4",
+      "outcomes": "00001",
+      "paid_a": "0",
+      "paid_b": "0",
+      "price": "0 107 121 126 179",
+      "stratum": "budget",
+      "upper_a": "4",
+      "upper_b": "0"
+    },
+    {
+      "actual_a": "0",
+      "actual_b": "0",
+      "base_price": "96",
+      "batch": "0",
+      "cell": "1",
+      "g": "1",
+      "h": "1",
+      "i": "6",
+      "lower_a": "4",
+      "lower_b": "0",
+      "outcomes": "00000",
+      "paid_a": "0",
+      "paid_b": "0",
+      "price": "0 107 121 126 179",
+      "stratum": "budget",
+      "upper_a": "0",
+      "upper_b": "4"
+    },
+    {
+      "actual_a": "0",
+      "actual_b": "4",
+      "base_price": "96",
+      "batch": "0",
+      "cell": "1",
+      "g": "4",
+      "h": "1",
+      "i": "21",
+      "lower_a": "0",
+      "lower_b": "4",
+      "outcomes": "00001",
+      "paid_a": "0",
+      "paid_b": "0",
+      "price": "0 107 121 126 179",
+      "stratum": "budget",
+      "upper_a": "4",
+      "upper_b": "0"
+    },
+    {
+      "actual_a": "4",
+      "actual_b": "4",
+      "base_price": "96",
+      "batch": "0",
+      "cell": "1",
+      "g": "6",
+      "h": "1",
+      "i": "31",
+      "lower_a": "4",
+      "lower_b": "0",
+      "outcomes": "01001",
+      "paid_a": "0",
+      "paid_b": "0",
+      "price": "0 107 121 126 179",
+      "stratum": "budget",
+      "upper_a": "0",
+      "upper_b": "4"
+    }
+  ],
+  "group": {
+    "base_price": "96",
+    "batch": "0",
+    "bounds": {
+      "a": [
+        [
+          2,
+          0,
+          0,
+          0,
+          2
+        ],
+        1,
+        2
+      ],
+      "b": [
+        [
+          2,
+          0,
+          0,
+          0,
+          2
+        ],
+        1,
+        2
+      ]
+    },
+    "cell": 1,
+    "comparison": "optional_role_direct",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "00000": 1,
+      "00001": 2,
+      "01001": 1
+    },
+    "paid_a": "0",
+    "paid_b": "0",
+    "prices": "0 107 121 126 179"
+  }
+}

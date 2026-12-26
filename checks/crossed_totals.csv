@@ -1,0 +1,9 @@
+model,menu,endpoint,coarse,oracle,conflict,gain,tie,uniform,path,confidence,initial,offvalid,onvalid,risk,success,both_valid_wrong
+g9,full,original,276,339,63,63,32,261.0,336,264,178,178,179,88,-16,0
+g9,full,marker,284,355,71,71,24,271.5,354,271,189,178,179,96,-13,0
+g9,auto,original,270,357,87,87,9,268.0,357,269,178,178,179,88,0,0
+g9,auto,marker,281,374,93,93,3,279.5,374,278,189,178,179,96,0,0
+q8,full,original,262,315,52,53,44,248.5,315,246,179,179,179,90,-21,0
+q8,full,marker,262,315,52,53,44,248.5,315,246,179,179,179,90,-21,0
+q8,auto,original,274,360,86,86,10,270.5,360,270,179,179,179,90,0,0
+q8,auto,marker,274,360,86,86,10,270.5,360,270,179,179,179,90,0,0

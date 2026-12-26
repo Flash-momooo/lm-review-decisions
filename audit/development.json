@@ -1,0 +1,132 @@
+{
+  "g9": {
+    "confidence": {
+      "correct": 189,
+      "cost": 52476,
+      "paid": 0,
+      "repair": 139,
+      "spoil": 0
+    },
+    "fixedfull": {
+      "correct": 186,
+      "cost": 52638,
+      "paid": 0,
+      "repair": 136,
+      "spoil": 0
+    },
+    "free_common": {
+      "correct": 222,
+      "cost": 52720,
+      "paid": 0,
+      "repair": 172,
+      "spoil": 0
+    },
+    "free_direct": {
+      "correct": 201,
+      "cost": 52835,
+      "paid": 0,
+      "repair": 152,
+      "spoil": 1
+    },
+    "keep": {
+      "correct": 50,
+      "cost": 21200,
+      "paid": 0,
+      "repair": 0,
+      "spoil": 0
+    },
+    "optional_random_common": {
+      "correct": 199,
+      "cost": 52813,
+      "paid": 48,
+      "repair": 149,
+      "spoil": 0
+    },
+    "optional_role_common": {
+      "correct": 199,
+      "cost": 52813,
+      "paid": 48,
+      "repair": 149,
+      "spoil": 0
+    },
+    "optional_role_common_passive": {
+      "correct": 199,
+      "cost": 52813,
+      "paid": 48,
+      "repair": 149,
+      "spoil": 0
+    },
+    "optional_role_direct": {
+      "correct": 182,
+      "cost": 52797,
+      "paid": 48,
+      "repair": 133,
+      "spoil": 1
+    }
+  },
+  "q8": {
+    "confidence": {
+      "correct": 149,
+      "cost": 52877,
+      "paid": 0,
+      "repair": 102,
+      "spoil": 2
+    },
+    "fixedfull": {
+      "correct": 141,
+      "cost": 52534,
+      "paid": 0,
+      "repair": 94,
+      "spoil": 2
+    },
+    "free_common": {
+      "correct": 166,
+      "cost": 52877,
+      "paid": 0,
+      "repair": 119,
+      "spoil": 2
+    },
+    "free_direct": {
+      "correct": 163,
+      "cost": 52793,
+      "paid": 0,
+      "repair": 116,
+      "spoil": 2
+    },
+    "keep": {
+      "correct": 49,
+      "cost": 21200,
+      "paid": 0,
+      "repair": 0,
+      "spoil": 0
+    },
+    "optional_random_common": {
+      "correct": 154,
+      "cost": 52864,
+      "paid": 48,
+      "repair": 107,
+      "spoil": 2
+    },
+    "optional_role_common": {
+      "correct": 153,
+      "cost": 52882,
+      "paid": 48,
+      "repair": 106,
+      "spoil": 2
+    },
+    "optional_role_common_passive": {
+      "correct": 155,
+      "cost": 52860,
+      "paid": 48,
+      "repair": 108,
+      "spoil": 2
+    },
+    "optional_role_direct": {
+      "correct": 148,
+      "cost": 52832,
+      "paid": 48,
+      "repair": 101,
+      "spoil": 2
+    }
+  }
+}

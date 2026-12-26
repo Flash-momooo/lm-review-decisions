@@ -1,0 +1,16 @@
+{
+  "files": {
+    "DESIGN.md": "dee37a3789a86dfa7d96a60b59bbc77b8bcb0ac5c666ee26ab4dde66805b0dce",
+    "protocol.json": "b1edb33d4353f52dd9a851fb415c6cdd0a85c584a8b2165dafc0f87025ae4c6c",
+    "old25.json": "768a5951d30761f78a276cb0c671cdb3ed386aaac297a618af2637dd712eae54",
+    "old26.json": "c8205452865cabd2ed37b13b29c5916744612aee5b206b166ddfbce79e70e94c",
+    "pilot.py": "3c06eb5c3aed179121254afd9937c29585088154cbe63dfd481ac901eae18f0f",
+    "dev.json": "5935bd799952ef122d2840e21238f0e4dc87b18a0f791591d1a3b71af184728f",
+    "score.py": "16aa48adb85c133aec184c5a3cc8a8336f78c16a07e58d8a45fcdd4d885af25d",
+    "tables.py": "909b51d88ff1586a20a1c48f279c10f1ccc20dfa656d44eb980eddf4bf341062",
+    "engine.py": "a0292f32d308d7c3c9c01b8561ce020c2e010e0d2dcccca49f27e1452753b5c7",
+    "collect27.py": "79b53174b1a84af8365fb78aa33eac4f72a821257054594dfab575e92fbb798a",
+    "preflight.py": "09b71e2eca0dbafe378c3f796786513aaefb69c3f505d14892bb4df07601738c"
+  },
+  "utc": "2026-12-23T16:21:33.058994+00:00"
+}

@@ -1,0 +1,50 @@
+{
+  "n_mappings": 96,
+  "n_queries": 192,
+  "n_templates": 24,
+  "n_triples": 287,
+  "orders": {
+    "0": 48,
+    "1": 48
+  },
+  "overlap": {
+    "dev": {
+      "mappings": 0,
+      "texts": 0,
+      "triples": 0
+    },
+    "old25": {
+      "mappings": 0,
+      "texts": 0,
+      "triples": 5
+    },
+    "old26": {
+      "mappings": 0,
+      "texts": 0,
+      "triples": 8
+    },
+    "stress": {
+      "mappings": 0,
+      "texts": 0,
+      "triples": 0
+    },
+    "test": {
+      "mappings": 0,
+      "texts": 0,
+      "triples": 0
+    },
+    "train": {
+      "mappings": 0,
+      "texts": 0,
+      "triples": 0
+    }
+  },
+  "rows": {
+    "4": 48,
+    "5": 48
+  },
+  "vocabularies": {
+    "0": 48,
+    "1": 48
+  }
+}

@@ -1,0 +1,10089 @@
+{
+  "summary": {
+    "old25.json": {
+      "n": 48,
+      "texts_seen": 0,
+      "maps_seen": 0,
+      "alphabet": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "J",
+        "K",
+        "L",
+        "M",
+        "N",
+        "P",
+        "Q",
+        "R",
+        "S",
+        "T",
+        "U",
+        "V",
+        "W",
+        "X",
+        "Y",
+        "Z"
+      ],
+      "num_triples": 209,
+      "digest": "7cd38f45b0d261bf05a1275dfc026f3f2c5ca41cf9477f12f5e7806bb72146b5"
+    },
+    "old26.json": {
+      "n": 48,
+      "texts_seen": 0,
+      "maps_seen": 0,
+      "alphabet": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "J",
+        "K",
+        "L",
+        "M",
+        "N",
+        "P",
+        "Q",
+        "R",
+        "S",
+        "T",
+        "U",
+        "V",
+        "W",
+        "X",
+        "Y",
+        "Z"
+      ],
+      "num_triples": 214,
+      "digest": "82d843e1756428e0c2c51a1f67e83d3a56c6d8d2fb05a428d879acea9ad5da7f"
+    },
+    "train": {
+      "n": 80,
+      "texts_seen": 0,
+      "maps_seen": 0,
+      "alphabet": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "num_triples": 276,
+      "digest": "f3f8e3809d96b0ddb3de71e187a75082a5065750f8659dbab2ad749365190afe"
+    },
+    "dev": {
+      "n": 48,
+      "texts_seen": 0,
+      "maps_seen": 0,
+      "alphabet": [
+        "I",
+        "J",
+        "K",
+        "L",
+        "M",
+        "N",
+        "O"
+      ],
+      "num_triples": 168,
+      "digest": "ab89f2f95524abbdfa60b84221f32803913668baa1df0c5b16a1679a05b13498"
+    },
+    "test": {
+      "n": 512,
+      "texts_seen": 0,
+      "maps_seen": 0,
+      "alphabet": [
+        "P",
+        "Q",
+        "R",
+        "S",
+        "T",
+        "U",
+        "V"
+      ],
+      "num_triples": 440,
+      "digest": "69df2968c352ef8224b8216d00c0f911c76deaf0795333f82dd2df8ca6d56920"
+    },
+    "stress": {
+      "n": 64,
+      "texts_seen": 0,
+      "maps_seen": 0,
+      "alphabet": [
+        "A",
+        "B",
+        "C",
+        "W",
+        "X",
+        "Y",
+        "Z"
+      ],
+      "num_triples": 209,
+      "digest": "b38262039b6c1ced9cc4418aae570be4cda07f3d1485d28c254409b522c293e0"
+    }
+  },
+  "rows": [
+    {
+      "split": "stress",
+      "g": 0,
+      "batch": 0,
+      "n": 5,
+      "domain": 0,
+      "reverse": 0,
+      "text": "Check the two linked tables. Identify the digit associated with item Z. Respond with a single digit.\nitem to folder:\nC : b\nA : w\nY : z\nZ : a\nW : y\nfolder to digit:\na : 9\nz : 8\nw : 1\ny : 4\nb : 5\n",
+      "cols": [
+        [
+          "C",
+          "A",
+          "Y",
+          "Z",
+          "W"
+        ],
+        [
+          "b",
+          "w",
+          "z",
+          "a",
+          "y"
+        ],
+        [
+          "9",
+          "8",
+          "1",
+          "4",
+          "5"
+        ]
+      ],
+      "offsets": [
+        [
+          117,
+          123,
+          129,
+          135,
+          141
+        ],
+        [
+          121,
+          127,
+          133,
+          139,
+          145
+        ],
+        [
+          168,
+          174,
+          180,
+          186,
+          192
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on item Z. Ignore the other items.",
+        "\nRecheck these assignments: C : b, A : w, Y : z, Z : a, W : y",
+        "\nRecheck these digits: a : 9, z : 8, w : 1, y : 4, b : 5",
+        "\nRead all entries again:\nCheck the two linked tables. Identify the digit associated with item Z. Respond with a single digit.\nitem to folder:\nC : b\nA : w\nY : z\nZ : a\nW : y\nfolder to digit:\na : 9\nz : 8\nw : 1\ny : 4\nb : 5\n"
+      ],
+      "tail": "\nIdentify the digit associated with item Z. Answer:",
+      "query": "Z",
+      "scan": [
+        [
+          4,
+          1,
+          0,
+          3,
+          2
+        ],
+        [
+          1,
+          0,
+          4,
+          2,
+          3
+        ],
+        [
+          4,
+          0,
+          2,
+          1,
+          3
+        ]
+      ],
+      "fallback": [
+        1,
+        3,
+        0,
+        2,
+        4
+      ],
+      "target": [
+        3,
+        3,
+        0
+      ],
+      "goal": "9",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            3,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            1,
+            2,
+            3
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "A",
+          "w",
+          "1"
+        ],
+        [
+          "C",
+          "b",
+          "5"
+        ],
+        [
+          "W",
+          "y",
+          "4"
+        ],
+        [
+          "Y",
+          "z",
+          "8"
+        ],
+        [
+          "Z",
+          "a",
+          "9"
+        ]
+      ]
+    },
+    {
+      "split": "stress",
+      "g": 1,
+      "batch": 0,
+      "n": 4,
+      "domain": 0,
+      "reverse": 0,
+      "text": "Check the two linked tables. Identify the digit associated with item B. Respond with a single digit.\nitem to folder:\nA : c\nC : z\nY : w\nB : x\nfolder to digit:\nw : 6\nc : 8\nx : 1\nz : 5\n",
+      "cols": [
+        [
+          "A",
+          "C",
+          "Y",
+          "B"
+        ],
+        [
+          "c",
+          "z",
+          "w",
+          "x"
+        ],
+        [
+          "6",
+          "8",
+          "1",
+          "5"
+        ]
+      ],
+      "offsets": [
+        [
+          117,
+          123,
+          129,
+          135
+        ],
+        [
+          121,
+          127,
+          133,
+          139
+        ],
+        [
+          162,
+          168,
+          174,
+          180
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on item B. Ignore the other items.",
+        "\nRecheck these assignments: A : c, C : z, Y : w, B : x",
+        "\nRecheck these digits: w : 6, c : 8, x : 1, z : 5",
+        "\nRead all entries again:\nCheck the two linked tables. Identify the digit associated with item B. Respond with a single digit.\nitem to folder:\nA : c\nC : z\nY : w\nB : x\nfolder to digit:\nw : 6\nc : 8\nx : 1\nz : 5\n"
+      ],
+      "tail": "\nIdentify the digit associated with item B. Answer:",
+      "query": "B",
+      "scan": [
+        [
+          3,
+          0,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          3,
+          2,
+          0
+        ]
+      ],
+      "fallback": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "target": [
+        3,
+        3,
+        2
+      ],
+      "goal": "1",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            2,
+            1,
+            2
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "A",
+          "c",
+          "8"
+        ],
+        [
+          "B",
+          "x",
+          "1"
+        ],
+        [
+          "C",
+          "z",
+          "5"
+        ],
+        [
+          "Y",
+          "w",
+          "6"
+        ]
+      ]
+    },
+    {
+      "split": "stress",
+      "g": 2,
+      "batch": 0,
+      "n": 4,
+      "domain": 1,
+      "reverse": 1,
+      "text": "Check the two linked tables. Identify the digit associated with ticket A. Respond with a single digit.\ndesk to digit:\nz : 8\nw : 7\nx : 9\nc : 1\nticket to desk:\nC : z\nA : w\nW : x\nZ : c\n",
+      "cols": [
+        [
+          "C",
+          "A",
+          "W",
+          "Z"
+        ],
+        [
+          "z",
+          "w",
+          "x",
+          "c"
+        ],
+        [
+          "8",
+          "7",
+          "9",
+          "1"
+        ]
+      ],
+      "offsets": [
+        [
+          158,
+          164,
+          170,
+          176
+        ],
+        [
+          162,
+          168,
+          174,
+          180
+        ],
+        [
+          122,
+          128,
+          134,
+          140
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on ticket A. Ignore the other tickets.",
+        "\nRecheck these assignments: C : z, A : w, W : x, Z : c",
+        "\nRecheck these digits: z : 8, w : 7, x : 9, c : 1",
+        "\nRead all entries again:\nCheck the two linked tables. Identify the digit associated with ticket A. Respond with a single digit.\ndesk to digit:\nz : 8\nw : 7\nx : 9\nc : 1\nticket to desk:\nC : z\nA : w\nW : x\nZ : c\n"
+      ],
+      "tail": "\nIdentify the digit associated with ticket A. Answer:",
+      "query": "A",
+      "scan": [
+        [
+          2,
+          0,
+          3,
+          1
+        ],
+        [
+          0,
+          1,
+          3,
+          2
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "fallback": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "target": [
+        1,
+        1,
+        1
+      ],
+      "goal": "7",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            3
+          ],
+          [
+            2,
+            0,
+            1
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "A",
+          "w",
+          "7"
+        ],
+        [
+          "C",
+          "z",
+          "8"
+        ],
+        [
+          "W",
+          "x",
+          "9"
+        ],
+        [
+          "Z",
+          "c",
+          "1"
+        ]
+      ]
+    },
+    {
+      "split": "stress",
+      "g": 3,
+      "batch": 0,
+      "n": 5,
+      "domain": 1,
+      "reverse": 0,
+      "text": "Check the two linked tables. Identify the digit associated with ticket C. Respond with a single digit.\nticket to desk:\nW : c\nZ : w\nC : y\nB : z\nX : b\ndesk to digit:\nz : 5\ny : 7\nc : 9\nb : 4\nw : 6\n",
+      "cols": [
+        [
+          "W",
+          "Z",
+          "C",
+          "B",
+          "X"
+        ],
+        [
+          "c",
+          "w",
+          "y",
+          "z",
+          "b"
+        ],
+        [
+          "5",
+          "7",
+          "9",
+          "4",
+          "6"
+        ]
+      ],
+      "offsets": [
+        [
+          119,
+          125,
+          131,
+          137,
+          143
+        ],
+        [
+          123,
+          129,
+          135,
+          141,
+          147
+        ],
+        [
+          168,
+          174,
+          180,
+          186,
+          192
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on ticket C. Ignore the other tickets.",
+        "\nRecheck these assignments: W : c, Z : w, C : y, B : z, X : b",
+        "\nRecheck these digits: z : 5, y : 7, c : 9, b : 4, w : 6",
+        "\nRead all entries again:\nCheck the two linked tables. Identify the digit associated with ticket C. Respond with a single digit.\nticket to desk:\nW : c\nZ : w\nC : y\nB : z\nX : b\ndesk to digit:\nz : 5\ny : 7\nc : 9\nb : 4\nw : 6\n"
+      ],
+      "tail": "\nIdentify the digit associated with ticket C. Answer:",
+      "query": "C",
+      "scan": [
+        [
+          0,
+          1,
+          4,
+          2,
+          3
+        ],
+        [
+          1,
+          3,
+          4,
+          2,
+          0
+        ],
+        [
+          1,
+          2,
+          3,
+          0,
+          4
+        ]
+      ],
+      "fallback": [
+        0,
+        4,
+        3,
+        1,
+        2
+      ],
+      "target": [
+        2,
+        2,
+        1
+      ],
+      "goal": "7",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            1,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            1,
+            2,
+            3
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "B",
+          "z",
+          "5"
+        ],
+        [
+          "C",
+          "y",
+          "7"
+        ],
+        [
+          "W",
+          "c",
+          "9"
+        ],
+        [
+          "X",
+          "b",
+          "4"
+        ],
+        [
+          "Z",
+          "w",
+          "6"
+        ]
+      ]
+    },
+    {
+      "split": "stress",
+      "g": 4,
+      "batch": 0,
+      "n": 4,
+      "domain": 1,
+      "reverse": 0,
+      "text": "Check the two linked tables. Identify the digit associated with ticket A. Respond with a single digit.\nticket to desk:\nA : z\nW : y\nB : w\nY : c\ndesk to digit:\nw : 8\nz : 7\ny : 4\nc : 3\n",
+      "cols": [
+        [
+          "A",
+          "W",
+          "B",
+          "Y"
+        ],
+        [
+          "z",
+          "y",
+          "w",
+          "c"
+        ],
+        [
+          "8",
+          "7",
+          "4",
+          "3"
+        ]
+      ],
+      "offsets": [
+        [
+          119,
+          125,
+          131,
+          137
+        ],
+        [
+          123,
+          129,
+          135,
+          141
+        ],
+        [
+          162,
+          168,
+          174,
+          180
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on ticket A. Ignore the other tickets.",
+        "\nRecheck these assignments: A : z, W : y, B : w, Y : c",
+        "\nRecheck these digits: w : 8, z : 7, y : 4, c : 3",
+        "\nRead all entries again:\nCheck the two linked tables. Identify the digit associated with ticket A. Respond with a single digit.\nticket to desk:\nA : z\nW : y\nB : w\nY : c\ndesk to digit:\nw : 8\nz : 7\ny : 4\nc : 3\n"
+      ],
+      "tail": "\nIdentify the digit associated with ticket A. Answer:",
+      "query": "A",
+      "scan": [
+        [
+          2,
+          1,
+          3,
+          0
+        ],
+        [
+          3,
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          2,
+          1,
+          3
+        ]
+      ],
+      "fallback": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "target": [
+        0,
+        0,
+        1
+      ],
+      "goal": "7",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            2,
+            1,
+            2
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "A",
+          "z",
+          "7"
+        ],
+        [
+          "B",
+          "w",
+          "8"
+        ],
+        [
+          "W",
+          "y",
+          "4"
+        ],
+        [
+          "Y",
+          "c",
+          "3"
+        ]
+      ]
+    },
+    {
+      "split": "stress",
+      "g": 5,
+      "batch": 0,
+      "n": 4,
+      "domain": 0,
+      "reverse": 1,
+      "text": "Check the two linked tables. Identify the digit associated with item X. Respond with a single digit.\nfolder to digit:\nz : 1\nb : 2\ny : 5\nx : 8\nitem to folder:\nX : x\nW : b\nB : z\nZ : y\n",
+      "cols": [
+        [
+          "X",
+          "W",
+          "B",
+          "Z"
+        ],
+        [
+          "x",
+          "b",
+          "z",
+          "y"
+        ],
+        [
+          "1",
+          "2",
+          "5",
+          "8"
+        ]
+      ],
+      "offsets": [
+        [
+          158,
+          164,
+          170,
+          176
+        ],
+        [
+          162,
+          168,
+          174,
+          180
+        ],
+        [
+          122,
+          128,
+          134,
+          140
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on item X. Ignore the other items.",
+        "\nRecheck these assignments: X : x, W : b, B : z, Z : y",
+        "\nRecheck these digits: z : 1, b : 2, y : 5, x : 8",
+        "\nRead all entries again:\nCheck the two linked tables. Identify the digit associated with item X. Respond with a single digit.\nfolder to digit:\nz : 1\nb : 2\ny : 5\nx : 8\nitem to folder:\nX : x\nW : b\nB : z\nZ : y\n"
+      ],
+      "tail": "\nIdentify the digit associated with item X. Answer:",
+      "query": "X",
+      "scan": [
+        [
+          2,
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          3,
+          1
+        ]
+      ],
+      "fallback": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "target": [
+        0,
+        0,
+        3
+      ],
+      "goal": "8",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            2,
+            2,
+            3
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "B",
+          "z",
+          "1"
+        ],
+        [
+          "W",
+          "b",
+          "2"
+        ],
+        [
+          "X",
+          "x",
+          "8"
+        ],
+        [
+          "Z",
+          "y",
+          "5"
+        ]
+      ]
+    },
+    {
+      "split": "stress",
+      "g": 6,
+      "batch": 0,
+      "n": 5,
+      "domain": 0,
+      "reverse": 1,
+      "text": "Check the two linked tables. Identify the digit associated with item Y. Respond with a single digit.\nfolder to digit:\nz : 3\nx : 2\nw : 1\ny : 7\na : 5\nitem to folder:\nW : x\nZ : z\nY : w\nB : a\nC : y\n",
+      "cols": [
+        [
+          "W",
+          "Z",
+          "Y",
+          "B",
+          "C"
+        ],
+        [
+          "x",
+          "z",
+          "w",
+          "a",
+          "y"
+        ],
+        [
+          "3",
+          "2",
+          "1",
+          "7",
+          "5"
+        ]
+      ],
+      "offsets": [
+        [
+          164,
+          170,
+          176,
+          182,
+          188
+        ],
+        [
+          168,
+          174,
+          180,
+          186,
+          192
+        ],
+        [
+          122,
+          128,
+          134,
+          140,
+          146
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on item Y. Ignore the other items.",
+        "\nRecheck these assignments: W : x, Z : z, Y : w, B : a, C : y",
+        "\nRecheck these digits: z : 3, x : 2, w : 1, y : 7, a : 5",
+        "\nRead all entries again:\nCheck the two linked tables. Identify the digit associated with item Y. Respond with a single digit.\nfolder to digit:\nz : 3\nx : 2\nw : 1\ny : 7\na : 5\nitem to folder:\nW : x\nZ : z\nY : w\nB : a\nC : y\n"
+      ],
+      "tail": "\nIdentify the digit associated with item Y. Answer:",
+      "query": "Y",
+      "scan": [
+        [
+          1,
+          2,
+          3,
+          4,
+          0
+        ],
+        [
+          0,
+          2,
+          1,
+          4,
+          3
+        ],
+        [
+          4,
+          1,
+          0,
+          2,
+          3
+        ]
+      ],
+      "fallback": [
+        3,
+        1,
+        2,
+        4,
+        0
+      ],
+      "target": [
+        2,
+        2,
+        2
+      ],
+      "goal": "1",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            1,
+            2,
+            3
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "B",
+          "a",
+          "5"
+        ],
+        [
+          "C",
+          "y",
+          "7"
+        ],
+        [
+          "W",
+          "x",
+          "2"
+        ],
+        [
+          "Y",
+          "w",
+          "1"
+        ],
+        [
+          "Z",
+          "z",
+          "3"
+        ]
+      ]
+    },
+    {
+      "split": "stress",
+      "g": 7,
+      "batch": 0,
+      "n": 5,
+      "domain": 1,
+      "reverse": 1,
+      "text": "Check the two linked tables. Identify the digit associated with ticket Y. Respond with a single digit.\ndesk to digit:\ny : 7\nx : 1\nb : 6\nc : 3\na : 5\nticket to desk:\nW : x\nY : y\nC : c\nA : a\nB : b\n",
+      "cols": [
+        [
+          "W",
+          "Y",
+          "C",
+          "A",
+          "B"
+        ],
+        [
+          "x",
+          "y",
+          "c",
+          "a",
+          "b"
+        ],
+        [
+          "7",
+          "1",
+          "6",
+          "3",
+          "5"
+        ]
+      ],
+      "offsets": [
+        [
+          164,
+          170,
+          176,
+          182,
+          188
+        ],
+        [
+          168,
+          174,
+          180,
+          186,
+          192
+        ],
+        [
+          122,
+          128,
+          134,
+          140,
+          146
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on ticket Y. Ignore the other tickets.",
+        "\nRecheck these assignments: W : x, Y : y, C : c, A : a, B : b",
+        "\nRecheck these digits: y : 7, x : 1, b : 6, c : 3, a : 5",
+        "\nRead all entries again:\nCheck the two linked tables. Identify the digit associated with ticket Y. Respond with a single digit.\ndesk to digit:\ny : 7\nx : 1\nb : 6\nc : 3\na : 5\nticket to desk:\nW : x\nY : y\nC : c\nA : a\nB : b\n"
+      ],
+      "tail": "\nIdentify the digit associated with ticket Y. Answer:",
+      "query": "Y",
+      "scan": [
+        [
+          4,
+          0,
+          1,
+          3,
+          2
+        ],
+        [
+          2,
+          4,
+          1,
+          0,
+          3
+        ],
+        [
+          1,
+          3,
+          2,
+          0,
+          4
+        ]
+      ],
+      "fallback": [
+        1,
+        3,
+        2,
+        0,
+        4
+      ],
+      "target": [
+        1,
+        1,
+        0
+      ],
+      "goal": "7",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            1,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            0,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            2,
+            0,
+            3
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "A",
+          "a",
+          "5"
+        ],
+        [
+          "B",
+          "b",
+          "6"
+        ],
+        [
+          "C",
+          "c",
+          "3"
+        ],
+        [
+          "W",
+          "x",
+          "1"
+        ],
+        [
+          "Y",
+          "y",
+          "7"
+        ]
+      ]
+    },
+    {
+      "split": "stress",
+      "g": 8,
+      "batch": 1,
+      "n": 4,
+      "domain": 1,
+      "reverse": 0,
+      "text": "Check the two linked tables. Get the digit corresponding to ticket Y. Output only one digit.\nticket to desk:\nW : z\nA : b\nY : c\nX : a\ndesk to digit:\na : 2\nz : 9\nc : 6\nb : 4\n",
+      "cols": [
+        [
+          "W",
+          "A",
+          "Y",
+          "X"
+        ],
+        [
+          "z",
+          "b",
+          "c",
+          "a"
+        ],
+        [
+          "2",
+          "9",
+          "6",
+          "4"
+        ]
+      ],
+      "offsets": [
+        [
+          109,
+          115,
+          121,
+          127
+        ],
+        [
+          113,
+          119,
+          125,
+          131
+        ],
+        [
+          152,
+          158,
+          164,
+          170
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on ticket Y. Ignore the other tickets.",
+        "\nRecheck these assignments: W : z, A : b, Y : c, X : a",
+        "\nRecheck these digits: a : 2, z : 9, c : 6, b : 4",
+        "\nRead all entries again:\nCheck the two linked tables. Get the digit corresponding to ticket Y. Output only one digit.\nticket to desk:\nW : z\nA : b\nY : c\nX : a\ndesk to digit:\na : 2\nz : 9\nc : 6\nb : 4\n"
+      ],
+      "tail": "\nGet the digit corresponding to ticket Y. Answer:",
+      "query": "Y",
+      "scan": [
+        [
+          1,
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          2,
+          3,
+          0
+        ]
+      ],
+      "fallback": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "target": [
+        2,
+        2,
+        2
+      ],
+      "goal": "6",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            2,
+            0,
+            2
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "A",
+          "b",
+          "4"
+        ],
+        [
+          "W",
+          "z",
+          "9"
+        ],
+        [
+          "X",
+          "a",
+          "2"
+        ],
+        [
+          "Y",
+          "c",
+          "6"
+        ]
+      ]
+    },
+    {
+      "split": "stress",
+      "g": 9,
+      "batch": 1,
+      "n": 5,
+      "domain": 0,
+      "reverse": 1,
+      "text": "Check the two linked tables. Get the digit corresponding to item B. Output only one digit.\nfolder to digit:\na : 6\nx : 3\ny : 2\nz : 9\nc : 4\nitem to folder:\nB : z\nC : x\nA : y\nY : c\nW : a\n",
+      "cols": [
+        [
+          "B",
+          "C",
+          "A",
+          "Y",
+          "W"
+        ],
+        [
+          "z",
+          "x",
+          "y",
+          "c",
+          "a"
+        ],
+        [
+          "6",
+          "3",
+          "2",
+          "9",
+          "4"
+        ]
+      ],
+      "offsets": [
+        [
+          154,
+          160,
+          166,
+          172,
+          178
+        ],
+        [
+          158,
+          164,
+          170,
+          176,
+          182
+        ],
+        [
+          112,
+          118,
+          124,
+          130,
+          136
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on item B. Ignore the other items.",
+        "\nRecheck these assignments: B : z, C : x, A : y, Y : c, W : a",
+        "\nRecheck these digits: a : 6, x : 3, y : 2, z : 9, c : 4",
+        "\nRead all entries again:\nCheck the two linked tables. Get the digit corresponding to item B. Output only one digit.\nfolder to digit:\na : 6\nx : 3\ny : 2\nz : 9\nc : 4\nitem to folder:\nB : z\nC : x\nA : y\nY : c\nW : a\n"
+      ],
+      "tail": "\nGet the digit corresponding to item B. Answer:",
+      "query": "B",
+      "scan": [
+        [
+          2,
+          3,
+          0,
+          4,
+          1
+        ],
+        [
+          1,
+          2,
+          3,
+          0,
+          4
+        ],
+        [
+          1,
+          4,
+          2,
+          0,
+          3
+        ]
+      ],
+      "fallback": [
+        0,
+        4,
+        3,
+        2,
+        1
+      ],
+      "target": [
+        0,
+        0,
+        3
+      ],
+      "goal": "9",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            0,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            2
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "A",
+          "y",
+          "2"
+        ],
+        [
+          "B",
+          "z",
+          "9"
+        ],
+        [
+          "C",
+          "x",
+          "3"
+        ],
+        [
+          "W",
+          "a",
+          "6"
+        ],
+        [
+          "Y",
+          "c",
+          "4"
+        ]
+      ]
+    },
+    {
+      "split": "stress",
+      "g": 10,
+      "batch": 1,
+      "n": 4,
+      "domain": 1,
+      "reverse": 1,
+      "text": "Check the two linked tables. Get the digit corresponding to ticket Y. Output only one digit.\ndesk to digit:\nz : 9\na : 8\nb : 2\nw : 3\nticket to desk:\nY : z\nC : w\nB : b\nW : a\n",
+      "cols": [
+        [
+          "Y",
+          "C",
+          "B",
+          "W"
+        ],
+        [
+          "z",
+          "w",
+          "b",
+          "a"
+        ],
+        [
+          "9",
+          "8",
+          "2",
+          "3"
+        ]
+      ],
+      "offsets": [
+        [
+          148,
+          154,
+          160,
+          166
+        ],
+        [
+          152,
+          158,
+          164,
+          170
+        ],
+        [
+          112,
+          118,
+          124,
+          130
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on ticket Y. Ignore the other tickets.",
+        "\nRecheck these assignments: Y : z, C : w, B : b, W : a",
+        "\nRecheck these digits: z : 9, a : 8, b : 2, w : 3",
+        "\nRead all entries again:\nCheck the two linked tables. Get the digit corresponding to ticket Y. Output only one digit.\ndesk to digit:\nz : 9\na : 8\nb : 2\nw : 3\nticket to desk:\nY : z\nC : w\nB : b\nW : a\n"
+      ],
+      "tail": "\nGet the digit corresponding to ticket Y. Answer:",
+      "query": "Y",
+      "scan": [
+        [
+          0,
+          1,
+          3,
+          2
+        ],
+        [
+          1,
+          0,
+          2,
+          3
+        ],
+        [
+          2,
+          1,
+          0,
+          3
+        ]
+      ],
+      "fallback": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "goal": "9",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            0,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            2,
+            0,
+            3
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "B",
+          "b",
+          "2"
+        ],
+        [
+          "C",
+          "w",
+          "3"
+        ],
+        [
+          "W",
+          "a",
+          "8"
+        ],
+        [
+          "Y",
+          "z",
+          "9"
+        ]
+      ]
+    },
+    {
+      "split": "stress",
+      "g": 11,
+      "batch": 1,
+      "n": 5,
+      "domain": 1,
+      "reverse": 0,
+      "text": "Check the two linked tables. Get the digit corresponding to ticket A. Output only one digit.\nticket to desk:\nC : c\nZ : x\nX : w\nA : a\nB : b\ndesk to digit:\nx : 4\nb : 3\nw : 9\nc : 6\na : 2\n",
+      "cols": [
+        [
+          "C",
+          "Z",
+          "X",
+          "A",
+          "B"
+        ],
+        [
+          "c",
+          "x",
+          "w",
+          "a",
+          "b"
+        ],
+        [
+          "4",
+          "3",
+          "9",
+          "6",
+          "2"
+        ]
+      ],
+      "offsets": [
+        [
+          109,
+          115,
+          121,
+          127,
+          133
+        ],
+        [
+          113,
+          119,
+          125,
+          131,
+          137
+        ],
+        [
+          158,
+          164,
+          170,
+          176,
+          182
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on ticket A. Ignore the other tickets.",
+        "\nRecheck these assignments: C : c, Z : x, X : w, A : a, B : b",
+        "\nRecheck these digits: x : 4, b : 3, w : 9, c : 6, a : 2",
+        "\nRead all entries again:\nCheck the two linked tables. Get the digit corresponding to ticket A. Output only one digit.\nticket to desk:\nC : c\nZ : x\nX : w\nA : a\nB : b\ndesk to digit:\nx : 4\nb : 3\nw : 9\nc : 6\na : 2\n"
+      ],
+      "tail": "\nGet the digit corresponding to ticket A. Answer:",
+      "query": "A",
+      "scan": [
+        [
+          2,
+          0,
+          3,
+          1,
+          4
+        ],
+        [
+          1,
+          3,
+          2,
+          0,
+          4
+        ],
+        [
+          4,
+          2,
+          3,
+          0,
+          1
+        ]
+      ],
+      "fallback": [
+        4,
+        1,
+        0,
+        2,
+        3
+      ],
+      "target": [
+        3,
+        3,
+        4
+      ],
+      "goal": "2",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            3,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            3,
+            4
+          ],
+          [
+            2,
+            0,
+            4
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "A",
+          "a",
+          "2"
+        ],
+        [
+          "B",
+          "b",
+          "3"
+        ],
+        [
+          "C",
+          "c",
+          "6"
+        ],
+        [
+          "X",
+          "w",
+          "9"
+        ],
+        [
+          "Z",
+          "x",
+          "4"
+        ]
+      ]
+    },
+    {
+      "split": "stress",
+      "g": 12,
+      "batch": 1,
+      "n": 5,
+      "domain": 1,
+      "reverse": 1,
+      "text": "Check the two linked tables. Get the digit corresponding to ticket W. Output only one digit.\ndesk to digit:\na : 1\ny : 8\nx : 5\nc : 2\nw : 9\nticket to desk:\nZ : x\nB : a\nY : w\nA : c\nW : y\n",
+      "cols": [
+        [
+          "Z",
+          "B",
+          "Y",
+          "A",
+          "W"
+        ],
+        [
+          "x",
+          "a",
+          "w",
+          "c",
+          "y"
+        ],
+        [
+          "1",
+          "8",
+          "5",
+          "2",
+          "9"
+        ]
+      ],
+      "offsets": [
+        [
+          154,
+          160,
+          166,
+          172,
+          178
+        ],
+        [
+          158,
+          164,
+          170,
+          176,
+          182
+        ],
+        [
+          112,
+          118,
+          124,
+          130,
+          136
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on ticket W. Ignore the other tickets.",
+        "\nRecheck these assignments: Z : x, B : a, Y : w, A : c, W : y",
+        "\nRecheck these digits: a : 1, y : 8, x : 5, c : 2, w : 9",
+        "\nRead all entries again:\nCheck the two linked tables. Get the digit corresponding to ticket W. Output only one digit.\ndesk to digit:\na : 1\ny : 8\nx : 5\nc : 2\nw : 9\nticket to desk:\nZ : x\nB : a\nY : w\nA : c\nW : y\n"
+      ],
+      "tail": "\nGet the digit corresponding to ticket W. Answer:",
+      "query": "W",
+      "scan": [
+        [
+          0,
+          3,
+          2,
+          4,
+          1
+        ],
+        [
+          3,
+          4,
+          2,
+          1,
+          0
+        ],
+        [
+          4,
+          1,
+          3,
+          2,
+          0
+        ]
+      ],
+      "fallback": [
+        4,
+        3,
+        0,
+        1,
+        2
+      ],
+      "target": [
+        4,
+        4,
+        1
+      ],
+      "goal": "8",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            3,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            1,
+            1,
+            4
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "A",
+          "c",
+          "2"
+        ],
+        [
+          "B",
+          "a",
+          "1"
+        ],
+        [
+          "W",
+          "y",
+          "8"
+        ],
+        [
+          "Y",
+          "w",
+          "9"
+        ],
+        [
+          "Z",
+          "x",
+          "5"
+        ]
+      ]
+    },
+    {
+      "split": "stress",
+      "g": 13,
+      "batch": 1,
+      "n": 5,
+      "domain": 0,
+      "reverse": 0,
+      "text": "Check the two linked tables. Get the digit corresponding to item W. Output only one digit.\nitem to folder:\nA : y\nX : b\nW : z\nB : c\nY : w\nfolder to digit:\ny : 8\nz : 2\nw : 4\nb : 5\nc : 9\n",
+      "cols": [
+        [
+          "A",
+          "X",
+          "W",
+          "B",
+          "Y"
+        ],
+        [
+          "y",
+          "b",
+          "z",
+          "c",
+          "w"
+        ],
+        [
+          "8",
+          "2",
+          "4",
+          "5",
+          "9"
+        ]
+      ],
+      "offsets": [
+        [
+          107,
+          113,
+          119,
+          125,
+          131
+        ],
+        [
+          111,
+          117,
+          123,
+          129,
+          135
+        ],
+        [
+          158,
+          164,
+          170,
+          176,
+          182
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on item W. Ignore the other items.",
+        "\nRecheck these assignments: A : y, X : b, W : z, B : c, Y : w",
+        "\nRecheck these digits: y : 8, z : 2, w : 4, b : 5, c : 9",
+        "\nRead all entries again:\nCheck the two linked tables. Get the digit corresponding to item W. Output only one digit.\nitem to folder:\nA : y\nX : b\nW : z\nB : c\nY : w\nfolder to digit:\ny : 8\nz : 2\nw : 4\nb : 5\nc : 9\n"
+      ],
+      "tail": "\nGet the digit corresponding to item W. Answer:",
+      "query": "W",
+      "scan": [
+        [
+          1,
+          4,
+          3,
+          2,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          4,
+          3
+        ],
+        [
+          0,
+          1,
+          3,
+          2,
+          4
+        ]
+      ],
+      "fallback": [
+        2,
+        1,
+        4,
+        0,
+        3
+      ],
+      "target": [
+        2,
+        2,
+        1
+      ],
+      "goal": "2",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            2,
+            1,
+            2
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "A",
+          "y",
+          "8"
+        ],
+        [
+          "B",
+          "c",
+          "9"
+        ],
+        [
+          "W",
+          "z",
+          "2"
+        ],
+        [
+          "X",
+          "b",
+          "5"
+        ],
+        [
+          "Y",
+          "w",
+          "4"
+        ]
+      ]
+    },
+    {
+      "split": "stress",
+      "g": 14,
+      "batch": 1,
+      "n": 4,
+      "domain": 0,
+      "reverse": 0,
+      "text": "Check the two linked tables. Get the digit corresponding to item A. Output only one digit.\nitem to folder:\nA : c\nB : w\nW : y\nC : z\nfolder to digit:\nz : 6\nc : 2\nw : 5\ny : 1\n",
+      "cols": [
+        [
+          "A",
+          "B",
+          "W",
+          "C"
+        ],
+        [
+          "c",
+          "w",
+          "y",
+          "z"
+        ],
+        [
+          "6",
+          "2",
+          "5",
+          "1"
+        ]
+      ],
+      "offsets": [
+        [
+          107,
+          113,
+          119,
+          125
+        ],
+        [
+          111,
+          117,
+          123,
+          129
+        ],
+        [
+          152,
+          158,
+          164,
+          170
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on item A. Ignore the other items.",
+        "\nRecheck these assignments: A : c, B : w, W : y, C : z",
+        "\nRecheck these digits: z : 6, c : 2, w : 5, y : 1",
+        "\nRead all entries again:\nCheck the two linked tables. Get the digit corresponding to item A. Output only one digit.\nitem to folder:\nA : c\nB : w\nW : y\nC : z\nfolder to digit:\nz : 6\nc : 2\nw : 5\ny : 1\n"
+      ],
+      "tail": "\nGet the digit corresponding to item A. Answer:",
+      "query": "A",
+      "scan": [
+        [
+          3,
+          0,
+          2,
+          1
+        ],
+        [
+          3,
+          2,
+          0,
+          1
+        ],
+        [
+          1,
+          3,
+          2,
+          0
+        ]
+      ],
+      "fallback": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "target": [
+        0,
+        0,
+        1
+      ],
+      "goal": "2",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            2,
+            0,
+            1
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "A",
+          "c",
+          "2"
+        ],
+        [
+          "B",
+          "w",
+          "5"
+        ],
+        [
+          "C",
+          "z",
+          "6"
+        ],
+        [
+          "W",
+          "y",
+          "1"
+        ]
+      ]
+    },
+    {
+      "split": "stress",
+      "g": 15,
+      "batch": 1,
+      "n": 4,
+      "domain": 0,
+      "reverse": 1,
+      "text": "Check the two linked tables. Get the digit corresponding to item B. Output only one digit.\nfolder to digit:\nz : 9\nx : 5\nw : 8\nb : 6\nitem to folder:\nZ : z\nC : x\nB : b\nA : w\n",
+      "cols": [
+        [
+          "Z",
+          "C",
+          "B",
+          "A"
+        ],
+        [
+          "z",
+          "x",
+          "b",
+          "w"
+        ],
+        [
+          "9",
+          "5",
+          "8",
+          "6"
+        ]
+      ],
+      "offsets": [
+        [
+          148,
+          154,
+          160,
+          166
+        ],
+        [
+          152,
+          158,
+          164,
+          170
+        ],
+        [
+          112,
+          118,
+          124,
+          130
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on item B. Ignore the other items.",
+        "\nRecheck these assignments: Z : z, C : x, B : b, A : w",
+        "\nRecheck these digits: z : 9, x : 5, w : 8, b : 6",
+        "\nRead all entries again:\nCheck the two linked tables. Get the digit corresponding to item B. Output only one digit.\nfolder to digit:\nz : 9\nx : 5\nw : 8\nb : 6\nitem to folder:\nZ : z\nC : x\nB : b\nA : w\n"
+      ],
+      "tail": "\nGet the digit corresponding to item B. Answer:",
+      "query": "B",
+      "scan": [
+        [
+          1,
+          3,
+          0,
+          2
+        ],
+        [
+          2,
+          0,
+          3,
+          1
+        ],
+        [
+          0,
+          2,
+          3,
+          1
+        ]
+      ],
+      "fallback": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "target": [
+        2,
+        2,
+        3
+      ],
+      "goal": "6",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            1,
+            1,
+            2
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "A",
+          "w",
+          "8"
+        ],
+        [
+          "B",
+          "b",
+          "6"
+        ],
+        [
+          "C",
+          "x",
+          "5"
+        ],
+        [
+          "Z",
+          "z",
+          "9"
+        ]
+      ]
+    },
+    {
+      "split": "stress",
+      "g": 16,
+      "batch": 2,
+      "n": 5,
+      "domain": 1,
+      "reverse": 0,
+      "text": "Check the two linked tables. Get the digit corresponding to ticket Z. Answer with one digit only.\nticket to desk:\nW : x\nZ : c\nA : b\nB : y\nC : w\ndesk to digit:\nb : 7\nc : 8\nx : 5\nw : 1\ny : 9\n",
+      "cols": [
+        [
+          "W",
+          "Z",
+          "A",
+          "B",
+          "C"
+        ],
+        [
+          "x",
+          "c",
+          "b",
+          "y",
+          "w"
+        ],
+        [
+          "7",
+          "8",
+          "5",
+          "1",
+          "9"
+        ]
+      ],
+      "offsets": [
+        [
+          114,
+          120,
+          126,
+          132,
+          138
+        ],
+        [
+          118,
+          124,
+          130,
+          136,
+          142
+        ],
+        [
+          163,
+          169,
+          175,
+          181,
+          187
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on ticket Z. Ignore the other tickets.",
+        "\nRecheck these assignments: W : x, Z : c, A : b, B : y, C : w",
+        "\nRecheck these digits: b : 7, c : 8, x : 5, w : 1, y : 9",
+        "\nRead all entries again:\nCheck the two linked tables. Get the digit corresponding to ticket Z. Answer with one digit only.\nticket to desk:\nW : x\nZ : c\nA : b\nB : y\nC : w\ndesk to digit:\nb : 7\nc : 8\nx : 5\nw : 1\ny : 9\n"
+      ],
+      "tail": "\nGet the digit corresponding to ticket Z. Answer:",
+      "query": "Z",
+      "scan": [
+        [
+          4,
+          0,
+          3,
+          1,
+          2
+        ],
+        [
+          0,
+          4,
+          3,
+          2,
+          1
+        ],
+        [
+          2,
+          4,
+          1,
+          3,
+          0
+        ]
+      ],
+      "fallback": [
+        0,
+        2,
+        1,
+        3,
+        4
+      ],
+      "target": [
+        1,
+        1,
+        1
+      ],
+      "goal": "8",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            1,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            2,
+            0,
+            1
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "A",
+          "b",
+          "7"
+        ],
+        [
+          "B",
+          "y",
+          "9"
+        ],
+        [
+          "C",
+          "w",
+          "1"
+        ],
+        [
+          "W",
+          "x",
+          "5"
+        ],
+        [
+          "Z",
+          "c",
+          "8"
+        ]
+      ]
+    },
+    {
+      "split": "stress",
+      "g": 17,
+      "batch": 2,
+      "n": 5,
+      "domain": 0,
+      "reverse": 1,
+      "text": "Check the two linked tables. Get the digit corresponding to item A. Answer with one digit only.\nfolder to digit:\na : 1\nw : 3\ny : 4\nc : 5\nz : 7\nitem to folder:\nA : z\nZ : y\nB : a\nW : w\nX : c\n",
+      "cols": [
+        [
+          "A",
+          "Z",
+          "B",
+          "W",
+          "X"
+        ],
+        [
+          "z",
+          "y",
+          "a",
+          "w",
+          "c"
+        ],
+        [
+          "1",
+          "3",
+          "4",
+          "5",
+          "7"
+        ]
+      ],
+      "offsets": [
+        [
+          159,
+          165,
+          171,
+          177,
+          183
+        ],
+        [
+          163,
+          169,
+          175,
+          181,
+          187
+        ],
+        [
+          117,
+          123,
+          129,
+          135,
+          141
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on item A. Ignore the other items.",
+        "\nRecheck these assignments: A : z, Z : y, B : a, W : w, X : c",
+        "\nRecheck these digits: a : 1, w : 3, y : 4, c : 5, z : 7",
+        "\nRead all entries again:\nCheck the two linked tables. Get the digit corresponding to item A. Answer with one digit only.\nfolder to digit:\na : 1\nw : 3\ny : 4\nc : 5\nz : 7\nitem to folder:\nA : z\nZ : y\nB : a\nW : w\nX : c\n"
+      ],
+      "tail": "\nGet the digit corresponding to item A. Answer:",
+      "query": "A",
+      "scan": [
+        [
+          2,
+          4,
+          1,
+          0,
+          3
+        ],
+        [
+          3,
+          2,
+          1,
+          0,
+          4
+        ],
+        [
+          4,
+          2,
+          3,
+          1,
+          0
+        ]
+      ],
+      "fallback": [
+        1,
+        3,
+        4,
+        2,
+        0
+      ],
+      "target": [
+        0,
+        0,
+        4
+      ],
+      "goal": "7",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            3,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            2,
+            3,
+            4
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "A",
+          "z",
+          "7"
+        ],
+        [
+          "B",
+          "a",
+          "1"
+        ],
+        [
+          "W",
+          "w",
+          "3"
+        ],
+        [
+          "X",
+          "c",
+          "5"
+        ],
+        [
+          "Z",
+          "y",
+          "4"
+        ]
+      ]
+    },
+    {
+      "split": "stress",
+      "g": 18,
+      "batch": 2,
+      "n": 4,
+      "domain": 1,
+      "reverse": 1,
+      "text": "Check the two linked tables. Get the digit corresponding to ticket A. Answer with one digit only.\ndesk to digit:\nb : 8\nc : 9\nw : 6\nz : 1\nticket to desk:\nC : b\nY : z\nA : c\nX : w\n",
+      "cols": [
+        [
+          "C",
+          "Y",
+          "A",
+          "X"
+        ],
+        [
+          "b",
+          "z",
+          "c",
+          "w"
+        ],
+        [
+          "8",
+          "9",
+          "6",
+          "1"
+        ]
+      ],
+      "offsets": [
+        [
+          153,
+          159,
+          165,
+          171
+        ],
+        [
+          157,
+          163,
+          169,
+          175
+        ],
+        [
+          117,
+          123,
+          129,
+          135
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on ticket A. Ignore the other tickets.",
+        "\nRecheck these assignments: C : b, Y : z, A : c, X : w",
+        "\nRecheck these digits: b : 8, c : 9, w : 6, z : 1",
+        "\nRead all entries again:\nCheck the two linked tables. Get the digit corresponding to ticket A. Answer with one digit only.\ndesk to digit:\nb : 8\nc : 9\nw : 6\nz : 1\nticket to desk:\nC : b\nY : z\nA : c\nX : w\n"
+      ],
+      "tail": "\nGet the digit corresponding to ticket A. Answer:",
+      "query": "A",
+      "scan": [
+        [
+          0,
+          1,
+          3,
+          2
+        ],
+        [
+          0,
+          2,
+          1,
+          3
+        ],
+        [
+          2,
+          3,
+          1,
+          0
+        ]
+      ],
+      "fallback": [
+        2,
+        1,
+        0,
+        3
+      ],
+      "target": [
+        2,
+        2,
+        1
+      ],
+      "goal": "9",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            0,
+            2
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "A",
+          "c",
+          "9"
+        ],
+        [
+          "C",
+          "b",
+          "8"
+        ],
+        [
+          "X",
+          "w",
+          "6"
+        ],
+        [
+          "Y",
+          "z",
+          "1"
+        ]
+      ]
+    },
+    {
+      "split": "stress",
+      "g": 19,
+      "batch": 2,
+      "n": 4,
+      "domain": 0,
+      "reverse": 1,
+      "text": "Check the two linked tables. Get the digit corresponding to item B. Answer with one digit only.\nfolder to digit:\na : 6\ny : 8\nb : 7\nx : 5\nitem to folder:\nY : a\nZ : x\nC : y\nB : b\n",
+      "cols": [
+        [
+          "Y",
+          "Z",
+          "C",
+          "B"
+        ],
+        [
+          "a",
+          "x",
+          "y",
+          "b"
+        ],
+        [
+          "6",
+          "8",
+          "7",
+          "5"
+        ]
+      ],
+      "offsets": [
+        [
+          153,
+          159,
+          165,
+          171
+        ],
+        [
+          157,
+          163,
+          169,
+          175
+        ],
+        [
+          117,
+          123,
+          129,
+          135
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on item B. Ignore the other items.",
+        "\nRecheck these assignments: Y : a, Z : x, C : y, B : b",
+        "\nRecheck these digits: a : 6, y : 8, b : 7, x : 5",
+        "\nRead all entries again:\nCheck the two linked tables. Get the digit corresponding to item B. Answer with one digit only.\nfolder to digit:\na : 6\ny : 8\nb : 7\nx : 5\nitem to folder:\nY : a\nZ : x\nC : y\nB : b\n"
+      ],
+      "tail": "\nGet the digit corresponding to item B. Answer:",
+      "query": "B",
+      "scan": [
+        [
+          3,
+          0,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          3,
+          2
+        ]
+      ],
+      "fallback": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "target": [
+        3,
+        3,
+        2
+      ],
+      "goal": "7",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            2,
+            1,
+            2
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "B",
+          "b",
+          "7"
+        ],
+        [
+          "C",
+          "y",
+          "8"
+        ],
+        [
+          "Y",
+          "a",
+          "6"
+        ],
+        [
+          "Z",
+          "x",
+          "5"
+        ]
+      ]
+    },
+    {
+      "split": "stress",
+      "g": 20,
+      "batch": 2,
+      "n": 4,
+      "domain": 1,
+      "reverse": 0,
+      "text": "Check the two linked tables. Get the digit corresponding to ticket A. Answer with one digit only.\nticket to desk:\nX : y\nA : w\nZ : b\nY : x\ndesk to digit:\nb : 3\nx : 5\nw : 9\ny : 2\n",
+      "cols": [
+        [
+          "X",
+          "A",
+          "Z",
+          "Y"
+        ],
+        [
+          "y",
+          "w",
+          "b",
+          "x"
+        ],
+        [
+          "3",
+          "5",
+          "9",
+          "2"
+        ]
+      ],
+      "offsets": [
+        [
+          114,
+          120,
+          126,
+          132
+        ],
+        [
+          118,
+          124,
+          130,
+          136
+        ],
+        [
+          157,
+          163,
+          169,
+          175
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on ticket A. Ignore the other tickets.",
+        "\nRecheck these assignments: X : y, A : w, Z : b, Y : x",
+        "\nRecheck these digits: b : 3, x : 5, w : 9, y : 2",
+        "\nRead all entries again:\nCheck the two linked tables. Get the digit corresponding to ticket A. Answer with one digit only.\nticket to desk:\nX : y\nA : w\nZ : b\nY : x\ndesk to digit:\nb : 3\nx : 5\nw : 9\ny : 2\n"
+      ],
+      "tail": "\nGet the digit corresponding to ticket A. Answer:",
+      "query": "A",
+      "scan": [
+        [
+          0,
+          1,
+          3,
+          2
+        ],
+        [
+          3,
+          2,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          2,
+          0
+        ]
+      ],
+      "fallback": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "target": [
+        1,
+        1,
+        2
+      ],
+      "goal": "9",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            2,
+            2,
+            3
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "A",
+          "w",
+          "9"
+        ],
+        [
+          "X",
+          "y",
+          "2"
+        ],
+        [
+          "Y",
+          "x",
+          "5"
+        ],
+        [
+          "Z",
+          "b",
+          "3"
+        ]
+      ]
+    },
+    {
+      "split": "stress",
+      "g": 21,
+      "batch": 2,
+      "n": 5,
+      "domain": 0,
+      "reverse": 0,
+      "text": "Check the two linked tables. Get the digit corresponding to item W. Answer with one digit only.\nitem to folder:\nW : x\nB : b\nA : w\nZ : z\nC : a\nfolder to digit:\nz : 7\na : 6\nx : 5\nb : 1\nw : 3\n",
+      "cols": [
+        [
+          "W",
+          "B",
+          "A",
+          "Z",
+          "C"
+        ],
+        [
+          "x",
+          "b",
+          "w",
+          "z",
+          "a"
+        ],
+        [
+          "7",
+          "6",
+          "5",
+          "1",
+          "3"
+        ]
+      ],
+      "offsets": [
+        [
+          112,
+          118,
+          124,
+          130,
+          136
+        ],
+        [
+          116,
+          122,
+          128,
+          134,
+          140
+        ],
+        [
+          163,
+          169,
+          175,
+          181,
+          187
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on item W. Ignore the other items.",
+        "\nRecheck these assignments: W : x, B : b, A : w, Z : z, C : a",
+        "\nRecheck these digits: z : 7, a : 6, x : 5, b : 1, w : 3",
+        "\nRead all entries again:\nCheck the two linked tables. Get the digit corresponding to item W. Answer with one digit only.\nitem to folder:\nW : x\nB : b\nA : w\nZ : z\nC : a\nfolder to digit:\nz : 7\na : 6\nx : 5\nb : 1\nw : 3\n"
+      ],
+      "tail": "\nGet the digit corresponding to item W. Answer:",
+      "query": "W",
+      "scan": [
+        [
+          4,
+          3,
+          1,
+          0,
+          2
+        ],
+        [
+          4,
+          2,
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          1,
+          0,
+          4,
+          2
+        ]
+      ],
+      "fallback": [
+        4,
+        2,
+        1,
+        3,
+        0
+      ],
+      "target": [
+        0,
+        0,
+        2
+      ],
+      "goal": "5",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            0,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            3
+          ],
+          [
+            1,
+            0,
+            4
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "A",
+          "w",
+          "3"
+        ],
+        [
+          "B",
+          "b",
+          "1"
+        ],
+        [
+          "C",
+          "a",
+          "6"
+        ],
+        [
+          "W",
+          "x",
+          "5"
+        ],
+        [
+          "Z",
+          "z",
+          "7"
+        ]
+      ]
+    },
+    {
+      "split": "stress",
+      "g": 22,
+      "batch": 2,
+      "n": 5,
+      "domain": 1,
+      "reverse": 1,
+      "text": "Check the two linked tables. Get the digit corresponding to ticket A. Answer with one digit only.\ndesk to digit:\nw : 9\ny : 8\na : 1\nx : 7\nz : 4\nticket to desk:\nW : a\nY : x\nX : y\nZ : z\nA : w\n",
+      "cols": [
+        [
+          "W",
+          "Y",
+          "X",
+          "Z",
+          "A"
+        ],
+        [
+          "a",
+          "x",
+          "y",
+          "z",
+          "w"
+        ],
+        [
+          "9",
+          "8",
+          "1",
+          "7",
+          "4"
+        ]
+      ],
+      "offsets": [
+        [
+          159,
+          165,
+          171,
+          177,
+          183
+        ],
+        [
+          163,
+          169,
+          175,
+          181,
+          187
+        ],
+        [
+          117,
+          123,
+          129,
+          135,
+          141
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on ticket A. Ignore the other tickets.",
+        "\nRecheck these assignments: W : a, Y : x, X : y, Z : z, A : w",
+        "\nRecheck these digits: w : 9, y : 8, a : 1, x : 7, z : 4",
+        "\nRead all entries again:\nCheck the two linked tables. Get the digit corresponding to ticket A. Answer with one digit only.\ndesk to digit:\nw : 9\ny : 8\na : 1\nx : 7\nz : 4\nticket to desk:\nW : a\nY : x\nX : y\nZ : z\nA : w\n"
+      ],
+      "tail": "\nGet the digit corresponding to ticket A. Answer:",
+      "query": "A",
+      "scan": [
+        [
+          0,
+          4,
+          2,
+          1,
+          3
+        ],
+        [
+          3,
+          2,
+          1,
+          0,
+          4
+        ],
+        [
+          4,
+          0,
+          3,
+          1,
+          2
+        ]
+      ],
+      "fallback": [
+        4,
+        3,
+        0,
+        2,
+        1
+      ],
+      "target": [
+        4,
+        4,
+        0
+      ],
+      "goal": "9",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            3,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            2,
+            0,
+            2
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "A",
+          "w",
+          "9"
+        ],
+        [
+          "W",
+          "a",
+          "1"
+        ],
+        [
+          "X",
+          "y",
+          "8"
+        ],
+        [
+          "Y",
+          "x",
+          "7"
+        ],
+        [
+          "Z",
+          "z",
+          "4"
+        ]
+      ]
+    },
+    {
+      "split": "stress",
+      "g": 23,
+      "batch": 2,
+      "n": 4,
+      "domain": 0,
+      "reverse": 0,
+      "text": "Check the two linked tables. Get the digit corresponding to item W. Answer with one digit only.\nitem to folder:\nW : w\nY : y\nB : z\nX : c\nfolder to digit:\nw : 3\nc : 4\ny : 9\nz : 5\n",
+      "cols": [
+        [
+          "W",
+          "Y",
+          "B",
+          "X"
+        ],
+        [
+          "w",
+          "y",
+          "z",
+          "c"
+        ],
+        [
+          "3",
+          "4",
+          "9",
+          "5"
+        ]
+      ],
+      "offsets": [
+        [
+          112,
+          118,
+          124,
+          130
+        ],
+        [
+          116,
+          122,
+          128,
+          134
+        ],
+        [
+          157,
+          163,
+          169,
+          175
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on item W. Ignore the other items.",
+        "\nRecheck these assignments: W : w, Y : y, B : z, X : c",
+        "\nRecheck these digits: w : 3, c : 4, y : 9, z : 5",
+        "\nRead all entries again:\nCheck the two linked tables. Get the digit corresponding to item W. Answer with one digit only.\nitem to folder:\nW : w\nY : y\nB : z\nX : c\nfolder to digit:\nw : 3\nc : 4\ny : 9\nz : 5\n"
+      ],
+      "tail": "\nGet the digit corresponding to item W. Answer:",
+      "query": "W",
+      "scan": [
+        [
+          2,
+          0,
+          1,
+          3
+        ],
+        [
+          1,
+          0,
+          3,
+          2
+        ],
+        [
+          2,
+          3,
+          1,
+          0
+        ]
+      ],
+      "fallback": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "goal": "3",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            0,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            0,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            2,
+            0,
+            3
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "B",
+          "z",
+          "5"
+        ],
+        [
+          "W",
+          "w",
+          "3"
+        ],
+        [
+          "X",
+          "c",
+          "4"
+        ],
+        [
+          "Y",
+          "y",
+          "9"
+        ]
+      ]
+    },
+    {
+      "split": "stress",
+      "g": 24,
+      "batch": 3,
+      "n": 5,
+      "domain": 1,
+      "reverse": 1,
+      "text": "Use the following pairs. Identify the digit associated with ticket C. Give just one digit.\ndesk to digit:\nz : 6\na : 3\nx : 4\nw : 8\nb : 7\nticket to desk:\nX : x\nZ : b\nY : a\nC : z\nA : w\n",
+      "cols": [
+        [
+          "X",
+          "Z",
+          "Y",
+          "C",
+          "A"
+        ],
+        [
+          "x",
+          "b",
+          "a",
+          "z",
+          "w"
+        ],
+        [
+          "6",
+          "3",
+          "4",
+          "8",
+          "7"
+        ]
+      ],
+      "offsets": [
+        [
+          152,
+          158,
+          164,
+          170,
+          176
+        ],
+        [
+          156,
+          162,
+          168,
+          174,
+          180
+        ],
+        [
+          110,
+          116,
+          122,
+          128,
+          134
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on ticket C. Ignore the other tickets.",
+        "\nRecheck these assignments: X : x, Z : b, Y : a, C : z, A : w",
+        "\nRecheck these digits: z : 6, a : 3, x : 4, w : 8, b : 7",
+        "\nRead all entries again:\nUse the following pairs. Identify the digit associated with ticket C. Give just one digit.\ndesk to digit:\nz : 6\na : 3\nx : 4\nw : 8\nb : 7\nticket to desk:\nX : x\nZ : b\nY : a\nC : z\nA : w\n"
+      ],
+      "tail": "\nIdentify the digit associated with ticket C. Answer:",
+      "query": "C",
+      "scan": [
+        [
+          3,
+          1,
+          2,
+          0,
+          4
+        ],
+        [
+          1,
+          3,
+          2,
+          0,
+          4
+        ],
+        [
+          3,
+          2,
+          0,
+          4,
+          1
+        ]
+      ],
+      "fallback": [
+        1,
+        0,
+        3,
+        2,
+        4
+      ],
+      "target": [
+        3,
+        3,
+        0
+      ],
+      "goal": "6",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            0,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            1,
+            1,
+            3
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "A",
+          "w",
+          "8"
+        ],
+        [
+          "C",
+          "z",
+          "6"
+        ],
+        [
+          "X",
+          "x",
+          "4"
+        ],
+        [
+          "Y",
+          "a",
+          "3"
+        ],
+        [
+          "Z",
+          "b",
+          "7"
+        ]
+      ]
+    },
+    {
+      "split": "stress",
+      "g": 25,
+      "batch": 3,
+      "n": 5,
+      "domain": 0,
+      "reverse": 0,
+      "text": "Use the following pairs. Identify the digit associated with item X. Give just one digit.\nitem to folder:\nX : w\nY : z\nC : c\nZ : x\nA : y\nfolder to digit:\nc : 5\nx : 7\nz : 3\nw : 4\ny : 2\n",
+      "cols": [
+        [
+          "X",
+          "Y",
+          "C",
+          "Z",
+          "A"
+        ],
+        [
+          "w",
+          "z",
+          "c",
+          "x",
+          "y"
+        ],
+        [
+          "5",
+          "7",
+          "3",
+          "4",
+          "2"
+        ]
+      ],
+      "offsets": [
+        [
+          105,
+          111,
+          117,
+          123,
+          129
+        ],
+        [
+          109,
+          115,
+          121,
+          127,
+          133
+        ],
+        [
+          156,
+          162,
+          168,
+          174,
+          180
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on item X. Ignore the other items.",
+        "\nRecheck these assignments: X : w, Y : z, C : c, Z : x, A : y",
+        "\nRecheck these digits: c : 5, x : 7, z : 3, w : 4, y : 2",
+        "\nRead all entries again:\nUse the following pairs. Identify the digit associated with item X. Give just one digit.\nitem to folder:\nX : w\nY : z\nC : c\nZ : x\nA : y\nfolder to digit:\nc : 5\nx : 7\nz : 3\nw : 4\ny : 2\n"
+      ],
+      "tail": "\nIdentify the digit associated with item X. Answer:",
+      "query": "X",
+      "scan": [
+        [
+          2,
+          4,
+          0,
+          3,
+          1
+        ],
+        [
+          3,
+          0,
+          2,
+          1,
+          4
+        ],
+        [
+          0,
+          4,
+          1,
+          2,
+          3
+        ]
+      ],
+      "fallback": [
+        3,
+        1,
+        0,
+        4,
+        2
+      ],
+      "target": [
+        0,
+        0,
+        3
+      ],
+      "goal": "4",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            4
+          ],
+          [
+            2,
+            1,
+            3
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "A",
+          "y",
+          "2"
+        ],
+        [
+          "C",
+          "c",
+          "5"
+        ],
+        [
+          "X",
+          "w",
+          "4"
+        ],
+        [
+          "Y",
+          "z",
+          "3"
+        ],
+        [
+          "Z",
+          "x",
+          "7"
+        ]
+      ]
+    },
+    {
+      "split": "stress",
+      "g": 26,
+      "batch": 3,
+      "n": 5,
+      "domain": 0,
+      "reverse": 1,
+      "text": "Use the following pairs. Identify the digit associated with item Y. Give just one digit.\nfolder to digit:\nw : 2\nb : 3\ny : 1\na : 7\nz : 9\nitem to folder:\nB : y\nA : z\nC : b\nY : w\nX : a\n",
+      "cols": [
+        [
+          "B",
+          "A",
+          "C",
+          "Y",
+          "X"
+        ],
+        [
+          "y",
+          "z",
+          "b",
+          "w",
+          "a"
+        ],
+        [
+          "2",
+          "3",
+          "1",
+          "7",
+          "9"
+        ]
+      ],
+      "offsets": [
+        [
+          152,
+          158,
+          164,
+          170,
+          176
+        ],
+        [
+          156,
+          162,
+          168,
+          174,
+          180
+        ],
+        [
+          110,
+          116,
+          122,
+          128,
+          134
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on item Y. Ignore the other items.",
+        "\nRecheck these assignments: B : y, A : z, C : b, Y : w, X : a",
+        "\nRecheck these digits: w : 2, b : 3, y : 1, a : 7, z : 9",
+        "\nRead all entries again:\nUse the following pairs. Identify the digit associated with item Y. Give just one digit.\nfolder to digit:\nw : 2\nb : 3\ny : 1\na : 7\nz : 9\nitem to folder:\nB : y\nA : z\nC : b\nY : w\nX : a\n"
+      ],
+      "tail": "\nIdentify the digit associated with item Y. Answer:",
+      "query": "Y",
+      "scan": [
+        [
+          4,
+          3,
+          1,
+          0,
+          2
+        ],
+        [
+          2,
+          1,
+          4,
+          0,
+          3
+        ],
+        [
+          2,
+          4,
+          3,
+          0,
+          1
+        ]
+      ],
+      "fallback": [
+        3,
+        2,
+        1,
+        0,
+        4
+      ],
+      "target": [
+        3,
+        3,
+        0
+      ],
+      "goal": "2",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            3
+          ],
+          [
+            2,
+            0,
+            2
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "A",
+          "z",
+          "9"
+        ],
+        [
+          "B",
+          "y",
+          "1"
+        ],
+        [
+          "C",
+          "b",
+          "3"
+        ],
+        [
+          "X",
+          "a",
+          "7"
+        ],
+        [
+          "Y",
+          "w",
+          "2"
+        ]
+      ]
+    },
+    {
+      "split": "stress",
+      "g": 27,
+      "batch": 3,
+      "n": 4,
+      "domain": 0,
+      "reverse": 1,
+      "text": "Use the following pairs. Identify the digit associated with item Y. Give just one digit.\nfolder to digit:\nx : 1\nw : 4\nz : 9\nb : 7\nitem to folder:\nC : w\nY : x\nA : b\nX : z\n",
+      "cols": [
+        [
+          "C",
+          "Y",
+          "A",
+          "X"
+        ],
+        [
+          "w",
+          "x",
+          "b",
+          "z"
+        ],
+        [
+          "1",
+          "4",
+          "9",
+          "7"
+        ]
+      ],
+      "offsets": [
+        [
+          146,
+          152,
+          158,
+          164
+        ],
+        [
+          150,
+          156,
+          162,
+          168
+        ],
+        [
+          110,
+          116,
+          122,
+          128
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on item Y. Ignore the other items.",
+        "\nRecheck these assignments: C : w, Y : x, A : b, X : z",
+        "\nRecheck these digits: x : 1, w : 4, z : 9, b : 7",
+        "\nRead all entries again:\nUse the following pairs. Identify the digit associated with item Y. Give just one digit.\nfolder to digit:\nx : 1\nw : 4\nz : 9\nb : 7\nitem to folder:\nC : w\nY : x\nA : b\nX : z\n"
+      ],
+      "tail": "\nIdentify the digit associated with item Y. Answer:",
+      "query": "Y",
+      "scan": [
+        [
+          2,
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          3,
+          2,
+          1
+        ],
+        [
+          1,
+          2,
+          0,
+          3
+        ]
+      ],
+      "fallback": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "target": [
+        1,
+        1,
+        0
+      ],
+      "goal": "1",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            2
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "A",
+          "b",
+          "7"
+        ],
+        [
+          "C",
+          "w",
+          "4"
+        ],
+        [
+          "X",
+          "z",
+          "9"
+        ],
+        [
+          "Y",
+          "x",
+          "1"
+        ]
+      ]
+    },
+    {
+      "split": "stress",
+      "g": 28,
+      "batch": 3,
+      "n": 4,
+      "domain": 1,
+      "reverse": 0,
+      "text": "Use the following pairs. Identify the digit associated with ticket Y. Give just one digit.\nticket to desk:\nZ : x\nB : c\nY : w\nA : b\ndesk to digit:\nx : 4\nc : 8\nb : 1\nw : 5\n",
+      "cols": [
+        [
+          "Z",
+          "B",
+          "Y",
+          "A"
+        ],
+        [
+          "x",
+          "c",
+          "w",
+          "b"
+        ],
+        [
+          "4",
+          "8",
+          "1",
+          "5"
+        ]
+      ],
+      "offsets": [
+        [
+          107,
+          113,
+          119,
+          125
+        ],
+        [
+          111,
+          117,
+          123,
+          129
+        ],
+        [
+          150,
+          156,
+          162,
+          168
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on ticket Y. Ignore the other tickets.",
+        "\nRecheck these assignments: Z : x, B : c, Y : w, A : b",
+        "\nRecheck these digits: x : 4, c : 8, b : 1, w : 5",
+        "\nRead all entries again:\nUse the following pairs. Identify the digit associated with ticket Y. Give just one digit.\nticket to desk:\nZ : x\nB : c\nY : w\nA : b\ndesk to digit:\nx : 4\nc : 8\nb : 1\nw : 5\n"
+      ],
+      "tail": "\nIdentify the digit associated with ticket Y. Answer:",
+      "query": "Y",
+      "scan": [
+        [
+          0,
+          1,
+          3,
+          2
+        ],
+        [
+          1,
+          2,
+          0,
+          3
+        ],
+        [
+          3,
+          0,
+          1,
+          2
+        ]
+      ],
+      "fallback": [
+        2,
+        3,
+        1,
+        0
+      ],
+      "target": [
+        2,
+        2,
+        3
+      ],
+      "goal": "5",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            0,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            2,
+            0,
+            3
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "A",
+          "b",
+          "1"
+        ],
+        [
+          "B",
+          "c",
+          "8"
+        ],
+        [
+          "Y",
+          "w",
+          "5"
+        ],
+        [
+          "Z",
+          "x",
+          "4"
+        ]
+      ]
+    },
+    {
+      "split": "stress",
+      "g": 29,
+      "batch": 3,
+      "n": 5,
+      "domain": 1,
+      "reverse": 0,
+      "text": "Use the following pairs. Identify the digit associated with ticket Y. Give just one digit.\nticket to desk:\nW : c\nX : w\nC : b\nY : z\nA : y\ndesk to digit:\ny : 3\nc : 9\nw : 2\nb : 7\nz : 6\n",
+      "cols": [
+        [
+          "W",
+          "X",
+          "C",
+          "Y",
+          "A"
+        ],
+        [
+          "c",
+          "w",
+          "b",
+          "z",
+          "y"
+        ],
+        [
+          "3",
+          "9",
+          "2",
+          "7",
+          "6"
+        ]
+      ],
+      "offsets": [
+        [
+          107,
+          113,
+          119,
+          125,
+          131
+        ],
+        [
+          111,
+          117,
+          123,
+          129,
+          135
+        ],
+        [
+          156,
+          162,
+          168,
+          174,
+          180
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on ticket Y. Ignore the other tickets.",
+        "\nRecheck these assignments: W : c, X : w, C : b, Y : z, A : y",
+        "\nRecheck these digits: y : 3, c : 9, w : 2, b : 7, z : 6",
+        "\nRead all entries again:\nUse the following pairs. Identify the digit associated with ticket Y. Give just one digit.\nticket to desk:\nW : c\nX : w\nC : b\nY : z\nA : y\ndesk to digit:\ny : 3\nc : 9\nw : 2\nb : 7\nz : 6\n"
+      ],
+      "tail": "\nIdentify the digit associated with ticket Y. Answer:",
+      "query": "Y",
+      "scan": [
+        [
+          4,
+          0,
+          3,
+          2,
+          1
+        ],
+        [
+          1,
+          4,
+          3,
+          2,
+          0
+        ],
+        [
+          2,
+          4,
+          1,
+          3,
+          0
+        ]
+      ],
+      "fallback": [
+        1,
+        4,
+        2,
+        3,
+        0
+      ],
+      "target": [
+        3,
+        3,
+        4
+      ],
+      "goal": "6",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            3,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            3
+          ],
+          [
+            2,
+            2,
+            4
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "A",
+          "y",
+          "3"
+        ],
+        [
+          "C",
+          "b",
+          "7"
+        ],
+        [
+          "W",
+          "c",
+          "9"
+        ],
+        [
+          "X",
+          "w",
+          "2"
+        ],
+        [
+          "Y",
+          "z",
+          "6"
+        ]
+      ]
+    },
+    {
+      "split": "stress",
+      "g": 30,
+      "batch": 3,
+      "n": 4,
+      "domain": 1,
+      "reverse": 1,
+      "text": "Use the following pairs. Identify the digit associated with ticket Y. Give just one digit.\ndesk to digit:\nc : 9\nw : 5\nx : 3\na : 7\nticket to desk:\nB : w\nY : a\nX : x\nA : c\n",
+      "cols": [
+        [
+          "B",
+          "Y",
+          "X",
+          "A"
+        ],
+        [
+          "w",
+          "a",
+          "x",
+          "c"
+        ],
+        [
+          "9",
+          "5",
+          "3",
+          "7"
+        ]
+      ],
+      "offsets": [
+        [
+          146,
+          152,
+          158,
+          164
+        ],
+        [
+          150,
+          156,
+          162,
+          168
+        ],
+        [
+          110,
+          116,
+          122,
+          128
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on ticket Y. Ignore the other tickets.",
+        "\nRecheck these assignments: B : w, Y : a, X : x, A : c",
+        "\nRecheck these digits: c : 9, w : 5, x : 3, a : 7",
+        "\nRead all entries again:\nUse the following pairs. Identify the digit associated with ticket Y. Give just one digit.\ndesk to digit:\nc : 9\nw : 5\nx : 3\na : 7\nticket to desk:\nB : w\nY : a\nX : x\nA : c\n"
+      ],
+      "tail": "\nIdentify the digit associated with ticket Y. Answer:",
+      "query": "Y",
+      "scan": [
+        [
+          2,
+          3,
+          1,
+          0
+        ],
+        [
+          2,
+          3,
+          1,
+          0
+        ],
+        [
+          2,
+          1,
+          3,
+          0
+        ]
+      ],
+      "fallback": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "target": [
+        1,
+        1,
+        3
+      ],
+      "goal": "7",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            0,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "A",
+          "c",
+          "9"
+        ],
+        [
+          "B",
+          "w",
+          "5"
+        ],
+        [
+          "X",
+          "x",
+          "3"
+        ],
+        [
+          "Y",
+          "a",
+          "7"
+        ]
+      ]
+    },
+    {
+      "split": "stress",
+      "g": 31,
+      "batch": 3,
+      "n": 4,
+      "domain": 0,
+      "reverse": 0,
+      "text": "Use the following pairs. Identify the digit associated with item Z. Give just one digit.\nitem to folder:\nW : y\nB : z\nZ : x\nX : b\nfolder to digit:\nb : 9\ny : 1\nx : 3\nz : 8\n",
+      "cols": [
+        [
+          "W",
+          "B",
+          "Z",
+          "X"
+        ],
+        [
+          "y",
+          "z",
+          "x",
+          "b"
+        ],
+        [
+          "9",
+          "1",
+          "3",
+          "8"
+        ]
+      ],
+      "offsets": [
+        [
+          105,
+          111,
+          117,
+          123
+        ],
+        [
+          109,
+          115,
+          121,
+          127
+        ],
+        [
+          150,
+          156,
+          162,
+          168
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on item Z. Ignore the other items.",
+        "\nRecheck these assignments: W : y, B : z, Z : x, X : b",
+        "\nRecheck these digits: b : 9, y : 1, x : 3, z : 8",
+        "\nRead all entries again:\nUse the following pairs. Identify the digit associated with item Z. Give just one digit.\nitem to folder:\nW : y\nB : z\nZ : x\nX : b\nfolder to digit:\nb : 9\ny : 1\nx : 3\nz : 8\n"
+      ],
+      "tail": "\nIdentify the digit associated with item Z. Answer:",
+      "query": "Z",
+      "scan": [
+        [
+          3,
+          2,
+          0,
+          1
+        ],
+        [
+          0,
+          3,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          0,
+          1
+        ]
+      ],
+      "fallback": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "target": [
+        2,
+        2,
+        2
+      ],
+      "goal": "3",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            2,
+            2,
+            3
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "B",
+          "z",
+          "8"
+        ],
+        [
+          "W",
+          "y",
+          "1"
+        ],
+        [
+          "X",
+          "b",
+          "9"
+        ],
+        [
+          "Z",
+          "x",
+          "3"
+        ]
+      ]
+    },
+    {
+      "split": "stress",
+      "g": 32,
+      "batch": 4,
+      "n": 4,
+      "domain": 1,
+      "reverse": 0,
+      "text": "Use the following pairs. Get the digit corresponding to ticket X. Give just one digit.\nticket to desk:\nA : w\nC : z\nW : c\nX : y\ndesk to digit:\ny : 2\nc : 9\nw : 3\nz : 7\n",
+      "cols": [
+        [
+          "A",
+          "C",
+          "W",
+          "X"
+        ],
+        [
+          "w",
+          "z",
+          "c",
+          "y"
+        ],
+        [
+          "2",
+          "9",
+          "3",
+          "7"
+        ]
+      ],
+      "offsets": [
+        [
+          103,
+          109,
+          115,
+          121
+        ],
+        [
+          107,
+          113,
+          119,
+          125
+        ],
+        [
+          146,
+          152,
+          158,
+          164
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on ticket X. Ignore the other tickets.",
+        "\nRecheck these assignments: A : w, C : z, W : c, X : y",
+        "\nRecheck these digits: y : 2, c : 9, w : 3, z : 7",
+        "\nRead all entries again:\nUse the following pairs. Get the digit corresponding to ticket X. Give just one digit.\nticket to desk:\nA : w\nC : z\nW : c\nX : y\ndesk to digit:\ny : 2\nc : 9\nw : 3\nz : 7\n"
+      ],
+      "tail": "\nGet the digit corresponding to ticket X. Answer:",
+      "query": "X",
+      "scan": [
+        [
+          0,
+          1,
+          3,
+          2
+        ],
+        [
+          2,
+          0,
+          3,
+          1
+        ],
+        [
+          3,
+          1,
+          2,
+          0
+        ]
+      ],
+      "fallback": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "target": [
+        3,
+        3,
+        0
+      ],
+      "goal": "2",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            0,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            3
+          ],
+          [
+            2,
+            0,
+            1
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "A",
+          "w",
+          "3"
+        ],
+        [
+          "C",
+          "z",
+          "7"
+        ],
+        [
+          "W",
+          "c",
+          "9"
+        ],
+        [
+          "X",
+          "y",
+          "2"
+        ]
+      ]
+    },
+    {
+      "split": "stress",
+      "g": 33,
+      "batch": 4,
+      "n": 4,
+      "domain": 0,
+      "reverse": 0,
+      "text": "Use the following pairs. Get the digit corresponding to item A. Give just one digit.\nitem to folder:\nC : c\nA : w\nY : b\nB : y\nfolder to digit:\nc : 9\nw : 8\ny : 3\nb : 2\n",
+      "cols": [
+        [
+          "C",
+          "A",
+          "Y",
+          "B"
+        ],
+        [
+          "c",
+          "w",
+          "b",
+          "y"
+        ],
+        [
+          "9",
+          "8",
+          "3",
+          "2"
+        ]
+      ],
+      "offsets": [
+        [
+          101,
+          107,
+          113,
+          119
+        ],
+        [
+          105,
+          111,
+          117,
+          123
+        ],
+        [
+          146,
+          152,
+          158,
+          164
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on item A. Ignore the other items.",
+        "\nRecheck these assignments: C : c, A : w, Y : b, B : y",
+        "\nRecheck these digits: c : 9, w : 8, y : 3, b : 2",
+        "\nRead all entries again:\nUse the following pairs. Get the digit corresponding to item A. Give just one digit.\nitem to folder:\nC : c\nA : w\nY : b\nB : y\nfolder to digit:\nc : 9\nw : 8\ny : 3\nb : 2\n"
+      ],
+      "tail": "\nGet the digit corresponding to item A. Answer:",
+      "query": "A",
+      "scan": [
+        [
+          3,
+          0,
+          1,
+          2
+        ],
+        [
+          2,
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          0,
+          2,
+          1
+        ]
+      ],
+      "fallback": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "target": [
+        1,
+        1,
+        1
+      ],
+      "goal": "8",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            1,
+            1,
+            2
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "A",
+          "w",
+          "8"
+        ],
+        [
+          "B",
+          "y",
+          "3"
+        ],
+        [
+          "C",
+          "c",
+          "9"
+        ],
+        [
+          "Y",
+          "b",
+          "2"
+        ]
+      ]
+    },
+    {
+      "split": "stress",
+      "g": 34,
+      "batch": 4,
+      "n": 5,
+      "domain": 1,
+      "reverse": 0,
+      "text": "Use the following pairs. Get the digit corresponding to ticket W. Give just one digit.\nticket to desk:\nC : w\nW : b\nZ : z\nB : c\nA : x\ndesk to digit:\nb : 6\nc : 4\nw : 1\nz : 3\nx : 9\n",
+      "cols": [
+        [
+          "C",
+          "W",
+          "Z",
+          "B",
+          "A"
+        ],
+        [
+          "w",
+          "b",
+          "z",
+          "c",
+          "x"
+        ],
+        [
+          "6",
+          "4",
+          "1",
+          "3",
+          "9"
+        ]
+      ],
+      "offsets": [
+        [
+          103,
+          109,
+          115,
+          121,
+          127
+        ],
+        [
+          107,
+          113,
+          119,
+          125,
+          131
+        ],
+        [
+          152,
+          158,
+          164,
+          170,
+          176
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on ticket W. Ignore the other tickets.",
+        "\nRecheck these assignments: C : w, W : b, Z : z, B : c, A : x",
+        "\nRecheck these digits: b : 6, c : 4, w : 1, z : 3, x : 9",
+        "\nRead all entries again:\nUse the following pairs. Get the digit corresponding to ticket W. Give just one digit.\nticket to desk:\nC : w\nW : b\nZ : z\nB : c\nA : x\ndesk to digit:\nb : 6\nc : 4\nw : 1\nz : 3\nx : 9\n"
+      ],
+      "tail": "\nGet the digit corresponding to ticket W. Answer:",
+      "query": "W",
+      "scan": [
+        [
+          2,
+          3,
+          0,
+          1,
+          4
+        ],
+        [
+          0,
+          3,
+          1,
+          2,
+          4
+        ],
+        [
+          0,
+          2,
+          1,
+          3,
+          4
+        ]
+      ],
+      "fallback": [
+        4,
+        0,
+        1,
+        3,
+        2
+      ],
+      "target": [
+        1,
+        1,
+        0
+      ],
+      "goal": "6",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            2,
+            0,
+            2
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "A",
+          "x",
+          "9"
+        ],
+        [
+          "B",
+          "c",
+          "4"
+        ],
+        [
+          "C",
+          "w",
+          "1"
+        ],
+        [
+          "W",
+          "b",
+          "6"
+        ],
+        [
+          "Z",
+          "z",
+          "3"
+        ]
+      ]
+    },
+    {
+      "split": "stress",
+      "g": 35,
+      "batch": 4,
+      "n": 5,
+      "domain": 1,
+      "reverse": 1,
+      "text": "Use the following pairs. Get the digit corresponding to ticket W. Give just one digit.\ndesk to digit:\na : 2\ny : 3\nx : 5\nw : 4\nb : 9\nticket to desk:\nZ : a\nW : x\nX : y\nY : w\nB : b\n",
+      "cols": [
+        [
+          "Z",
+          "W",
+          "X",
+          "Y",
+          "B"
+        ],
+        [
+          "a",
+          "x",
+          "y",
+          "w",
+          "b"
+        ],
+        [
+          "2",
+          "3",
+          "5",
+          "4",
+          "9"
+        ]
+      ],
+      "offsets": [
+        [
+          148,
+          154,
+          160,
+          166,
+          172
+        ],
+        [
+          152,
+          158,
+          164,
+          170,
+          176
+        ],
+        [
+          106,
+          112,
+          118,
+          124,
+          130
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on ticket W. Ignore the other tickets.",
+        "\nRecheck these assignments: Z : a, W : x, X : y, Y : w, B : b",
+        "\nRecheck these digits: a : 2, y : 3, x : 5, w : 4, b : 9",
+        "\nRead all entries again:\nUse the following pairs. Get the digit corresponding to ticket W. Give just one digit.\ndesk to digit:\na : 2\ny : 3\nx : 5\nw : 4\nb : 9\nticket to desk:\nZ : a\nW : x\nX : y\nY : w\nB : b\n"
+      ],
+      "tail": "\nGet the digit corresponding to ticket W. Answer:",
+      "query": "W",
+      "scan": [
+        [
+          1,
+          0,
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          4,
+          3,
+          2,
+          0
+        ],
+        [
+          2,
+          1,
+          4,
+          3,
+          0
+        ]
+      ],
+      "fallback": [
+        2,
+        3,
+        0,
+        1,
+        4
+      ],
+      "target": [
+        1,
+        1,
+        2
+      ],
+      "goal": "5",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            4
+          ],
+          [
+            2,
+            1,
+            2
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "B",
+          "b",
+          "9"
+        ],
+        [
+          "W",
+          "x",
+          "5"
+        ],
+        [
+          "X",
+          "y",
+          "3"
+        ],
+        [
+          "Y",
+          "w",
+          "4"
+        ],
+        [
+          "Z",
+          "a",
+          "2"
+        ]
+      ]
+    },
+    {
+      "split": "stress",
+      "g": 36,
+      "batch": 4,
+      "n": 5,
+      "domain": 0,
+      "reverse": 0,
+      "text": "Use the following pairs. Get the digit corresponding to item C. Give just one digit.\nitem to folder:\nZ : b\nY : c\nC : y\nA : a\nX : w\nfolder to digit:\nb : 3\nw : 5\na : 8\ny : 4\nc : 6\n",
+      "cols": [
+        [
+          "Z",
+          "Y",
+          "C",
+          "A",
+          "X"
+        ],
+        [
+          "b",
+          "c",
+          "y",
+          "a",
+          "w"
+        ],
+        [
+          "3",
+          "5",
+          "8",
+          "4",
+          "6"
+        ]
+      ],
+      "offsets": [
+        [
+          101,
+          107,
+          113,
+          119,
+          125
+        ],
+        [
+          105,
+          111,
+          117,
+          123,
+          129
+        ],
+        [
+          152,
+          158,
+          164,
+          170,
+          176
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on item C. Ignore the other items.",
+        "\nRecheck these assignments: Z : b, Y : c, C : y, A : a, X : w",
+        "\nRecheck these digits: b : 3, w : 5, a : 8, y : 4, c : 6",
+        "\nRead all entries again:\nUse the following pairs. Get the digit corresponding to item C. Give just one digit.\nitem to folder:\nZ : b\nY : c\nC : y\nA : a\nX : w\nfolder to digit:\nb : 3\nw : 5\na : 8\ny : 4\nc : 6\n"
+      ],
+      "tail": "\nGet the digit corresponding to item C. Answer:",
+      "query": "C",
+      "scan": [
+        [
+          2,
+          0,
+          4,
+          3,
+          1
+        ],
+        [
+          4,
+          1,
+          2,
+          3,
+          0
+        ],
+        [
+          1,
+          3,
+          0,
+          2,
+          4
+        ]
+      ],
+      "fallback": [
+        0,
+        4,
+        3,
+        1,
+        2
+      ],
+      "target": [
+        2,
+        2,
+        3
+      ],
+      "goal": "4",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            0,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            4
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "A",
+          "a",
+          "8"
+        ],
+        [
+          "C",
+          "y",
+          "4"
+        ],
+        [
+          "X",
+          "w",
+          "5"
+        ],
+        [
+          "Y",
+          "c",
+          "6"
+        ],
+        [
+          "Z",
+          "b",
+          "3"
+        ]
+      ]
+    },
+    {
+      "split": "stress",
+      "g": 37,
+      "batch": 4,
+      "n": 4,
+      "domain": 0,
+      "reverse": 1,
+      "text": "Use the following pairs. Get the digit corresponding to item C. Give just one digit.\nfolder to digit:\nb : 1\nx : 8\na : 4\nw : 5\nitem to folder:\nC : w\nA : x\nB : a\nX : b\n",
+      "cols": [
+        [
+          "C",
+          "A",
+          "B",
+          "X"
+        ],
+        [
+          "w",
+          "x",
+          "a",
+          "b"
+        ],
+        [
+          "1",
+          "8",
+          "4",
+          "5"
+        ]
+      ],
+      "offsets": [
+        [
+          142,
+          148,
+          154,
+          160
+        ],
+        [
+          146,
+          152,
+          158,
+          164
+        ],
+        [
+          106,
+          112,
+          118,
+          124
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on item C. Ignore the other items.",
+        "\nRecheck these assignments: C : w, A : x, B : a, X : b",
+        "\nRecheck these digits: b : 1, x : 8, a : 4, w : 5",
+        "\nRead all entries again:\nUse the following pairs. Get the digit corresponding to item C. Give just one digit.\nfolder to digit:\nb : 1\nx : 8\na : 4\nw : 5\nitem to folder:\nC : w\nA : x\nB : a\nX : b\n"
+      ],
+      "tail": "\nGet the digit corresponding to item C. Answer:",
+      "query": "C",
+      "scan": [
+        [
+          2,
+          0,
+          3,
+          1
+        ],
+        [
+          0,
+          2,
+          1,
+          3
+        ],
+        [
+          0,
+          3,
+          2,
+          1
+        ]
+      ],
+      "fallback": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "target": [
+        0,
+        0,
+        3
+      ],
+      "goal": "5",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            2,
+            1,
+            3
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "A",
+          "x",
+          "8"
+        ],
+        [
+          "B",
+          "a",
+          "4"
+        ],
+        [
+          "C",
+          "w",
+          "5"
+        ],
+        [
+          "X",
+          "b",
+          "1"
+        ]
+      ]
+    },
+    {
+      "split": "stress",
+      "g": 38,
+      "batch": 4,
+      "n": 5,
+      "domain": 0,
+      "reverse": 1,
+      "text": "Use the following pairs. Get the digit corresponding to item B. Give just one digit.\nfolder to digit:\nb : 2\ny : 6\na : 3\nx : 5\nw : 9\nitem to folder:\nW : a\nY : x\nX : b\nC : w\nB : y\n",
+      "cols": [
+        [
+          "W",
+          "Y",
+          "X",
+          "C",
+          "B"
+        ],
+        [
+          "a",
+          "x",
+          "b",
+          "w",
+          "y"
+        ],
+        [
+          "2",
+          "6",
+          "3",
+          "5",
+          "9"
+        ]
+      ],
+      "offsets": [
+        [
+          148,
+          154,
+          160,
+          166,
+          172
+        ],
+        [
+          152,
+          158,
+          164,
+          170,
+          176
+        ],
+        [
+          106,
+          112,
+          118,
+          124,
+          130
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on item B. Ignore the other items.",
+        "\nRecheck these assignments: W : a, Y : x, X : b, C : w, B : y",
+        "\nRecheck these digits: b : 2, y : 6, a : 3, x : 5, w : 9",
+        "\nRead all entries again:\nUse the following pairs. Get the digit corresponding to item B. Give just one digit.\nfolder to digit:\nb : 2\ny : 6\na : 3\nx : 5\nw : 9\nitem to folder:\nW : a\nY : x\nX : b\nC : w\nB : y\n"
+      ],
+      "tail": "\nGet the digit corresponding to item B. Answer:",
+      "query": "B",
+      "scan": [
+        [
+          4,
+          3,
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          3,
+          2,
+          1,
+          4
+        ],
+        [
+          2,
+          4,
+          3,
+          1,
+          0
+        ]
+      ],
+      "fallback": [
+        0,
+        4,
+        1,
+        2,
+        3
+      ],
+      "target": [
+        4,
+        4,
+        1
+      ],
+      "goal": "6",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            4
+          ],
+          [
+            2,
+            1,
+            2
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "B",
+          "y",
+          "6"
+        ],
+        [
+          "C",
+          "w",
+          "9"
+        ],
+        [
+          "W",
+          "a",
+          "3"
+        ],
+        [
+          "X",
+          "b",
+          "2"
+        ],
+        [
+          "Y",
+          "x",
+          "5"
+        ]
+      ]
+    },
+    {
+      "split": "stress",
+      "g": 39,
+      "batch": 4,
+      "n": 4,
+      "domain": 1,
+      "reverse": 1,
+      "text": "Use the following pairs. Get the digit corresponding to ticket C. Give just one digit.\ndesk to digit:\nb : 2\nz : 3\nx : 6\nc : 8\nticket to desk:\nB : b\nC : c\nA : x\nY : z\n",
+      "cols": [
+        [
+          "B",
+          "C",
+          "A",
+          "Y"
+        ],
+        [
+          "b",
+          "c",
+          "x",
+          "z"
+        ],
+        [
+          "2",
+          "3",
+          "6",
+          "8"
+        ]
+      ],
+      "offsets": [
+        [
+          142,
+          148,
+          154,
+          160
+        ],
+        [
+          146,
+          152,
+          158,
+          164
+        ],
+        [
+          106,
+          112,
+          118,
+          124
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on ticket C. Ignore the other tickets.",
+        "\nRecheck these assignments: B : b, C : c, A : x, Y : z",
+        "\nRecheck these digits: b : 2, z : 3, x : 6, c : 8",
+        "\nRead all entries again:\nUse the following pairs. Get the digit corresponding to ticket C. Give just one digit.\ndesk to digit:\nb : 2\nz : 3\nx : 6\nc : 8\nticket to desk:\nB : b\nC : c\nA : x\nY : z\n"
+      ],
+      "tail": "\nGet the digit corresponding to ticket C. Answer:",
+      "query": "C",
+      "scan": [
+        [
+          3,
+          0,
+          1,
+          2
+        ],
+        [
+          2,
+          3,
+          0,
+          1
+        ],
+        [
+          1,
+          3,
+          2,
+          0
+        ]
+      ],
+      "fallback": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "target": [
+        1,
+        1,
+        3
+      ],
+      "goal": "8",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "A",
+          "x",
+          "6"
+        ],
+        [
+          "B",
+          "b",
+          "2"
+        ],
+        [
+          "C",
+          "c",
+          "8"
+        ],
+        [
+          "Y",
+          "z",
+          "3"
+        ]
+      ]
+    },
+    {
+      "split": "stress",
+      "g": 40,
+      "batch": 5,
+      "n": 4,
+      "domain": 0,
+      "reverse": 1,
+      "text": "Use the following pairs. Identify the digit associated with item A. Respond with a single digit.\nfolder to digit:\nc : 9\ny : 3\nz : 7\nb : 1\nitem to folder:\nA : z\nB : y\nC : c\nW : b\n",
+      "cols": [
+        [
+          "A",
+          "B",
+          "C",
+          "W"
+        ],
+        [
+          "z",
+          "y",
+          "c",
+          "b"
+        ],
+        [
+          "9",
+          "3",
+          "7",
+          "1"
+        ]
+      ],
+      "offsets": [
+        [
+          154,
+          160,
+          166,
+          172
+        ],
+        [
+          158,
+          164,
+          170,
+          176
+        ],
+        [
+          118,
+          124,
+          130,
+          136
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on item A. Ignore the other items.",
+        "\nRecheck these assignments: A : z, B : y, C : c, W : b",
+        "\nRecheck these digits: c : 9, y : 3, z : 7, b : 1",
+        "\nRead all entries again:\nUse the following pairs. Identify the digit associated with item A. Respond with a single digit.\nfolder to digit:\nc : 9\ny : 3\nz : 7\nb : 1\nitem to folder:\nA : z\nB : y\nC : c\nW : b\n"
+      ],
+      "tail": "\nIdentify the digit associated with item A. Answer:",
+      "query": "A",
+      "scan": [
+        [
+          2,
+          1,
+          3,
+          0
+        ],
+        [
+          3,
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          0,
+          3,
+          2
+        ]
+      ],
+      "fallback": [
+        2,
+        3,
+        1,
+        0
+      ],
+      "target": [
+        0,
+        0,
+        2
+      ],
+      "goal": "7",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            2,
+            0,
+            2
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "A",
+          "z",
+          "7"
+        ],
+        [
+          "B",
+          "y",
+          "3"
+        ],
+        [
+          "C",
+          "c",
+          "9"
+        ],
+        [
+          "W",
+          "b",
+          "1"
+        ]
+      ]
+    },
+    {
+      "split": "stress",
+      "g": 41,
+      "batch": 5,
+      "n": 5,
+      "domain": 0,
+      "reverse": 1,
+      "text": "Use the following pairs. Identify the digit associated with item A. Respond with a single digit.\nfolder to digit:\nz : 9\nb : 4\nx : 8\na : 5\ny : 2\nitem to folder:\nB : x\nZ : z\nC : a\nA : b\nX : y\n",
+      "cols": [
+        [
+          "B",
+          "Z",
+          "C",
+          "A",
+          "X"
+        ],
+        [
+          "x",
+          "z",
+          "a",
+          "b",
+          "y"
+        ],
+        [
+          "9",
+          "4",
+          "8",
+          "5",
+          "2"
+        ]
+      ],
+      "offsets": [
+        [
+          160,
+          166,
+          172,
+          178,
+          184
+        ],
+        [
+          164,
+          170,
+          176,
+          182,
+          188
+        ],
+        [
+          118,
+          124,
+          130,
+          136,
+          142
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on item A. Ignore the other items.",
+        "\nRecheck these assignments: B : x, Z : z, C : a, A : b, X : y",
+        "\nRecheck these digits: z : 9, b : 4, x : 8, a : 5, y : 2",
+        "\nRead all entries again:\nUse the following pairs. Identify the digit associated with item A. Respond with a single digit.\nfolder to digit:\nz : 9\nb : 4\nx : 8\na : 5\ny : 2\nitem to folder:\nB : x\nZ : z\nC : a\nA : b\nX : y\n"
+      ],
+      "tail": "\nIdentify the digit associated with item A. Answer:",
+      "query": "A",
+      "scan": [
+        [
+          4,
+          2,
+          3,
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          1,
+          4,
+          3
+        ],
+        [
+          2,
+          4,
+          1,
+          0,
+          3
+        ]
+      ],
+      "fallback": [
+        0,
+        2,
+        3,
+        4,
+        1
+      ],
+      "target": [
+        3,
+        3,
+        1
+      ],
+      "goal": "4",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            3,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            3
+          ],
+          [
+            2,
+            1,
+            3
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "A",
+          "b",
+          "4"
+        ],
+        [
+          "B",
+          "x",
+          "8"
+        ],
+        [
+          "C",
+          "a",
+          "5"
+        ],
+        [
+          "X",
+          "y",
+          "2"
+        ],
+        [
+          "Z",
+          "z",
+          "9"
+        ]
+      ]
+    },
+    {
+      "split": "stress",
+      "g": 42,
+      "batch": 5,
+      "n": 4,
+      "domain": 1,
+      "reverse": 1,
+      "text": "Use the following pairs. Identify the digit associated with ticket W. Respond with a single digit.\ndesk to digit:\nz : 8\ny : 9\nx : 3\nc : 6\nticket to desk:\nZ : y\nB : c\nW : z\nX : x\n",
+      "cols": [
+        [
+          "Z",
+          "B",
+          "W",
+          "X"
+        ],
+        [
+          "y",
+          "c",
+          "z",
+          "x"
+        ],
+        [
+          "8",
+          "9",
+          "3",
+          "6"
+        ]
+      ],
+      "offsets": [
+        [
+          154,
+          160,
+          166,
+          172
+        ],
+        [
+          158,
+          164,
+          170,
+          176
+        ],
+        [
+          118,
+          124,
+          130,
+          136
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on ticket W. Ignore the other tickets.",
+        "\nRecheck these assignments: Z : y, B : c, W : z, X : x",
+        "\nRecheck these digits: z : 8, y : 9, x : 3, c : 6",
+        "\nRead all entries again:\nUse the following pairs. Identify the digit associated with ticket W. Respond with a single digit.\ndesk to digit:\nz : 8\ny : 9\nx : 3\nc : 6\nticket to desk:\nZ : y\nB : c\nW : z\nX : x\n"
+      ],
+      "tail": "\nIdentify the digit associated with ticket W. Answer:",
+      "query": "W",
+      "scan": [
+        [
+          2,
+          0,
+          1,
+          3
+        ],
+        [
+          1,
+          2,
+          3,
+          0
+        ],
+        [
+          0,
+          2,
+          3,
+          1
+        ]
+      ],
+      "fallback": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "target": [
+        2,
+        2,
+        0
+      ],
+      "goal": "8",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            0,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            1,
+            0,
+            2
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "B",
+          "c",
+          "6"
+        ],
+        [
+          "W",
+          "z",
+          "8"
+        ],
+        [
+          "X",
+          "x",
+          "3"
+        ],
+        [
+          "Z",
+          "y",
+          "9"
+        ]
+      ]
+    },
+    {
+      "split": "stress",
+      "g": 43,
+      "batch": 5,
+      "n": 5,
+      "domain": 1,
+      "reverse": 1,
+      "text": "Use the following pairs. Identify the digit associated with ticket A. Respond with a single digit.\ndesk to digit:\na : 5\nz : 8\nc : 6\ny : 7\nx : 3\nticket to desk:\nX : x\nC : a\nY : c\nW : y\nA : z\n",
+      "cols": [
+        [
+          "X",
+          "C",
+          "Y",
+          "W",
+          "A"
+        ],
+        [
+          "x",
+          "a",
+          "c",
+          "y",
+          "z"
+        ],
+        [
+          "5",
+          "8",
+          "6",
+          "7",
+          "3"
+        ]
+      ],
+      "offsets": [
+        [
+          160,
+          166,
+          172,
+          178,
+          184
+        ],
+        [
+          164,
+          170,
+          176,
+          182,
+          188
+        ],
+        [
+          118,
+          124,
+          130,
+          136,
+          142
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on ticket A. Ignore the other tickets.",
+        "\nRecheck these assignments: X : x, C : a, Y : c, W : y, A : z",
+        "\nRecheck these digits: a : 5, z : 8, c : 6, y : 7, x : 3",
+        "\nRead all entries again:\nUse the following pairs. Identify the digit associated with ticket A. Respond with a single digit.\ndesk to digit:\na : 5\nz : 8\nc : 6\ny : 7\nx : 3\nticket to desk:\nX : x\nC : a\nY : c\nW : y\nA : z\n"
+      ],
+      "tail": "\nIdentify the digit associated with ticket A. Answer:",
+      "query": "A",
+      "scan": [
+        [
+          0,
+          1,
+          4,
+          3,
+          2
+        ],
+        [
+          4,
+          0,
+          2,
+          1,
+          3
+        ],
+        [
+          2,
+          1,
+          4,
+          0,
+          3
+        ]
+      ],
+      "fallback": [
+        1,
+        4,
+        0,
+        2,
+        3
+      ],
+      "target": [
+        4,
+        4,
+        1
+      ],
+      "goal": "8",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            1,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            2,
+            1,
+            2
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "A",
+          "z",
+          "8"
+        ],
+        [
+          "C",
+          "a",
+          "5"
+        ],
+        [
+          "W",
+          "y",
+          "7"
+        ],
+        [
+          "X",
+          "x",
+          "3"
+        ],
+        [
+          "Y",
+          "c",
+          "6"
+        ]
+      ]
+    },
+    {
+      "split": "stress",
+      "g": 44,
+      "batch": 5,
+      "n": 5,
+      "domain": 1,
+      "reverse": 0,
+      "text": "Use the following pairs. Identify the digit associated with ticket C. Respond with a single digit.\nticket to desk:\nY : b\nC : c\nB : z\nZ : y\nX : w\ndesk to digit:\nw : 7\ny : 1\nc : 9\nz : 4\nb : 6\n",
+      "cols": [
+        [
+          "Y",
+          "C",
+          "B",
+          "Z",
+          "X"
+        ],
+        [
+          "b",
+          "c",
+          "z",
+          "y",
+          "w"
+        ],
+        [
+          "7",
+          "1",
+          "9",
+          "4",
+          "6"
+        ]
+      ],
+      "offsets": [
+        [
+          115,
+          121,
+          127,
+          133,
+          139
+        ],
+        [
+          119,
+          125,
+          131,
+          137,
+          143
+        ],
+        [
+          164,
+          170,
+          176,
+          182,
+          188
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on ticket C. Ignore the other tickets.",
+        "\nRecheck these assignments: Y : b, C : c, B : z, Z : y, X : w",
+        "\nRecheck these digits: w : 7, y : 1, c : 9, z : 4, b : 6",
+        "\nRead all entries again:\nUse the following pairs. Identify the digit associated with ticket C. Respond with a single digit.\nticket to desk:\nY : b\nC : c\nB : z\nZ : y\nX : w\ndesk to digit:\nw : 7\ny : 1\nc : 9\nz : 4\nb : 6\n"
+      ],
+      "tail": "\nIdentify the digit associated with ticket C. Answer:",
+      "query": "C",
+      "scan": [
+        [
+          0,
+          1,
+          4,
+          3,
+          2
+        ],
+        [
+          0,
+          2,
+          4,
+          1,
+          3
+        ],
+        [
+          0,
+          3,
+          1,
+          2,
+          4
+        ]
+      ],
+      "fallback": [
+        1,
+        4,
+        2,
+        0,
+        3
+      ],
+      "target": [
+        1,
+        1,
+        2
+      ],
+      "goal": "9",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            2,
+            1,
+            2
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "B",
+          "z",
+          "4"
+        ],
+        [
+          "C",
+          "c",
+          "9"
+        ],
+        [
+          "X",
+          "w",
+          "7"
+        ],
+        [
+          "Y",
+          "b",
+          "6"
+        ],
+        [
+          "Z",
+          "y",
+          "1"
+        ]
+      ]
+    },
+    {
+      "split": "stress",
+      "g": 45,
+      "batch": 5,
+      "n": 5,
+      "domain": 0,
+      "reverse": 0,
+      "text": "Use the following pairs. Identify the digit associated with item X. Respond with a single digit.\nitem to folder:\nB : y\nY : w\nZ : b\nA : c\nX : a\nfolder to digit:\ny : 9\nc : 3\na : 2\nw : 6\nb : 5\n",
+      "cols": [
+        [
+          "B",
+          "Y",
+          "Z",
+          "A",
+          "X"
+        ],
+        [
+          "y",
+          "w",
+          "b",
+          "c",
+          "a"
+        ],
+        [
+          "9",
+          "3",
+          "2",
+          "6",
+          "5"
+        ]
+      ],
+      "offsets": [
+        [
+          113,
+          119,
+          125,
+          131,
+          137
+        ],
+        [
+          117,
+          123,
+          129,
+          135,
+          141
+        ],
+        [
+          164,
+          170,
+          176,
+          182,
+          188
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on item X. Ignore the other items.",
+        "\nRecheck these assignments: B : y, Y : w, Z : b, A : c, X : a",
+        "\nRecheck these digits: y : 9, c : 3, a : 2, w : 6, b : 5",
+        "\nRead all entries again:\nUse the following pairs. Identify the digit associated with item X. Respond with a single digit.\nitem to folder:\nB : y\nY : w\nZ : b\nA : c\nX : a\nfolder to digit:\ny : 9\nc : 3\na : 2\nw : 6\nb : 5\n"
+      ],
+      "tail": "\nIdentify the digit associated with item X. Answer:",
+      "query": "X",
+      "scan": [
+        [
+          3,
+          2,
+          4,
+          0,
+          1
+        ],
+        [
+          0,
+          4,
+          3,
+          1,
+          2
+        ],
+        [
+          4,
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "fallback": [
+        1,
+        3,
+        4,
+        0,
+        2
+      ],
+      "target": [
+        4,
+        4,
+        2
+      ],
+      "goal": "2",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            1,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            1,
+            2,
+            4
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "A",
+          "c",
+          "3"
+        ],
+        [
+          "B",
+          "y",
+          "9"
+        ],
+        [
+          "X",
+          "a",
+          "2"
+        ],
+        [
+          "Y",
+          "w",
+          "6"
+        ],
+        [
+          "Z",
+          "b",
+          "5"
+        ]
+      ]
+    },
+    {
+      "split": "stress",
+      "g": 46,
+      "batch": 5,
+      "n": 4,
+      "domain": 1,
+      "reverse": 0,
+      "text": "Use the following pairs. Identify the digit associated with ticket B. Respond with a single digit.\nticket to desk:\nB : x\nW : z\nA : b\nY : w\ndesk to digit:\nw : 4\nx : 7\nb : 8\nz : 9\n",
+      "cols": [
+        [
+          "B",
+          "W",
+          "A",
+          "Y"
+        ],
+        [
+          "x",
+          "z",
+          "b",
+          "w"
+        ],
+        [
+          "4",
+          "7",
+          "8",
+          "9"
+        ]
+      ],
+      "offsets": [
+        [
+          115,
+          121,
+          127,
+          133
+        ],
+        [
+          119,
+          125,
+          131,
+          137
+        ],
+        [
+          158,
+          164,
+          170,
+          176
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on ticket B. Ignore the other tickets.",
+        "\nRecheck these assignments: B : x, W : z, A : b, Y : w",
+        "\nRecheck these digits: w : 4, x : 7, b : 8, z : 9",
+        "\nRead all entries again:\nUse the following pairs. Identify the digit associated with ticket B. Respond with a single digit.\nticket to desk:\nB : x\nW : z\nA : b\nY : w\ndesk to digit:\nw : 4\nx : 7\nb : 8\nz : 9\n"
+      ],
+      "tail": "\nIdentify the digit associated with ticket B. Answer:",
+      "query": "B",
+      "scan": [
+        [
+          1,
+          2,
+          0,
+          3
+        ],
+        [
+          1,
+          0,
+          2,
+          3
+        ],
+        [
+          1,
+          0,
+          3,
+          2
+        ]
+      ],
+      "fallback": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "target": [
+        0,
+        0,
+        1
+      ],
+      "goal": "7",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            2,
+            1,
+            2
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "A",
+          "b",
+          "8"
+        ],
+        [
+          "B",
+          "x",
+          "7"
+        ],
+        [
+          "W",
+          "z",
+          "9"
+        ],
+        [
+          "Y",
+          "w",
+          "4"
+        ]
+      ]
+    },
+    {
+      "split": "stress",
+      "g": 47,
+      "batch": 5,
+      "n": 4,
+      "domain": 0,
+      "reverse": 0,
+      "text": "Use the following pairs. Identify the digit associated with item Z. Respond with a single digit.\nitem to folder:\nW : c\nC : w\nB : x\nZ : z\nfolder to digit:\nx : 2\nz : 7\nw : 9\nc : 6\n",
+      "cols": [
+        [
+          "W",
+          "C",
+          "B",
+          "Z"
+        ],
+        [
+          "c",
+          "w",
+          "x",
+          "z"
+        ],
+        [
+          "2",
+          "7",
+          "9",
+          "6"
+        ]
+      ],
+      "offsets": [
+        [
+          113,
+          119,
+          125,
+          131
+        ],
+        [
+          117,
+          123,
+          129,
+          135
+        ],
+        [
+          158,
+          164,
+          170,
+          176
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on item Z. Ignore the other items.",
+        "\nRecheck these assignments: W : c, C : w, B : x, Z : z",
+        "\nRecheck these digits: x : 2, z : 7, w : 9, c : 6",
+        "\nRead all entries again:\nUse the following pairs. Identify the digit associated with item Z. Respond with a single digit.\nitem to folder:\nW : c\nC : w\nB : x\nZ : z\nfolder to digit:\nx : 2\nz : 7\nw : 9\nc : 6\n"
+      ],
+      "tail": "\nIdentify the digit associated with item Z. Answer:",
+      "query": "Z",
+      "scan": [
+        [
+          2,
+          3,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          0,
+          2
+        ],
+        [
+          2,
+          3,
+          0,
+          1
+        ]
+      ],
+      "fallback": [
+        2,
+        1,
+        0,
+        3
+      ],
+      "target": [
+        3,
+        3,
+        1
+      ],
+      "goal": "7",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            3
+          ],
+          [
+            2,
+            1,
+            3
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "B",
+          "x",
+          "2"
+        ],
+        [
+          "C",
+          "w",
+          "9"
+        ],
+        [
+          "W",
+          "c",
+          "6"
+        ],
+        [
+          "Z",
+          "z",
+          "7"
+        ]
+      ]
+    },
+    {
+      "split": "stress",
+      "g": 48,
+      "batch": 6,
+      "n": 4,
+      "domain": 1,
+      "reverse": 1,
+      "text": "Check the two linked tables. Identify the digit associated with ticket Y. Answer with one digit only.\ndesk to digit:\nz : 8\na : 9\nx : 5\ny : 6\nticket to desk:\nX : a\nB : x\nZ : z\nY : y\n",
+      "cols": [
+        [
+          "X",
+          "B",
+          "Z",
+          "Y"
+        ],
+        [
+          "a",
+          "x",
+          "z",
+          "y"
+        ],
+        [
+          "8",
+          "9",
+          "5",
+          "6"
+        ]
+      ],
+      "offsets": [
+        [
+          157,
+          163,
+          169,
+          175
+        ],
+        [
+          161,
+          167,
+          173,
+          179
+        ],
+        [
+          121,
+          127,
+          133,
+          139
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on ticket Y. Ignore the other tickets.",
+        "\nRecheck these assignments: X : a, B : x, Z : z, Y : y",
+        "\nRecheck these digits: z : 8, a : 9, x : 5, y : 6",
+        "\nRead all entries again:\nCheck the two linked tables. Identify the digit associated with ticket Y. Answer with one digit only.\ndesk to digit:\nz : 8\na : 9\nx : 5\ny : 6\nticket to desk:\nX : a\nB : x\nZ : z\nY : y\n"
+      ],
+      "tail": "\nIdentify the digit associated with ticket Y. Answer:",
+      "query": "Y",
+      "scan": [
+        [
+          2,
+          3,
+          0,
+          1
+        ],
+        [
+          1,
+          2,
+          3,
+          0
+        ],
+        [
+          3,
+          2,
+          0,
+          1
+        ]
+      ],
+      "fallback": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "target": [
+        3,
+        3,
+        3
+      ],
+      "goal": "6",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            1,
+            0,
+            3
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "B",
+          "x",
+          "5"
+        ],
+        [
+          "X",
+          "a",
+          "9"
+        ],
+        [
+          "Y",
+          "y",
+          "6"
+        ],
+        [
+          "Z",
+          "z",
+          "8"
+        ]
+      ]
+    },
+    {
+      "split": "stress",
+      "g": 49,
+      "batch": 6,
+      "n": 4,
+      "domain": 1,
+      "reverse": 0,
+      "text": "Check the two linked tables. Identify the digit associated with ticket W. Answer with one digit only.\nticket to desk:\nX : x\nW : b\nZ : c\nC : w\ndesk to digit:\nb : 2\nw : 3\nx : 5\nc : 9\n",
+      "cols": [
+        [
+          "X",
+          "W",
+          "Z",
+          "C"
+        ],
+        [
+          "x",
+          "b",
+          "c",
+          "w"
+        ],
+        [
+          "2",
+          "3",
+          "5",
+          "9"
+        ]
+      ],
+      "offsets": [
+        [
+          118,
+          124,
+          130,
+          136
+        ],
+        [
+          122,
+          128,
+          134,
+          140
+        ],
+        [
+          161,
+          167,
+          173,
+          179
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on ticket W. Ignore the other tickets.",
+        "\nRecheck these assignments: X : x, W : b, Z : c, C : w",
+        "\nRecheck these digits: b : 2, w : 3, x : 5, c : 9",
+        "\nRead all entries again:\nCheck the two linked tables. Identify the digit associated with ticket W. Answer with one digit only.\nticket to desk:\nX : x\nW : b\nZ : c\nC : w\ndesk to digit:\nb : 2\nw : 3\nx : 5\nc : 9\n"
+      ],
+      "tail": "\nIdentify the digit associated with ticket W. Answer:",
+      "query": "W",
+      "scan": [
+        [
+          2,
+          0,
+          3,
+          1
+        ],
+        [
+          3,
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          3,
+          2
+        ]
+      ],
+      "fallback": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "target": [
+        1,
+        1,
+        0
+      ],
+      "goal": "2",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            2,
+            0,
+            1
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "C",
+          "w",
+          "3"
+        ],
+        [
+          "W",
+          "b",
+          "2"
+        ],
+        [
+          "X",
+          "x",
+          "5"
+        ],
+        [
+          "Z",
+          "c",
+          "9"
+        ]
+      ]
+    },
+    {
+      "split": "stress",
+      "g": 50,
+      "batch": 6,
+      "n": 5,
+      "domain": 0,
+      "reverse": 1,
+      "text": "Check the two linked tables. Identify the digit associated with item C. Answer with one digit only.\nfolder to digit:\nw : 1\nc : 2\ny : 9\nb : 8\nz : 3\nitem to folder:\nZ : z\nC : b\nW : c\nA : y\nB : w\n",
+      "cols": [
+        [
+          "Z",
+          "C",
+          "W",
+          "A",
+          "B"
+        ],
+        [
+          "z",
+          "b",
+          "c",
+          "y",
+          "w"
+        ],
+        [
+          "1",
+          "2",
+          "9",
+          "8",
+          "3"
+        ]
+      ],
+      "offsets": [
+        [
+          163,
+          169,
+          175,
+          181,
+          187
+        ],
+        [
+          167,
+          173,
+          179,
+          185,
+          191
+        ],
+        [
+          121,
+          127,
+          133,
+          139,
+          145
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on item C. Ignore the other items.",
+        "\nRecheck these assignments: Z : z, C : b, W : c, A : y, B : w",
+        "\nRecheck these digits: w : 1, c : 2, y : 9, b : 8, z : 3",
+        "\nRead all entries again:\nCheck the two linked tables. Identify the digit associated with item C. Answer with one digit only.\nfolder to digit:\nw : 1\nc : 2\ny : 9\nb : 8\nz : 3\nitem to folder:\nZ : z\nC : b\nW : c\nA : y\nB : w\n"
+      ],
+      "tail": "\nIdentify the digit associated with item C. Answer:",
+      "query": "C",
+      "scan": [
+        [
+          4,
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          4,
+          2,
+          3,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          3,
+          0,
+          4
+        ]
+      ],
+      "fallback": [
+        2,
+        4,
+        0,
+        1,
+        3
+      ],
+      "target": [
+        1,
+        1,
+        3
+      ],
+      "goal": "8",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            3,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            2,
+            3,
+            4
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "A",
+          "y",
+          "9"
+        ],
+        [
+          "B",
+          "w",
+          "1"
+        ],
+        [
+          "C",
+          "b",
+          "8"
+        ],
+        [
+          "W",
+          "c",
+          "2"
+        ],
+        [
+          "Z",
+          "z",
+          "3"
+        ]
+      ]
+    },
+    {
+      "split": "stress",
+      "g": 51,
+      "batch": 6,
+      "n": 4,
+      "domain": 0,
+      "reverse": 0,
+      "text": "Check the two linked tables. Identify the digit associated with item C. Answer with one digit only.\nitem to folder:\nC : c\nZ : w\nB : b\nA : y\nfolder to digit:\ny : 6\nc : 1\nb : 7\nw : 3\n",
+      "cols": [
+        [
+          "C",
+          "Z",
+          "B",
+          "A"
+        ],
+        [
+          "c",
+          "w",
+          "b",
+          "y"
+        ],
+        [
+          "6",
+          "1",
+          "7",
+          "3"
+        ]
+      ],
+      "offsets": [
+        [
+          116,
+          122,
+          128,
+          134
+        ],
+        [
+          120,
+          126,
+          132,
+          138
+        ],
+        [
+          161,
+          167,
+          173,
+          179
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on item C. Ignore the other items.",
+        "\nRecheck these assignments: C : c, Z : w, B : b, A : y",
+        "\nRecheck these digits: y : 6, c : 1, b : 7, w : 3",
+        "\nRead all entries again:\nCheck the two linked tables. Identify the digit associated with item C. Answer with one digit only.\nitem to folder:\nC : c\nZ : w\nB : b\nA : y\nfolder to digit:\ny : 6\nc : 1\nb : 7\nw : 3\n"
+      ],
+      "tail": "\nIdentify the digit associated with item C. Answer:",
+      "query": "C",
+      "scan": [
+        [
+          3,
+          2,
+          0,
+          1
+        ],
+        [
+          0,
+          3,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          0,
+          3
+        ]
+      ],
+      "fallback": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "target": [
+        0,
+        0,
+        1
+      ],
+      "goal": "1",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            0,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            3
+          ],
+          [
+            1,
+            0,
+            2
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "A",
+          "y",
+          "6"
+        ],
+        [
+          "B",
+          "b",
+          "7"
+        ],
+        [
+          "C",
+          "c",
+          "1"
+        ],
+        [
+          "Z",
+          "w",
+          "3"
+        ]
+      ]
+    },
+    {
+      "split": "stress",
+      "g": 52,
+      "batch": 6,
+      "n": 5,
+      "domain": 1,
+      "reverse": 1,
+      "text": "Check the two linked tables. Identify the digit associated with ticket Y. Answer with one digit only.\ndesk to digit:\nc : 5\nx : 1\ny : 6\nz : 9\na : 2\nticket to desk:\nW : y\nX : x\nY : c\nZ : z\nA : a\n",
+      "cols": [
+        [
+          "W",
+          "X",
+          "Y",
+          "Z",
+          "A"
+        ],
+        [
+          "y",
+          "x",
+          "c",
+          "z",
+          "a"
+        ],
+        [
+          "5",
+          "1",
+          "6",
+          "9",
+          "2"
+        ]
+      ],
+      "offsets": [
+        [
+          163,
+          169,
+          175,
+          181,
+          187
+        ],
+        [
+          167,
+          173,
+          179,
+          185,
+          191
+        ],
+        [
+          121,
+          127,
+          133,
+          139,
+          145
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on ticket Y. Ignore the other tickets.",
+        "\nRecheck these assignments: W : y, X : x, Y : c, Z : z, A : a",
+        "\nRecheck these digits: c : 5, x : 1, y : 6, z : 9, a : 2",
+        "\nRead all entries again:\nCheck the two linked tables. Identify the digit associated with ticket Y. Answer with one digit only.\ndesk to digit:\nc : 5\nx : 1\ny : 6\nz : 9\na : 2\nticket to desk:\nW : y\nX : x\nY : c\nZ : z\nA : a\n"
+      ],
+      "tail": "\nIdentify the digit associated with ticket Y. Answer:",
+      "query": "Y",
+      "scan": [
+        [
+          4,
+          3,
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          1,
+          4,
+          3
+        ],
+        [
+          2,
+          1,
+          0,
+          4,
+          3
+        ]
+      ],
+      "fallback": [
+        4,
+        1,
+        0,
+        2,
+        3
+      ],
+      "target": [
+        2,
+        2,
+        0
+      ],
+      "goal": "5",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            2,
+            0,
+            4
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "A",
+          "a",
+          "2"
+        ],
+        [
+          "W",
+          "y",
+          "6"
+        ],
+        [
+          "X",
+          "x",
+          "1"
+        ],
+        [
+          "Y",
+          "c",
+          "5"
+        ],
+        [
+          "Z",
+          "z",
+          "9"
+        ]
+      ]
+    },
+    {
+      "split": "stress",
+      "g": 53,
+      "batch": 6,
+      "n": 4,
+      "domain": 0,
+      "reverse": 1,
+      "text": "Check the two linked tables. Identify the digit associated with item X. Answer with one digit only.\nfolder to digit:\nw : 6\nc : 5\nx : 2\ny : 1\nitem to folder:\nW : c\nA : x\nZ : w\nX : y\n",
+      "cols": [
+        [
+          "W",
+          "A",
+          "Z",
+          "X"
+        ],
+        [
+          "c",
+          "x",
+          "w",
+          "y"
+        ],
+        [
+          "6",
+          "5",
+          "2",
+          "1"
+        ]
+      ],
+      "offsets": [
+        [
+          157,
+          163,
+          169,
+          175
+        ],
+        [
+          161,
+          167,
+          173,
+          179
+        ],
+        [
+          121,
+          127,
+          133,
+          139
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on item X. Ignore the other items.",
+        "\nRecheck these assignments: W : c, A : x, Z : w, X : y",
+        "\nRecheck these digits: w : 6, c : 5, x : 2, y : 1",
+        "\nRead all entries again:\nCheck the two linked tables. Identify the digit associated with item X. Answer with one digit only.\nfolder to digit:\nw : 6\nc : 5\nx : 2\ny : 1\nitem to folder:\nW : c\nA : x\nZ : w\nX : y\n"
+      ],
+      "tail": "\nIdentify the digit associated with item X. Answer:",
+      "query": "X",
+      "scan": [
+        [
+          0,
+          1,
+          3,
+          2
+        ],
+        [
+          3,
+          0,
+          2,
+          1
+        ],
+        [
+          2,
+          1,
+          3,
+          0
+        ]
+      ],
+      "fallback": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "target": [
+        3,
+        3,
+        3
+      ],
+      "goal": "1",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            0,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            3
+          ],
+          [
+            2,
+            0,
+            3
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "A",
+          "x",
+          "2"
+        ],
+        [
+          "W",
+          "c",
+          "5"
+        ],
+        [
+          "X",
+          "y",
+          "1"
+        ],
+        [
+          "Z",
+          "w",
+          "6"
+        ]
+      ]
+    },
+    {
+      "split": "stress",
+      "g": 54,
+      "batch": 6,
+      "n": 5,
+      "domain": 1,
+      "reverse": 0,
+      "text": "Check the two linked tables. Identify the digit associated with ticket Z. Answer with one digit only.\nticket to desk:\nC : w\nB : z\nX : b\nW : a\nZ : x\ndesk to digit:\na : 8\nw : 4\nz : 6\nx : 3\nb : 9\n",
+      "cols": [
+        [
+          "C",
+          "B",
+          "X",
+          "W",
+          "Z"
+        ],
+        [
+          "w",
+          "z",
+          "b",
+          "a",
+          "x"
+        ],
+        [
+          "8",
+          "4",
+          "6",
+          "3",
+          "9"
+        ]
+      ],
+      "offsets": [
+        [
+          118,
+          124,
+          130,
+          136,
+          142
+        ],
+        [
+          122,
+          128,
+          134,
+          140,
+          146
+        ],
+        [
+          167,
+          173,
+          179,
+          185,
+          191
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on ticket Z. Ignore the other tickets.",
+        "\nRecheck these assignments: C : w, B : z, X : b, W : a, Z : x",
+        "\nRecheck these digits: a : 8, w : 4, z : 6, x : 3, b : 9",
+        "\nRead all entries again:\nCheck the two linked tables. Identify the digit associated with ticket Z. Answer with one digit only.\nticket to desk:\nC : w\nB : z\nX : b\nW : a\nZ : x\ndesk to digit:\na : 8\nw : 4\nz : 6\nx : 3\nb : 9\n"
+      ],
+      "tail": "\nIdentify the digit associated with ticket Z. Answer:",
+      "query": "Z",
+      "scan": [
+        [
+          3,
+          0,
+          2,
+          4,
+          1
+        ],
+        [
+          0,
+          3,
+          2,
+          4,
+          1
+        ],
+        [
+          4,
+          1,
+          3,
+          2,
+          0
+        ]
+      ],
+      "fallback": [
+        1,
+        3,
+        0,
+        2,
+        4
+      ],
+      "target": [
+        4,
+        4,
+        3
+      ],
+      "goal": "3",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            3,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            3,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            1,
+            0,
+            4
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "B",
+          "z",
+          "6"
+        ],
+        [
+          "C",
+          "w",
+          "4"
+        ],
+        [
+          "W",
+          "a",
+          "8"
+        ],
+        [
+          "X",
+          "b",
+          "9"
+        ],
+        [
+          "Z",
+          "x",
+          "3"
+        ]
+      ]
+    },
+    {
+      "split": "stress",
+      "g": 55,
+      "batch": 6,
+      "n": 5,
+      "domain": 0,
+      "reverse": 0,
+      "text": "Check the two linked tables. Identify the digit associated with item B. Answer with one digit only.\nitem to folder:\nX : a\nW : b\nB : z\nY : w\nC : y\nfolder to digit:\nz : 2\na : 8\ny : 6\nb : 5\nw : 1\n",
+      "cols": [
+        [
+          "X",
+          "W",
+          "B",
+          "Y",
+          "C"
+        ],
+        [
+          "a",
+          "b",
+          "z",
+          "w",
+          "y"
+        ],
+        [
+          "2",
+          "8",
+          "6",
+          "5",
+          "1"
+        ]
+      ],
+      "offsets": [
+        [
+          116,
+          122,
+          128,
+          134,
+          140
+        ],
+        [
+          120,
+          126,
+          132,
+          138,
+          144
+        ],
+        [
+          167,
+          173,
+          179,
+          185,
+          191
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on item B. Ignore the other items.",
+        "\nRecheck these assignments: X : a, W : b, B : z, Y : w, C : y",
+        "\nRecheck these digits: z : 2, a : 8, y : 6, b : 5, w : 1",
+        "\nRead all entries again:\nCheck the two linked tables. Identify the digit associated with item B. Answer with one digit only.\nitem to folder:\nX : a\nW : b\nB : z\nY : w\nC : y\nfolder to digit:\nz : 2\na : 8\ny : 6\nb : 5\nw : 1\n"
+      ],
+      "tail": "\nIdentify the digit associated with item B. Answer:",
+      "query": "B",
+      "scan": [
+        [
+          4,
+          3,
+          0,
+          2,
+          1
+        ],
+        [
+          2,
+          1,
+          4,
+          0,
+          3
+        ],
+        [
+          4,
+          2,
+          3,
+          1,
+          0
+        ]
+      ],
+      "fallback": [
+        0,
+        2,
+        1,
+        3,
+        4
+      ],
+      "target": [
+        2,
+        2,
+        0
+      ],
+      "goal": "2",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            2,
+            0,
+            1
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "B",
+          "z",
+          "2"
+        ],
+        [
+          "C",
+          "y",
+          "6"
+        ],
+        [
+          "W",
+          "b",
+          "5"
+        ],
+        [
+          "X",
+          "a",
+          "8"
+        ],
+        [
+          "Y",
+          "w",
+          "1"
+        ]
+      ]
+    },
+    {
+      "split": "stress",
+      "g": 56,
+      "batch": 7,
+      "n": 4,
+      "domain": 1,
+      "reverse": 1,
+      "text": "Check the two linked tables. Get the digit corresponding to ticket Y. Give just one digit.\ndesk to digit:\nw : 4\nx : 9\ny : 5\na : 6\nticket to desk:\nC : w\nW : a\nY : y\nZ : x\n",
+      "cols": [
+        [
+          "C",
+          "W",
+          "Y",
+          "Z"
+        ],
+        [
+          "w",
+          "a",
+          "y",
+          "x"
+        ],
+        [
+          "4",
+          "9",
+          "5",
+          "6"
+        ]
+      ],
+      "offsets": [
+        [
+          146,
+          152,
+          158,
+          164
+        ],
+        [
+          150,
+          156,
+          162,
+          168
+        ],
+        [
+          110,
+          116,
+          122,
+          128
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on ticket Y. Ignore the other tickets.",
+        "\nRecheck these assignments: C : w, W : a, Y : y, Z : x",
+        "\nRecheck these digits: w : 4, x : 9, y : 5, a : 6",
+        "\nRead all entries again:\nCheck the two linked tables. Get the digit corresponding to ticket Y. Give just one digit.\ndesk to digit:\nw : 4\nx : 9\ny : 5\na : 6\nticket to desk:\nC : w\nW : a\nY : y\nZ : x\n"
+      ],
+      "tail": "\nGet the digit corresponding to ticket Y. Answer:",
+      "query": "Y",
+      "scan": [
+        [
+          0,
+          3,
+          1,
+          2
+        ],
+        [
+          1,
+          0,
+          2,
+          3
+        ],
+        [
+          2,
+          1,
+          3,
+          0
+        ]
+      ],
+      "fallback": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "target": [
+        2,
+        2,
+        2
+      ],
+      "goal": "5",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            2,
+            2,
+            3
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "C",
+          "w",
+          "4"
+        ],
+        [
+          "W",
+          "a",
+          "6"
+        ],
+        [
+          "Y",
+          "y",
+          "5"
+        ],
+        [
+          "Z",
+          "x",
+          "9"
+        ]
+      ]
+    },
+    {
+      "split": "stress",
+      "g": 57,
+      "batch": 7,
+      "n": 5,
+      "domain": 1,
+      "reverse": 1,
+      "text": "Check the two linked tables. Get the digit corresponding to ticket C. Give just one digit.\ndesk to digit:\na : 9\nx : 3\ny : 5\nw : 8\nz : 4\nticket to desk:\nC : z\nW : a\nA : w\nY : x\nB : y\n",
+      "cols": [
+        [
+          "C",
+          "W",
+          "A",
+          "Y",
+          "B"
+        ],
+        [
+          "z",
+          "a",
+          "w",
+          "x",
+          "y"
+        ],
+        [
+          "9",
+          "3",
+          "5",
+          "8",
+          "4"
+        ]
+      ],
+      "offsets": [
+        [
+          152,
+          158,
+          164,
+          170,
+          176
+        ],
+        [
+          156,
+          162,
+          168,
+          174,
+          180
+        ],
+        [
+          110,
+          116,
+          122,
+          128,
+          134
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on ticket C. Ignore the other tickets.",
+        "\nRecheck these assignments: C : z, W : a, A : w, Y : x, B : y",
+        "\nRecheck these digits: a : 9, x : 3, y : 5, w : 8, z : 4",
+        "\nRead all entries again:\nCheck the two linked tables. Get the digit corresponding to ticket C. Give just one digit.\ndesk to digit:\na : 9\nx : 3\ny : 5\nw : 8\nz : 4\nticket to desk:\nC : z\nW : a\nA : w\nY : x\nB : y\n"
+      ],
+      "tail": "\nGet the digit corresponding to ticket C. Answer:",
+      "query": "C",
+      "scan": [
+        [
+          4,
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          0,
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          4,
+          3,
+          2,
+          0
+        ]
+      ],
+      "fallback": [
+        4,
+        1,
+        0,
+        2,
+        3
+      ],
+      "target": [
+        0,
+        0,
+        4
+      ],
+      "goal": "4",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "A",
+          "w",
+          "8"
+        ],
+        [
+          "B",
+          "y",
+          "5"
+        ],
+        [
+          "C",
+          "z",
+          "4"
+        ],
+        [
+          "W",
+          "a",
+          "9"
+        ],
+        [
+          "Y",
+          "x",
+          "3"
+        ]
+      ]
+    },
+    {
+      "split": "stress",
+      "g": 58,
+      "batch": 7,
+      "n": 5,
+      "domain": 1,
+      "reverse": 0,
+      "text": "Check the two linked tables. Get the digit corresponding to ticket C. Give just one digit.\nticket to desk:\nY : c\nA : z\nW : w\nC : a\nZ : b\ndesk to digit:\nc : 6\nb : 9\nz : 2\na : 1\nw : 5\n",
+      "cols": [
+        [
+          "Y",
+          "A",
+          "W",
+          "C",
+          "Z"
+        ],
+        [
+          "c",
+          "z",
+          "w",
+          "a",
+          "b"
+        ],
+        [
+          "6",
+          "9",
+          "2",
+          "1",
+          "5"
+        ]
+      ],
+      "offsets": [
+        [
+          107,
+          113,
+          119,
+          125,
+          131
+        ],
+        [
+          111,
+          117,
+          123,
+          129,
+          135
+        ],
+        [
+          156,
+          162,
+          168,
+          174,
+          180
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on ticket C. Ignore the other tickets.",
+        "\nRecheck these assignments: Y : c, A : z, W : w, C : a, Z : b",
+        "\nRecheck these digits: c : 6, b : 9, z : 2, a : 1, w : 5",
+        "\nRead all entries again:\nCheck the two linked tables. Get the digit corresponding to ticket C. Give just one digit.\nticket to desk:\nY : c\nA : z\nW : w\nC : a\nZ : b\ndesk to digit:\nc : 6\nb : 9\nz : 2\na : 1\nw : 5\n"
+      ],
+      "tail": "\nGet the digit corresponding to ticket C. Answer:",
+      "query": "C",
+      "scan": [
+        [
+          4,
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          4,
+          0,
+          3,
+          1,
+          2
+        ],
+        [
+          0,
+          3,
+          1,
+          2,
+          4
+        ]
+      ],
+      "fallback": [
+        4,
+        3,
+        1,
+        0,
+        2
+      ],
+      "target": [
+        3,
+        3,
+        3
+      ],
+      "goal": "1",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            3,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            0,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            2,
+            0,
+            3
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "A",
+          "z",
+          "2"
+        ],
+        [
+          "C",
+          "a",
+          "1"
+        ],
+        [
+          "W",
+          "w",
+          "5"
+        ],
+        [
+          "Y",
+          "c",
+          "6"
+        ],
+        [
+          "Z",
+          "b",
+          "9"
+        ]
+      ]
+    },
+    {
+      "split": "stress",
+      "g": 59,
+      "batch": 7,
+      "n": 5,
+      "domain": 0,
+      "reverse": 1,
+      "text": "Check the two linked tables. Get the digit corresponding to item A. Give just one digit.\nfolder to digit:\nz : 1\nc : 8\nx : 3\ny : 7\nb : 6\nitem to folder:\nB : b\nW : c\nZ : y\nA : x\nX : z\n",
+      "cols": [
+        [
+          "B",
+          "W",
+          "Z",
+          "A",
+          "X"
+        ],
+        [
+          "b",
+          "c",
+          "y",
+          "x",
+          "z"
+        ],
+        [
+          "1",
+          "8",
+          "3",
+          "7",
+          "6"
+        ]
+      ],
+      "offsets": [
+        [
+          152,
+          158,
+          164,
+          170,
+          176
+        ],
+        [
+          156,
+          162,
+          168,
+          174,
+          180
+        ],
+        [
+          110,
+          116,
+          122,
+          128,
+          134
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on item A. Ignore the other items.",
+        "\nRecheck these assignments: B : b, W : c, Z : y, A : x, X : z",
+        "\nRecheck these digits: z : 1, c : 8, x : 3, y : 7, b : 6",
+        "\nRead all entries again:\nCheck the two linked tables. Get the digit corresponding to item A. Give just one digit.\nfolder to digit:\nz : 1\nc : 8\nx : 3\ny : 7\nb : 6\nitem to folder:\nB : b\nW : c\nZ : y\nA : x\nX : z\n"
+      ],
+      "tail": "\nGet the digit corresponding to item A. Answer:",
+      "query": "A",
+      "scan": [
+        [
+          3,
+          1,
+          4,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          2,
+          0,
+          1
+        ]
+      ],
+      "fallback": [
+        4,
+        2,
+        0,
+        3,
+        1
+      ],
+      "target": [
+        3,
+        3,
+        2
+      ],
+      "goal": "3",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            3,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            3,
+            4
+          ],
+          [
+            2,
+            1,
+            2
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "A",
+          "x",
+          "3"
+        ],
+        [
+          "B",
+          "b",
+          "6"
+        ],
+        [
+          "W",
+          "c",
+          "8"
+        ],
+        [
+          "X",
+          "z",
+          "1"
+        ],
+        [
+          "Z",
+          "y",
+          "7"
+        ]
+      ]
+    },
+    {
+      "split": "stress",
+      "g": 60,
+      "batch": 7,
+      "n": 5,
+      "domain": 0,
+      "reverse": 0,
+      "text": "Check the two linked tables. Get the digit corresponding to item Y. Give just one digit.\nitem to folder:\nY : x\nB : y\nC : w\nX : b\nA : a\nfolder to digit:\nx : 3\na : 8\nb : 6\ny : 9\nw : 2\n",
+      "cols": [
+        [
+          "Y",
+          "B",
+          "C",
+          "X",
+          "A"
+        ],
+        [
+          "x",
+          "y",
+          "w",
+          "b",
+          "a"
+        ],
+        [
+          "3",
+          "8",
+          "6",
+          "9",
+          "2"
+        ]
+      ],
+      "offsets": [
+        [
+          105,
+          111,
+          117,
+          123,
+          129
+        ],
+        [
+          109,
+          115,
+          121,
+          127,
+          133
+        ],
+        [
+          156,
+          162,
+          168,
+          174,
+          180
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on item Y. Ignore the other items.",
+        "\nRecheck these assignments: Y : x, B : y, C : w, X : b, A : a",
+        "\nRecheck these digits: x : 3, a : 8, b : 6, y : 9, w : 2",
+        "\nRead all entries again:\nCheck the two linked tables. Get the digit corresponding to item Y. Give just one digit.\nitem to folder:\nY : x\nB : y\nC : w\nX : b\nA : a\nfolder to digit:\nx : 3\na : 8\nb : 6\ny : 9\nw : 2\n"
+      ],
+      "tail": "\nGet the digit corresponding to item Y. Answer:",
+      "query": "Y",
+      "scan": [
+        [
+          2,
+          4,
+          3,
+          1,
+          0
+        ],
+        [
+          4,
+          1,
+          0,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          2,
+          0,
+          1
+        ]
+      ],
+      "fallback": [
+        4,
+        0,
+        1,
+        3,
+        2
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "goal": "3",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            0,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            3
+          ],
+          [
+            1,
+            0,
+            4
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "A",
+          "a",
+          "8"
+        ],
+        [
+          "B",
+          "y",
+          "9"
+        ],
+        [
+          "C",
+          "w",
+          "2"
+        ],
+        [
+          "X",
+          "b",
+          "6"
+        ],
+        [
+          "Y",
+          "x",
+          "3"
+        ]
+      ]
+    },
+    {
+      "split": "stress",
+      "g": 61,
+      "batch": 7,
+      "n": 4,
+      "domain": 0,
+      "reverse": 0,
+      "text": "Check the two linked tables. Get the digit corresponding to item Z. Give just one digit.\nitem to folder:\nW : x\nC : c\nZ : b\nY : a\nfolder to digit:\nb : 2\nc : 9\na : 3\nx : 6\n",
+      "cols": [
+        [
+          "W",
+          "C",
+          "Z",
+          "Y"
+        ],
+        [
+          "x",
+          "c",
+          "b",
+          "a"
+        ],
+        [
+          "2",
+          "9",
+          "3",
+          "6"
+        ]
+      ],
+      "offsets": [
+        [
+          105,
+          111,
+          117,
+          123
+        ],
+        [
+          109,
+          115,
+          121,
+          127
+        ],
+        [
+          150,
+          156,
+          162,
+          168
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on item Z. Ignore the other items.",
+        "\nRecheck these assignments: W : x, C : c, Z : b, Y : a",
+        "\nRecheck these digits: b : 2, c : 9, a : 3, x : 6",
+        "\nRead all entries again:\nCheck the two linked tables. Get the digit corresponding to item Z. Give just one digit.\nitem to folder:\nW : x\nC : c\nZ : b\nY : a\nfolder to digit:\nb : 2\nc : 9\na : 3\nx : 6\n"
+      ],
+      "tail": "\nGet the digit corresponding to item Z. Answer:",
+      "query": "Z",
+      "scan": [
+        [
+          1,
+          0,
+          3,
+          2
+        ],
+        [
+          1,
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          1,
+          0,
+          2
+        ]
+      ],
+      "fallback": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "target": [
+        2,
+        2,
+        0
+      ],
+      "goal": "2",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            0,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            2,
+            0,
+            3
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "C",
+          "c",
+          "9"
+        ],
+        [
+          "W",
+          "x",
+          "6"
+        ],
+        [
+          "Y",
+          "a",
+          "3"
+        ],
+        [
+          "Z",
+          "b",
+          "2"
+        ]
+      ]
+    },
+    {
+      "split": "stress",
+      "g": 62,
+      "batch": 7,
+      "n": 4,
+      "domain": 0,
+      "reverse": 1,
+      "text": "Check the two linked tables. Get the digit corresponding to item X. Give just one digit.\nfolder to digit:\nb : 6\nz : 1\nw : 5\nc : 8\nitem to folder:\nC : b\nY : w\nB : c\nX : z\n",
+      "cols": [
+        [
+          "C",
+          "Y",
+          "B",
+          "X"
+        ],
+        [
+          "b",
+          "w",
+          "c",
+          "z"
+        ],
+        [
+          "6",
+          "1",
+          "5",
+          "8"
+        ]
+      ],
+      "offsets": [
+        [
+          146,
+          152,
+          158,
+          164
+        ],
+        [
+          150,
+          156,
+          162,
+          168
+        ],
+        [
+          110,
+          116,
+          122,
+          128
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on item X. Ignore the other items.",
+        "\nRecheck these assignments: C : b, Y : w, B : c, X : z",
+        "\nRecheck these digits: b : 6, z : 1, w : 5, c : 8",
+        "\nRead all entries again:\nCheck the two linked tables. Get the digit corresponding to item X. Give just one digit.\nfolder to digit:\nb : 6\nz : 1\nw : 5\nc : 8\nitem to folder:\nC : b\nY : w\nB : c\nX : z\n"
+      ],
+      "tail": "\nGet the digit corresponding to item X. Answer:",
+      "query": "X",
+      "scan": [
+        [
+          0,
+          2,
+          1,
+          3
+        ],
+        [
+          3,
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          3,
+          2,
+          0
+        ]
+      ],
+      "fallback": [
+        2,
+        1,
+        0,
+        3
+      ],
+      "target": [
+        3,
+        3,
+        1
+      ],
+      "goal": "1",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            3
+          ],
+          [
+            2,
+            1,
+            2
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "B",
+          "c",
+          "8"
+        ],
+        [
+          "C",
+          "b",
+          "6"
+        ],
+        [
+          "X",
+          "z",
+          "1"
+        ],
+        [
+          "Y",
+          "w",
+          "5"
+        ]
+      ]
+    },
+    {
+      "split": "stress",
+      "g": 63,
+      "batch": 7,
+      "n": 4,
+      "domain": 1,
+      "reverse": 0,
+      "text": "Check the two linked tables. Get the digit corresponding to ticket C. Give just one digit.\nticket to desk:\nB : a\nY : y\nA : b\nC : z\ndesk to digit:\ny : 5\nb : 4\na : 7\nz : 3\n",
+      "cols": [
+        [
+          "B",
+          "Y",
+          "A",
+          "C"
+        ],
+        [
+          "a",
+          "y",
+          "b",
+          "z"
+        ],
+        [
+          "5",
+          "4",
+          "7",
+          "3"
+        ]
+      ],
+      "offsets": [
+        [
+          107,
+          113,
+          119,
+          125
+        ],
+        [
+          111,
+          117,
+          123,
+          129
+        ],
+        [
+          150,
+          156,
+          162,
+          168
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on ticket C. Ignore the other tickets.",
+        "\nRecheck these assignments: B : a, Y : y, A : b, C : z",
+        "\nRecheck these digits: y : 5, b : 4, a : 7, z : 3",
+        "\nRead all entries again:\nCheck the two linked tables. Get the digit corresponding to ticket C. Give just one digit.\nticket to desk:\nB : a\nY : y\nA : b\nC : z\ndesk to digit:\ny : 5\nb : 4\na : 7\nz : 3\n"
+      ],
+      "tail": "\nGet the digit corresponding to ticket C. Answer:",
+      "query": "C",
+      "scan": [
+        [
+          3,
+          0,
+          2,
+          1
+        ],
+        [
+          1,
+          0,
+          2,
+          3
+        ],
+        [
+          3,
+          2,
+          0,
+          1
+        ]
+      ],
+      "fallback": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "target": [
+        3,
+        3,
+        3
+      ],
+      "goal": "3",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            1,
+            1,
+            3
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "A",
+          "b",
+          "4"
+        ],
+        [
+          "B",
+          "a",
+          "7"
+        ],
+        [
+          "C",
+          "z",
+          "3"
+        ],
+        [
+          "Y",
+          "y",
+          "5"
+        ]
+      ]
+    }
+  ]
+}

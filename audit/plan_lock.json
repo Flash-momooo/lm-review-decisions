@@ -1,0 +1,11 @@
+{
+  "files": {
+    "PLAN.md": "cb3a15c99416632ef3f9583d541b0aa354c29547ba8fd1b54b6502c2372cd67e",
+    "inputs.json": "3e5b13311da160a01d83a03db614568c2bcab9376a8c91e942594e42c10f8913",
+    "lock28.py": "14877b502285663cc1262654f4a2d16fbb1ae26a0535540295f29e854172e0aa"
+  },
+  "numpy": "2.3.2",
+  "python": "3.12.3",
+  "status": "retrospective extension of an inspected panel; not externally registered",
+  "utc": "2026-12-24T16:11:13.855302+00:00"
+}

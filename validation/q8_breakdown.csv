@@ -1,0 +1,17 @@
+model,parser,menu,on,base_main_valid,n,initial,fixed,spoiled,exact,uncorrected
+q8,original,auto,0,0,13,0,5,0,13,8
+q8,original,auto,0,1,179,179,0,3,179,0
+q8,original,auto,1,0,13,0,5,0,13,8
+q8,original,auto,1,1,179,0,176,0,179,3
+q8,original,full,0,0,13,0,10,0,13,3
+q8,original,full,0,1,179,179,0,7,179,0
+q8,original,full,1,0,13,0,11,0,13,2
+q8,original,full,1,1,179,0,125,0,179,54
+q8,marker,auto,0,0,13,0,5,0,13,8
+q8,marker,auto,0,1,179,179,0,3,179,0
+q8,marker,auto,1,0,13,0,5,0,13,8
+q8,marker,auto,1,1,179,0,176,0,179,3
+q8,marker,full,0,0,13,0,10,0,13,3
+q8,marker,full,0,1,179,179,0,7,179,0
+q8,marker,full,1,0,13,0,11,0,13,2
+q8,marker,full,1,1,179,0,125,0,179,54

@@ -1,0 +1,872 @@
+{
+  "test": 512,
+  "stress": 64,
+  "want_batches": 370,
+  "max_batches": 64,
+  "planned": {
+    "g9": {
+      "chosen": "B",
+      "clean_valid": 46,
+      "correct_by_h": [
+        [
+          46,
+          46,
+          44,
+          42,
+          48,
+          46
+        ],
+        [
+          2,
+          2,
+          10,
+          2,
+          39,
+          46
+        ],
+        [
+          2,
+          2,
+          11,
+          2,
+          47,
+          46
+        ],
+        [
+          0,
+          1,
+          1,
+          10,
+          45,
+          46
+        ],
+        [
+          0,
+          1,
+          2,
+          0,
+          45,
+          46
+        ]
+      ],
+      "fitted_hash": "ecac58ec08457d813b1659a2362c782c7fba4d2116daf46e0e7ab46824d6fb65",
+      "location": {
+        "out": 43,
+        "passive": 51,
+        "lex": 144,
+        "six": 52,
+        "six_pseudo": 55,
+        "A_all": 50,
+        "A_pseudo": 52,
+        "A_identity": 48,
+        "A_bare": 54,
+        "A_bit": 49,
+        "A_bag": 44,
+        "B_all": 51,
+        "B_pseudo": 48,
+        "B_identity": 51,
+        "B_bare": 59,
+        "B_bit": 48,
+        "B_bag": 47,
+        "R_all": 48,
+        "R_pseudo": 51,
+        "R_identity": 45,
+        "R_bare": 43,
+        "R_bit": 40,
+        "R_bag": 48,
+        "anchor": 144
+      },
+      "policies": {
+        "keep": {
+          "correct": 50,
+          "repair": 0,
+          "spoil": 0,
+          "paid": 0,
+          "cost": 21200
+        },
+        "confidence": {
+          "correct": 189,
+          "repair": 139,
+          "spoil": 0,
+          "paid": 0,
+          "cost": 52476
+        },
+        "fixedfull": {
+          "correct": 186,
+          "repair": 136,
+          "spoil": 0,
+          "paid": 0,
+          "cost": 52638
+        },
+        "replay": {
+          "correct": 230,
+          "repair": 180,
+          "spoil": 0,
+          "paid": 0,
+          "cost": 38160
+        },
+        "out": {
+          "correct": 187,
+          "repair": 137,
+          "spoil": 0,
+          "paid": 0,
+          "cost": 52883
+        },
+        "passive": {
+          "correct": 165,
+          "repair": 116,
+          "spoil": 1,
+          "paid": 0,
+          "cost": 52182
+        },
+        "free_direct": {
+          "correct": 201,
+          "repair": 152,
+          "spoil": 1,
+          "paid": 0,
+          "cost": 52835
+        },
+        "free_common": {
+          "correct": 222,
+          "repair": 172,
+          "spoil": 0,
+          "paid": 0,
+          "cost": 52720
+        },
+        "free_diagnose": {
+          "correct": 114,
+          "repair": 64,
+          "spoil": 0,
+          "paid": 0,
+          "cost": 42745
+        },
+        "free_expanded": {
+          "correct": 222,
+          "repair": 173,
+          "spoil": 1,
+          "paid": 0,
+          "cost": 47268
+        },
+        "fixed_role_direct": {
+          "correct": 96,
+          "repair": 49,
+          "spoil": 3,
+          "paid": 240,
+          "cost": 52712
+        },
+        "fixed_role_common": {
+          "correct": 111,
+          "repair": 61,
+          "spoil": 0,
+          "paid": 240,
+          "cost": 52920
+        },
+        "fixed_role_diagnose": {
+          "correct": 99,
+          "repair": 49,
+          "spoil": 0,
+          "paid": 240,
+          "cost": 52948
+        },
+        "fixed_role_expanded": {
+          "correct": 152,
+          "repair": 102,
+          "spoil": 0,
+          "paid": 240,
+          "cost": 52815
+        },
+        "fixed_role_common_shuffled": {
+          "correct": 111,
+          "repair": 61,
+          "spoil": 0,
+          "paid": 240,
+          "cost": 52920
+        },
+        "fixed_role_direct_shuffled": {
+          "correct": 96,
+          "repair": 48,
+          "spoil": 2,
+          "paid": 240,
+          "cost": 52728
+        },
+        "fixed_role_common_average": {
+          "correct": 111,
+          "repair": 61,
+          "spoil": 0,
+          "paid": 240,
+          "cost": 52920
+        },
+        "fixed_role_direct_average": {
+          "correct": 95,
+          "repair": 48,
+          "spoil": 3,
+          "paid": 240,
+          "cost": 52818
+        },
+        "fixed_role_common_passive": {
+          "correct": 111,
+          "repair": 61,
+          "spoil": 0,
+          "paid": 240,
+          "cost": 52920
+        },
+        "fixed_role_direct_passive": {
+          "correct": 98,
+          "repair": 49,
+          "spoil": 1,
+          "paid": 240,
+          "cost": 52802
+        },
+        "fixed_random_direct": {
+          "correct": 108,
+          "repair": 58,
+          "spoil": 0,
+          "paid": 240,
+          "cost": 52804
+        },
+        "fixed_random_common": {
+          "correct": 111,
+          "repair": 61,
+          "spoil": 0,
+          "paid": 240,
+          "cost": 52920
+        },
+        "fixed_random_diagnose": {
+          "correct": 101,
+          "repair": 51,
+          "spoil": 0,
+          "paid": 240,
+          "cost": 52906
+        },
+        "fixed_random_expanded": {
+          "correct": 160,
+          "repair": 110,
+          "spoil": 0,
+          "paid": 240,
+          "cost": 52818
+        },
+        "optional_role_direct": {
+          "correct": 182,
+          "repair": 133,
+          "spoil": 1,
+          "paid": 48,
+          "cost": 52797
+        },
+        "optional_role_common": {
+          "correct": 199,
+          "repair": 149,
+          "spoil": 0,
+          "paid": 48,
+          "cost": 52813
+        },
+        "optional_role_diagnose": {
+          "correct": 114,
+          "repair": 64,
+          "spoil": 0,
+          "paid": 48,
+          "cost": 46976
+        },
+        "optional_role_expanded": {
+          "correct": 219,
+          "repair": 170,
+          "spoil": 1,
+          "paid": 48,
+          "cost": 49949
+        },
+        "optional_role_common_shuffled": {
+          "correct": 200,
+          "repair": 150,
+          "spoil": 0,
+          "paid": 48,
+          "cost": 52813
+        },
+        "optional_role_direct_shuffled": {
+          "correct": 183,
+          "repair": 134,
+          "spoil": 1,
+          "paid": 48,
+          "cost": 52801
+        },
+        "optional_role_common_average": {
+          "correct": 200,
+          "repair": 150,
+          "spoil": 0,
+          "paid": 48,
+          "cost": 52813
+        },
+        "optional_role_direct_average": {
+          "correct": 182,
+          "repair": 133,
+          "spoil": 1,
+          "paid": 48,
+          "cost": 52827
+        },
+        "optional_role_common_passive": {
+          "correct": 199,
+          "repair": 149,
+          "spoil": 0,
+          "paid": 48,
+          "cost": 52813
+        },
+        "optional_role_direct_passive": {
+          "correct": 182,
+          "repair": 133,
+          "spoil": 1,
+          "paid": 48,
+          "cost": 52806
+        },
+        "optional_random_direct": {
+          "correct": 183,
+          "repair": 134,
+          "spoil": 1,
+          "paid": 48,
+          "cost": 52852
+        },
+        "optional_random_common": {
+          "correct": 199,
+          "repair": 149,
+          "spoil": 0,
+          "paid": 48,
+          "cost": 52813
+        },
+        "optional_random_diagnose": {
+          "correct": 114,
+          "repair": 64,
+          "spoil": 0,
+          "paid": 48,
+          "cost": 46976
+        },
+        "optional_random_expanded": {
+          "correct": 219,
+          "repair": 170,
+          "spoil": 1,
+          "paid": 48,
+          "cost": 49904
+        }
+      },
+      "planning": {
+        "loc_R_all": {
+          "sd": 0.07336173692357921,
+          "design_sd": 0.07336173692357921,
+          "delta": 0.05,
+          "by_batch": [
+            0.08333333333333333,
+            -0.08333333333333333,
+            0.0,
+            0.08333333333333333,
+            0.08333333333333333,
+            -0.041666666666666664
+          ],
+          "n": {
+            "0.8": 28,
+            "0.9": 35
+          },
+          "mde_achievable": {
+            "0.8": 0.03279260488704597,
+            "0.9": 0.036826861546897176
+          },
+          "simulation_at_design": 0.9983
+        },
+        "loc_B_pseudo": {
+          "sd": 0.0574335364670426,
+          "design_sd": 0.0574335364670426,
+          "delta": 0.05,
+          "by_batch": [
+            0.125,
+            0.0,
+            0.041666666666666664,
+            0.0,
+            0.0,
+            -0.041666666666666664
+          ],
+          "n": {
+            "0.8": 17,
+            "0.9": 22
+          },
+          "mde_achievable": {
+            "0.8": 0.02567271915319294,
+            "0.9": 0.02883106349872469
+          },
+          "simulation_at_design": 1.0
+        },
+        "decision_optional_role_direct": {
+          "sd": 0.08575643804791956,
+          "design_sd": 0.08575643804791956,
+          "delta": 0.02,
+          "by_batch": [
+            0.025,
+            -0.025,
+            0.1,
+            0.2,
+            0.125,
+            0.0
+          ],
+          "n": {
+            "0.8": 236,
+            "0.9": 297
+          },
+          "mde_achievable": {
+            "0.8": 0.03833302082740082,
+            "0.9": 0.04304887810979214
+          },
+          "simulation_at_design": 0.17
+        },
+        "decision_confidence": {
+          "sd": 0.04654746681256314,
+          "design_sd": 0.04654746681256314,
+          "delta": 0.02,
+          "by_batch": [
+            0.05,
+            0.05,
+            0.05,
+            -0.05,
+            0.075,
+            0.075
+          ],
+          "n": {
+            "0.8": 70,
+            "0.9": 88
+          },
+          "mde_achievable": {
+            "0.8": 0.020806659597868152,
+            "0.9": 0.023366364913779646
+          },
+          "simulation_at_design": 0.77015
+        }
+      }
+    },
+    "q8": {
+      "chosen": "A",
+      "clean_valid": 48,
+      "correct_by_h": [
+        [
+          45,
+          43,
+          42,
+          44,
+          46,
+          45
+        ],
+        [
+          0,
+          0,
+          8,
+          0,
+          29,
+          45
+        ],
+        [
+          0,
+          0,
+          9,
+          0,
+          31,
+          45
+        ],
+        [
+          2,
+          3,
+          2,
+          8,
+          30,
+          45
+        ],
+        [
+          2,
+          3,
+          6,
+          2,
+          31,
+          45
+        ]
+      ],
+      "fitted_hash": "53dc4bdaa2dbc44a0b77b5ee96a8b48c2e6206fcb9a1fa7e378f27b69e598c0a",
+      "location": {
+        "out": 48,
+        "passive": 50,
+        "lex": 144,
+        "six": 45,
+        "six_pseudo": 51,
+        "A_all": 61,
+        "A_pseudo": 54,
+        "A_identity": 50,
+        "A_bare": 63,
+        "A_bit": 60,
+        "A_bag": 57,
+        "B_all": 59,
+        "B_pseudo": 53,
+        "B_identity": 56,
+        "B_bare": 48,
+        "B_bit": 60,
+        "B_bag": 44,
+        "R_all": 50,
+        "R_pseudo": 56,
+        "R_identity": 48,
+        "R_bare": 48,
+        "R_bit": 46,
+        "R_bag": 52,
+        "anchor": 144
+      },
+      "policies": {
+        "keep": {
+          "correct": 49,
+          "repair": 0,
+          "spoil": 0,
+          "paid": 0,
+          "cost": 21200
+        },
+        "confidence": {
+          "correct": 149,
+          "repair": 102,
+          "spoil": 2,
+          "paid": 0,
+          "cost": 52877
+        },
+        "fixedfull": {
+          "correct": 141,
+          "repair": 94,
+          "spoil": 2,
+          "paid": 0,
+          "cost": 52534
+        },
+        "replay": {
+          "correct": 225,
+          "repair": 180,
+          "spoil": 4,
+          "paid": 0,
+          "cost": 38160
+        },
+        "out": {
+          "correct": 151,
+          "repair": 104,
+          "spoil": 2,
+          "paid": 0,
+          "cost": 52650
+        },
+        "passive": {
+          "correct": 149,
+          "repair": 101,
+          "spoil": 1,
+          "paid": 0,
+          "cost": 52604
+        },
+        "free_direct": {
+          "correct": 163,
+          "repair": 116,
+          "spoil": 2,
+          "paid": 0,
+          "cost": 52793
+        },
+        "free_common": {
+          "correct": 166,
+          "repair": 119,
+          "spoil": 2,
+          "paid": 0,
+          "cost": 52877
+        },
+        "free_diagnose": {
+          "correct": 93,
+          "repair": 45,
+          "spoil": 1,
+          "paid": 0,
+          "cost": 44512
+        },
+        "free_expanded": {
+          "correct": 225,
+          "repair": 180,
+          "spoil": 4,
+          "paid": 0,
+          "cost": 43575
+        },
+        "fixed_role_direct": {
+          "correct": 91,
+          "repair": 42,
+          "spoil": 0,
+          "paid": 240,
+          "cost": 52596
+        },
+        "fixed_role_common": {
+          "correct": 88,
+          "repair": 41,
+          "spoil": 2,
+          "paid": 240,
+          "cost": 52945
+        },
+        "fixed_role_diagnose": {
+          "correct": 80,
+          "repair": 32,
+          "spoil": 1,
+          "paid": 240,
+          "cost": 52714
+        },
+        "fixed_role_expanded": {
+          "correct": 161,
+          "repair": 116,
+          "spoil": 4,
+          "paid": 240,
+          "cost": 52766
+        },
+        "fixed_role_common_shuffled": {
+          "correct": 89,
+          "repair": 42,
+          "spoil": 2,
+          "paid": 240,
+          "cost": 52888
+        },
+        "fixed_role_direct_shuffled": {
+          "correct": 94,
+          "repair": 45,
+          "spoil": 0,
+          "paid": 240,
+          "cost": 52659
+        },
+        "fixed_role_common_average": {
+          "correct": 89,
+          "repair": 42,
+          "spoil": 2,
+          "paid": 240,
+          "cost": 52963
+        },
+        "fixed_role_direct_average": {
+          "correct": 94,
+          "repair": 45,
+          "spoil": 0,
+          "paid": 240,
+          "cost": 52524
+        },
+        "fixed_role_common_passive": {
+          "correct": 87,
+          "repair": 40,
+          "spoil": 2,
+          "paid": 240,
+          "cost": 52918
+        },
+        "fixed_role_direct_passive": {
+          "correct": 92,
+          "repair": 44,
+          "spoil": 1,
+          "paid": 240,
+          "cost": 52640
+        },
+        "fixed_random_direct": {
+          "correct": 94,
+          "repair": 46,
+          "spoil": 1,
+          "paid": 240,
+          "cost": 52573
+        },
+        "fixed_random_common": {
+          "correct": 89,
+          "repair": 42,
+          "spoil": 2,
+          "paid": 240,
+          "cost": 52936
+        },
+        "fixed_random_diagnose": {
+          "correct": 80,
+          "repair": 32,
+          "spoil": 1,
+          "paid": 240,
+          "cost": 52714
+        },
+        "fixed_random_expanded": {
+          "correct": 161,
+          "repair": 115,
+          "spoil": 3,
+          "paid": 240,
+          "cost": 52737
+        },
+        "optional_role_direct": {
+          "correct": 148,
+          "repair": 101,
+          "spoil": 2,
+          "paid": 48,
+          "cost": 52832
+        },
+        "optional_role_common": {
+          "correct": 153,
+          "repair": 106,
+          "spoil": 2,
+          "paid": 48,
+          "cost": 52882
+        },
+        "optional_role_diagnose": {
+          "correct": 93,
+          "repair": 45,
+          "spoil": 1,
+          "paid": 48,
+          "cost": 48743
+        },
+        "optional_role_expanded": {
+          "correct": 225,
+          "repair": 180,
+          "spoil": 4,
+          "paid": 48,
+          "cost": 47815
+        },
+        "optional_role_common_shuffled": {
+          "correct": 153,
+          "repair": 106,
+          "spoil": 2,
+          "paid": 48,
+          "cost": 52864
+        },
+        "optional_role_direct_shuffled": {
+          "correct": 148,
+          "repair": 101,
+          "spoil": 2,
+          "paid": 48,
+          "cost": 52832
+        },
+        "optional_role_common_average": {
+          "correct": 154,
+          "repair": 107,
+          "spoil": 2,
+          "paid": 48,
+          "cost": 52864
+        },
+        "optional_role_direct_average": {
+          "correct": 148,
+          "repair": 101,
+          "spoil": 2,
+          "paid": 48,
+          "cost": 52836
+        },
+        "optional_role_common_passive": {
+          "correct": 155,
+          "repair": 108,
+          "spoil": 2,
+          "paid": 48,
+          "cost": 52860
+        },
+        "optional_role_direct_passive": {
+          "correct": 149,
+          "repair": 102,
+          "spoil": 2,
+          "paid": 48,
+          "cost": 52836
+        },
+        "optional_random_direct": {
+          "correct": 150,
+          "repair": 103,
+          "spoil": 2,
+          "paid": 48,
+          "cost": 52922
+        },
+        "optional_random_common": {
+          "correct": 154,
+          "repair": 107,
+          "spoil": 2,
+          "paid": 48,
+          "cost": 52864
+        },
+        "optional_random_diagnose": {
+          "correct": 93,
+          "repair": 45,
+          "spoil": 1,
+          "paid": 48,
+          "cost": 48743
+        },
+        "optional_random_expanded": {
+          "correct": 225,
+          "repair": 180,
+          "spoil": 4,
+          "paid": 48,
+          "cost": 47881
+        }
+      },
+      "planning": {
+        "loc_R_all": {
+          "sd": 0.2392358591354906,
+          "design_sd": 0.2392358591354906,
+          "delta": 0.05,
+          "by_batch": [
+            -0.08333333333333333,
+            -0.16666666666666666,
+            0.16666666666666666,
+            -0.041666666666666664,
+            0.08333333333333333,
+            0.5
+          ],
+          "n": {
+            "0.8": 293,
+            "0.9": 370
+          },
+          "mde_achievable": {
+            "0.8": 0.1069381305900026,
+            "0.9": 0.12009401945612858
+          },
+          "simulation_at_design": 0.1211
+        },
+        "loc_A_pseudo": {
+          "sd": 0.13798315785577547,
+          "design_sd": 0.13798315785577547,
+          "delta": 0.05,
+          "by_batch": [
+            0.0,
+            0.125,
+            0.041666666666666664,
+            -0.16666666666666666,
+            0.041666666666666664,
+            0.25
+          ],
+          "n": {
+            "0.8": 98,
+            "0.9": 123
+          },
+          "mde_achievable": {
+            "0.8": 0.061678299429372044,
+            "0.9": 0.06926617148462115
+          },
+          "simulation_at_design": 0.5698
+        },
+        "decision_optional_role_direct": {
+          "sd": 0.018819316317727028,
+          "design_sd": 0.025,
+          "delta": 0.02,
+          "by_batch": [
+            0.05,
+            0.025,
+            0.025,
+            0.025,
+            0.0,
+            0.0
+          ],
+          "n": {
+            "0.8": 20,
+            "0.9": 26
+          },
+          "mde_achievable": {
+            "0.8": 0.011174968812831532,
+            "0.9": 0.012549751100243051
+          },
+          "simulation_at_design": 1.0
+        },
+        "decision_confidence": {
+          "sd": 0.040824829046386304,
+          "design_sd": 0.040824829046386304,
+          "delta": 0.02,
+          "by_batch": [
+            0.025,
+            0.0,
+            -0.025,
+            0.05,
+            0.075,
+            -0.025
+          ],
+          "n": {
+            "0.8": 54,
+            "0.9": 68
+          },
+          "mde_achievable": {
+            "0.8": 0.01824864765530183,
+            "0.9": 0.02049365772968484
+          },
+          "simulation_at_design": 0.8968
+        }
+      }
+    }
+  },
+  "bootstrap": 50000,
+  "cap": 2.5
+}

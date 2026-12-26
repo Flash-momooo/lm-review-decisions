@@ -1,0 +1,13262 @@
+[
+  {
+    "base_price": "96",
+    "batch": "0",
+    "bounds": {
+      "a": [
+        [
+          1,
+          0,
+          3
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 0,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "106 121 126"
+  },
+  {
+    "base_price": "96",
+    "batch": "0",
+    "bounds": {
+      "a": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          0,
+          1,
+          3
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 1,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "106 121 126"
+  },
+  {
+    "base_price": "96",
+    "batch": "0",
+    "bounds": {
+      "a": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        2
+      ],
+      "b": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        2
+      ]
+    },
+    "cell": 2,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 2,
+      "001": 2
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "106 121 126"
+  },
+  {
+    "base_price": "87",
+    "batch": "0",
+    "bounds": {
+      "a": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          3,
+          0,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 3,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "97 108 112"
+  },
+  {
+    "base_price": "87",
+    "batch": "0",
+    "bounds": {
+      "a": [
+        [
+          3,
+          1,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 4,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "001": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "97 108 112"
+  },
+  {
+    "base_price": "87",
+    "batch": "0",
+    "bounds": {
+      "a": [
+        [
+          0,
+          3,
+          1
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 5,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 2,
+      "001": 2
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "97 108 112"
+  },
+  {
+    "base_price": "85",
+    "batch": "1",
+    "bounds": {
+      "a": [
+        [
+          2,
+          2,
+          0
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          3,
+          1,
+          0
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 6,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "95 106 110"
+  },
+  {
+    "base_price": "85",
+    "batch": "1",
+    "bounds": {
+      "a": [
+        [
+          3,
+          1,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          2,
+          0
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 7,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "95 106 110"
+  },
+  {
+    "base_price": "85",
+    "batch": "1",
+    "bounds": {
+      "a": [
+        [
+          3,
+          1,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          3,
+          1,
+          0
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 8,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "95 106 110"
+  },
+  {
+    "base_price": "94",
+    "batch": "1",
+    "bounds": {
+      "a": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 9,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "104 119 124"
+  },
+  {
+    "base_price": "94",
+    "batch": "1",
+    "bounds": {
+      "a": [
+        [
+          2,
+          2,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          2,
+          0
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 10,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "104 119 124"
+  },
+  {
+    "base_price": "94",
+    "batch": "1",
+    "bounds": {
+      "a": [
+        [
+          1,
+          3,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          2,
+          0
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 11,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 2,
+      "001": 2
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "104 119 124"
+  },
+  {
+    "base_price": "92",
+    "batch": "2",
+    "bounds": {
+      "a": [
+        [
+          4,
+          0,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          3,
+          1,
+          0
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 12,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "102 117 122"
+  },
+  {
+    "base_price": "92",
+    "batch": "2",
+    "bounds": {
+      "a": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 13,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "102 117 122"
+  },
+  {
+    "base_price": "92",
+    "batch": "2",
+    "bounds": {
+      "a": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          0,
+          3,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 14,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "102 117 122"
+  },
+  {
+    "base_price": "83",
+    "batch": "2",
+    "bounds": {
+      "a": [
+        [
+          3,
+          1,
+          0
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          3,
+          0,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 15,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "93 104 108"
+  },
+  {
+    "base_price": "83",
+    "batch": "2",
+    "bounds": {
+      "a": [
+        [
+          1,
+          3,
+          0
+        ],
+        1,
+        2
+      ],
+      "b": [
+        [
+          2,
+          2,
+          0
+        ],
+        0,
+        2
+      ]
+    },
+    "cell": 16,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 2,
+      "010": 2
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "93 104 108"
+  },
+  {
+    "base_price": "83",
+    "batch": "2",
+    "bounds": {
+      "a": [
+        [
+          1,
+          0,
+          3
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          2,
+          0
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 17,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "93 104 108"
+  },
+  {
+    "base_price": "94",
+    "batch": "3",
+    "bounds": {
+      "a": [
+        [
+          2,
+          2,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          2,
+          0
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 18,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "104 119 124"
+  },
+  {
+    "base_price": "94",
+    "batch": "3",
+    "bounds": {
+      "a": [
+        [
+          3,
+          1,
+          0
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          4,
+          0,
+          0
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 19,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "104 119 124"
+  },
+  {
+    "base_price": "94",
+    "batch": "3",
+    "bounds": {
+      "a": [
+        [
+          2,
+          2,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 20,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "001": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "104 119 124"
+  },
+  {
+    "base_price": "85",
+    "batch": "3",
+    "bounds": {
+      "a": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 21,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "95 106 110"
+  },
+  {
+    "base_price": "85",
+    "batch": "3",
+    "bounds": {
+      "a": [
+        [
+          3,
+          1,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          3,
+          0,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 22,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "95 106 110"
+  },
+  {
+    "base_price": "85",
+    "batch": "3",
+    "bounds": {
+      "a": [
+        [
+          2,
+          2,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 23,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "95 106 110"
+  },
+  {
+    "base_price": "87",
+    "batch": "4",
+    "bounds": {
+      "a": [
+        [
+          3,
+          0,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          2,
+          0
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 24,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "97 108 112"
+  },
+  {
+    "base_price": "87",
+    "batch": "4",
+    "bounds": {
+      "a": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          3,
+          0
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 25,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "97 108 112"
+  },
+  {
+    "base_price": "87",
+    "batch": "4",
+    "bounds": {
+      "a": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          2,
+          2,
+          0
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 26,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "001": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "97 108 112"
+  },
+  {
+    "base_price": "96",
+    "batch": "4",
+    "bounds": {
+      "a": [
+        [
+          3,
+          0,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          4,
+          0,
+          0
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 27,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "106 121 126"
+  },
+  {
+    "base_price": "96",
+    "batch": "4",
+    "bounds": {
+      "a": [
+        [
+          3,
+          1,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 28,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "106 121 126"
+  },
+  {
+    "base_price": "96",
+    "batch": "4",
+    "bounds": {
+      "a": [
+        [
+          3,
+          0,
+          1
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 29,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 2,
+      "001": 2
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "106 121 126"
+  },
+  {
+    "base_price": "95",
+    "batch": "5",
+    "bounds": {
+      "a": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 30,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "105 120 125"
+  },
+  {
+    "base_price": "95",
+    "batch": "5",
+    "bounds": {
+      "a": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        2
+      ]
+    },
+    "cell": 31,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 2,
+      "010": 2
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "105 120 125"
+  },
+  {
+    "base_price": "95",
+    "batch": "5",
+    "bounds": {
+      "a": [
+        [
+          1,
+          0,
+          3
+        ],
+        3,
+        3
+      ],
+      "b": [
+        [
+          0,
+          0,
+          4
+        ],
+        4,
+        4
+      ]
+    },
+    "cell": 32,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "001": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "105 120 125"
+  },
+  {
+    "base_price": "86",
+    "batch": "5",
+    "bounds": {
+      "a": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          0,
+          1,
+          3
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 33,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "96 107 111"
+  },
+  {
+    "base_price": "86",
+    "batch": "5",
+    "bounds": {
+      "a": [
+        [
+          3,
+          0,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          3,
+          0,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 34,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "96 107 111"
+  },
+  {
+    "base_price": "86",
+    "batch": "5",
+    "bounds": {
+      "a": [
+        [
+          3,
+          0,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 35,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "96 107 111"
+  },
+  {
+    "base_price": "96",
+    "batch": "6",
+    "bounds": {
+      "a": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          0,
+          2,
+          2
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 36,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "106 121 126"
+  },
+  {
+    "base_price": "96",
+    "batch": "6",
+    "bounds": {
+      "a": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 37,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "106 121 126"
+  },
+  {
+    "base_price": "96",
+    "batch": "6",
+    "bounds": {
+      "a": [
+        [
+          1,
+          0,
+          3
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          1,
+          0,
+          3
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 38,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "001": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "106 121 126"
+  },
+  {
+    "base_price": "87",
+    "batch": "6",
+    "bounds": {
+      "a": [
+        [
+          3,
+          1,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          3,
+          0,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 39,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "97 108 112"
+  },
+  {
+    "base_price": "87",
+    "batch": "6",
+    "bounds": {
+      "a": [
+        [
+          1,
+          0,
+          3
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          0,
+          3
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 40,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "97 108 112"
+  },
+  {
+    "base_price": "87",
+    "batch": "6",
+    "bounds": {
+      "a": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          1,
+          0,
+          3
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 41,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "001": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "97 108 112"
+  },
+  {
+    "base_price": "84",
+    "batch": "7",
+    "bounds": {
+      "a": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          2,
+          0
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 42,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "94 105 109"
+  },
+  {
+    "base_price": "84",
+    "batch": "7",
+    "bounds": {
+      "a": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          2,
+          2,
+          0
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 43,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "94 105 109"
+  },
+  {
+    "base_price": "84",
+    "batch": "7",
+    "bounds": {
+      "a": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        2
+      ],
+      "b": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 44,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 2,
+      "001": 2
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "94 105 109"
+  },
+  {
+    "base_price": "93",
+    "batch": "7",
+    "bounds": {
+      "a": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 45,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "103 118 123"
+  },
+  {
+    "base_price": "93",
+    "batch": "7",
+    "bounds": {
+      "a": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 46,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "103 118 123"
+  },
+  {
+    "base_price": "93",
+    "batch": "7",
+    "bounds": {
+      "a": [
+        [
+          1,
+          3,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          2,
+          0
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 47,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "001": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "103 118 123"
+  },
+  {
+    "base_price": "84",
+    "batch": "8",
+    "bounds": {
+      "a": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 48,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "94 105 109"
+  },
+  {
+    "base_price": "84",
+    "batch": "8",
+    "bounds": {
+      "a": [
+        [
+          0,
+          2,
+          2
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          3,
+          0,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 49,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "94 105 109"
+  },
+  {
+    "base_price": "84",
+    "batch": "8",
+    "bounds": {
+      "a": [
+        [
+          3,
+          0,
+          1
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          3,
+          0,
+          1
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 50,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "001": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "94 105 109"
+  },
+  {
+    "base_price": "93",
+    "batch": "8",
+    "bounds": {
+      "a": [
+        [
+          1,
+          0,
+          3
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          0,
+          2,
+          2
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 51,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "103 118 123"
+  },
+  {
+    "base_price": "93",
+    "batch": "8",
+    "bounds": {
+      "a": [
+        [
+          1,
+          0,
+          3
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 52,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "103 118 123"
+  },
+  {
+    "base_price": "93",
+    "batch": "8",
+    "bounds": {
+      "a": [
+        [
+          1,
+          0,
+          3
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          0,
+          2,
+          2
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 53,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "001": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "103 118 123"
+  },
+  {
+    "base_price": "91",
+    "batch": "9",
+    "bounds": {
+      "a": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 54,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "101 116 121"
+  },
+  {
+    "base_price": "91",
+    "batch": "9",
+    "bounds": {
+      "a": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 55,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "101 116 121"
+  },
+  {
+    "base_price": "91",
+    "batch": "9",
+    "bounds": {
+      "a": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          3,
+          0,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 56,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "101 116 121"
+  },
+  {
+    "base_price": "82",
+    "batch": "9",
+    "bounds": {
+      "a": [
+        [
+          2,
+          2,
+          0
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          2,
+          2,
+          0
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 57,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "92 103 107"
+  },
+  {
+    "base_price": "82",
+    "batch": "9",
+    "bounds": {
+      "a": [
+        [
+          1,
+          3,
+          0
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          0,
+          4,
+          0
+        ],
+        1,
+        1
+      ]
+    },
+    "cell": 58,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "92 103 107"
+  },
+  {
+    "base_price": "82",
+    "batch": "9",
+    "bounds": {
+      "a": [
+        [
+          1,
+          3,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          3,
+          0
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 59,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "001": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "92 103 107"
+  },
+  {
+    "base_price": "94",
+    "batch": "10",
+    "bounds": {
+      "a": [
+        [
+          1,
+          2,
+          1
+        ],
+        1,
+        2
+      ],
+      "b": [
+        [
+          4,
+          0,
+          0
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 60,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 1,
+      "010": 3
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "104 119 124"
+  },
+  {
+    "base_price": "94",
+    "batch": "10",
+    "bounds": {
+      "a": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          3,
+          1,
+          0
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 61,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "104 119 124"
+  },
+  {
+    "base_price": "94",
+    "batch": "10",
+    "bounds": {
+      "a": [
+        [
+          1,
+          3,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          3,
+          1,
+          0
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 62,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "001": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "104 119 124"
+  },
+  {
+    "base_price": "85",
+    "batch": "10",
+    "bounds": {
+      "a": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 63,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "95 106 110"
+  },
+  {
+    "base_price": "85",
+    "batch": "10",
+    "bounds": {
+      "a": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          2,
+          2,
+          0
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 64,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "95 106 110"
+  },
+  {
+    "base_price": "85",
+    "batch": "10",
+    "bounds": {
+      "a": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 65,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "001": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "95 106 110"
+  },
+  {
+    "base_price": "91",
+    "batch": "11",
+    "bounds": {
+      "a": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 66,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "101 116 121"
+  },
+  {
+    "base_price": "91",
+    "batch": "11",
+    "bounds": {
+      "a": [
+        [
+          1,
+          3,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 67,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "101 116 121"
+  },
+  {
+    "base_price": "91",
+    "batch": "11",
+    "bounds": {
+      "a": [
+        [
+          0,
+          4,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 68,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "101 116 121"
+  },
+  {
+    "base_price": "82",
+    "batch": "11",
+    "bounds": {
+      "a": [
+        [
+          2,
+          2,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 69,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "92 103 107"
+  },
+  {
+    "base_price": "82",
+    "batch": "11",
+    "bounds": {
+      "a": [
+        [
+          4,
+          0,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 70,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 2,
+      "001": 1,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "92 103 107"
+  },
+  {
+    "base_price": "82",
+    "batch": "11",
+    "bounds": {
+      "a": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          3,
+          0
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 71,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "92 103 107"
+  },
+  {
+    "base_price": "84",
+    "batch": "12",
+    "bounds": {
+      "a": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 72,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "94 105 109"
+  },
+  {
+    "base_price": "84",
+    "batch": "12",
+    "bounds": {
+      "a": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 73,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "94 105 109"
+  },
+  {
+    "base_price": "84",
+    "batch": "12",
+    "bounds": {
+      "a": [
+        [
+          0,
+          3,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          3,
+          0
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 74,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "94 105 109"
+  },
+  {
+    "base_price": "93",
+    "batch": "12",
+    "bounds": {
+      "a": [
+        [
+          4,
+          0,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        2
+      ]
+    },
+    "cell": 75,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 2,
+      "001": 1,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "103 118 123"
+  },
+  {
+    "base_price": "93",
+    "batch": "12",
+    "bounds": {
+      "a": [
+        [
+          4,
+          0,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 76,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "103 118 123"
+  },
+  {
+    "base_price": "93",
+    "batch": "12",
+    "bounds": {
+      "a": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 77,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "103 118 123"
+  },
+  {
+    "base_price": "83",
+    "batch": "13",
+    "bounds": {
+      "a": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          3,
+          0,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 78,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "93 104 108"
+  },
+  {
+    "base_price": "83",
+    "batch": "13",
+    "bounds": {
+      "a": [
+        [
+          2,
+          2,
+          0
+        ],
+        0,
+        2
+      ],
+      "b": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 79,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 2,
+      "010": 2
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "93 104 108"
+  },
+  {
+    "base_price": "83",
+    "batch": "13",
+    "bounds": {
+      "a": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 80,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "93 104 108"
+  },
+  {
+    "base_price": "92",
+    "batch": "13",
+    "bounds": {
+      "a": [
+        [
+          3,
+          1,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 81,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "102 117 122"
+  },
+  {
+    "base_price": "92",
+    "batch": "13",
+    "bounds": {
+      "a": [
+        [
+          2,
+          2,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 82,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "102 117 122"
+  },
+  {
+    "base_price": "92",
+    "batch": "13",
+    "bounds": {
+      "a": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          3,
+          0
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 83,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "102 117 122"
+  },
+  {
+    "base_price": "85",
+    "batch": "14",
+    "bounds": {
+      "a": [
+        [
+          4,
+          0,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 84,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "95 106 110"
+  },
+  {
+    "base_price": "85",
+    "batch": "14",
+    "bounds": {
+      "a": [
+        [
+          3,
+          1,
+          0
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 85,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 2,
+      "010": 2
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "95 106 110"
+  },
+  {
+    "base_price": "85",
+    "batch": "14",
+    "bounds": {
+      "a": [
+        [
+          3,
+          1,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          3,
+          1,
+          0
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 86,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "001": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "95 106 110"
+  },
+  {
+    "base_price": "94",
+    "batch": "14",
+    "bounds": {
+      "a": [
+        [
+          2,
+          2,
+          0
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 87,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "104 119 124"
+  },
+  {
+    "base_price": "94",
+    "batch": "14",
+    "bounds": {
+      "a": [
+        [
+          1,
+          2,
+          1
+        ],
+        1,
+        2
+      ],
+      "b": [
+        [
+          4,
+          0,
+          0
+        ],
+        1,
+        1
+      ]
+    },
+    "cell": 88,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 2,
+      "010": 1,
+      "111": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "104 119 124"
+  },
+  {
+    "base_price": "94",
+    "batch": "14",
+    "bounds": {
+      "a": [
+        [
+          0,
+          3,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          4,
+          0,
+          0
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 89,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "104 119 124"
+  },
+  {
+    "base_price": "91",
+    "batch": "15",
+    "bounds": {
+      "a": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 90,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "101 116 121"
+  },
+  {
+    "base_price": "91",
+    "batch": "15",
+    "bounds": {
+      "a": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 91,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "101 116 121"
+  },
+  {
+    "base_price": "91",
+    "batch": "15",
+    "bounds": {
+      "a": [
+        [
+          0,
+          2,
+          2
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          0,
+          3
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 92,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "101 116 121"
+  },
+  {
+    "base_price": "82",
+    "batch": "15",
+    "bounds": {
+      "a": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 93,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "92 103 107"
+  },
+  {
+    "base_price": "82",
+    "batch": "15",
+    "bounds": {
+      "a": [
+        [
+          0,
+          2,
+          2
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 94,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "92 103 107"
+  },
+  {
+    "base_price": "82",
+    "batch": "15",
+    "bounds": {
+      "a": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        2
+      ],
+      "b": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        2
+      ]
+    },
+    "cell": 95,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 2,
+      "001": 2
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "92 103 107"
+  },
+  {
+    "base_price": "94",
+    "batch": "16",
+    "bounds": {
+      "a": [
+        [
+          0,
+          2,
+          2
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          3,
+          1,
+          0
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 96,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "104 119 124"
+  },
+  {
+    "base_price": "94",
+    "batch": "16",
+    "bounds": {
+      "a": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 97,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "104 119 124"
+  },
+  {
+    "base_price": "94",
+    "batch": "16",
+    "bounds": {
+      "a": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 98,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "104 119 124"
+  },
+  {
+    "base_price": "85",
+    "batch": "16",
+    "bounds": {
+      "a": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          3,
+          0,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 99,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "95 106 110"
+  },
+  {
+    "base_price": "85",
+    "batch": "16",
+    "bounds": {
+      "a": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 100,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "95 106 110"
+  },
+  {
+    "base_price": "85",
+    "batch": "16",
+    "bounds": {
+      "a": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          3,
+          0,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 101,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "95 106 110"
+  },
+  {
+    "base_price": "84",
+    "batch": "17",
+    "bounds": {
+      "a": [
+        [
+          2,
+          2,
+          0
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 102,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "94 105 109"
+  },
+  {
+    "base_price": "84",
+    "batch": "17",
+    "bounds": {
+      "a": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 103,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "94 105 109"
+  },
+  {
+    "base_price": "84",
+    "batch": "17",
+    "bounds": {
+      "a": [
+        [
+          0,
+          1,
+          3
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          0,
+          1,
+          3
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 104,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "001": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "94 105 109"
+  },
+  {
+    "base_price": "93",
+    "batch": "17",
+    "bounds": {
+      "a": [
+        [
+          3,
+          1,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          0,
+          3,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 105,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "103 118 123"
+  },
+  {
+    "base_price": "93",
+    "batch": "17",
+    "bounds": {
+      "a": [
+        [
+          1,
+          3,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          0,
+          3,
+          1
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 106,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "001": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "103 118 123"
+  },
+  {
+    "base_price": "93",
+    "batch": "17",
+    "bounds": {
+      "a": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          0,
+          4,
+          0
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 107,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "103 118 123"
+  },
+  {
+    "base_price": "91",
+    "batch": "18",
+    "bounds": {
+      "a": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          0,
+          3,
+          1
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 108,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "101 116 121"
+  },
+  {
+    "base_price": "91",
+    "batch": "18",
+    "bounds": {
+      "a": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        2
+      ],
+      "b": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        2
+      ]
+    },
+    "cell": 109,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 2,
+      "010": 2
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "101 116 121"
+  },
+  {
+    "base_price": "91",
+    "batch": "18",
+    "bounds": {
+      "a": [
+        [
+          3,
+          0,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          2,
+          0
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 110,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "101 116 121"
+  },
+  {
+    "base_price": "82",
+    "batch": "18",
+    "bounds": {
+      "a": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          3,
+          0,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 111,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "92 103 107"
+  },
+  {
+    "base_price": "82",
+    "batch": "18",
+    "bounds": {
+      "a": [
+        [
+          1,
+          3,
+          0
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 112,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "92 103 107"
+  },
+  {
+    "base_price": "82",
+    "batch": "18",
+    "bounds": {
+      "a": [
+        [
+          0,
+          2,
+          2
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 113,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "92 103 107"
+  },
+  {
+    "base_price": "83",
+    "batch": "19",
+    "bounds": {
+      "a": [
+        [
+          3,
+          1,
+          0
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          0,
+          2,
+          2
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 114,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "93 104 108"
+  },
+  {
+    "base_price": "83",
+    "batch": "19",
+    "bounds": {
+      "a": [
+        [
+          2,
+          2,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          0,
+          3
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 115,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "93 104 108"
+  },
+  {
+    "base_price": "83",
+    "batch": "19",
+    "bounds": {
+      "a": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          0,
+          4,
+          0
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 116,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "001": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "93 104 108"
+  },
+  {
+    "base_price": "92",
+    "batch": "19",
+    "bounds": {
+      "a": [
+        [
+          4,
+          0,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          0,
+          3
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 117,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "102 117 122"
+  },
+  {
+    "base_price": "92",
+    "batch": "19",
+    "bounds": {
+      "a": [
+        [
+          2,
+          2,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          0,
+          0,
+          4
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 118,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "102 117 122"
+  },
+  {
+    "base_price": "92",
+    "batch": "19",
+    "bounds": {
+      "a": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          0,
+          1,
+          3
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 119,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "102 117 122"
+  },
+  {
+    "base_price": "84",
+    "batch": "20",
+    "bounds": {
+      "a": [
+        [
+          0,
+          1,
+          3
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 120,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "94 105 109"
+  },
+  {
+    "base_price": "84",
+    "batch": "20",
+    "bounds": {
+      "a": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 121,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "94 105 109"
+  },
+  {
+    "base_price": "84",
+    "batch": "20",
+    "bounds": {
+      "a": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        2
+      ]
+    },
+    "cell": 122,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 2,
+      "001": 2
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "94 105 109"
+  },
+  {
+    "base_price": "93",
+    "batch": "20",
+    "bounds": {
+      "a": [
+        [
+          0,
+          1,
+          3
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          2,
+          0
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 123,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "103 118 123"
+  },
+  {
+    "base_price": "93",
+    "batch": "20",
+    "bounds": {
+      "a": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          0,
+          3,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 124,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "103 118 123"
+  },
+  {
+    "base_price": "93",
+    "batch": "20",
+    "bounds": {
+      "a": [
+        [
+          0,
+          1,
+          3
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 125,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "103 118 123"
+  },
+  {
+    "base_price": "86",
+    "batch": "21",
+    "bounds": {
+      "a": [
+        [
+          1,
+          0,
+          3
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          0,
+          3
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 126,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "96 107 111"
+  },
+  {
+    "base_price": "86",
+    "batch": "21",
+    "bounds": {
+      "a": [
+        [
+          0,
+          2,
+          2
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          0,
+          2,
+          2
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 127,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "96 107 111"
+  },
+  {
+    "base_price": "86",
+    "batch": "21",
+    "bounds": {
+      "a": [
+        [
+          0,
+          1,
+          3
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          0,
+          1,
+          3
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 128,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "001": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "96 107 111"
+  },
+  {
+    "base_price": "95",
+    "batch": "21",
+    "bounds": {
+      "a": [
+        [
+          1,
+          0,
+          3
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          0,
+          3
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 129,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "105 120 125"
+  },
+  {
+    "base_price": "95",
+    "batch": "21",
+    "bounds": {
+      "a": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          0,
+          1,
+          3
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 130,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "105 120 125"
+  },
+  {
+    "base_price": "95",
+    "batch": "21",
+    "bounds": {
+      "a": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        2
+      ],
+      "b": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        2
+      ]
+    },
+    "cell": 131,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 2,
+      "001": 2
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "105 120 125"
+  },
+  {
+    "base_price": "83",
+    "batch": "22",
+    "bounds": {
+      "a": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 132,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "93 104 108"
+  },
+  {
+    "base_price": "83",
+    "batch": "22",
+    "bounds": {
+      "a": [
+        [
+          0,
+          2,
+          2
+        ],
+        0,
+        2
+      ],
+      "b": [
+        [
+          1,
+          0,
+          3
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 133,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 2,
+      "010": 2
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "93 104 108"
+  },
+  {
+    "base_price": "83",
+    "batch": "22",
+    "bounds": {
+      "a": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          0,
+          3
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 134,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "93 104 108"
+  },
+  {
+    "base_price": "92",
+    "batch": "22",
+    "bounds": {
+      "a": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 135,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "102 117 122"
+  },
+  {
+    "base_price": "92",
+    "batch": "22",
+    "bounds": {
+      "a": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 136,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "102 117 122"
+  },
+  {
+    "base_price": "92",
+    "batch": "22",
+    "bounds": {
+      "a": [
+        [
+          1,
+          3,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 137,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "001": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "102 117 122"
+  },
+  {
+    "base_price": "83",
+    "batch": "23",
+    "bounds": {
+      "a": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          3,
+          1,
+          0
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 138,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "93 104 108"
+  },
+  {
+    "base_price": "83",
+    "batch": "23",
+    "bounds": {
+      "a": [
+        [
+          1,
+          2,
+          1
+        ],
+        1,
+        3
+      ],
+      "b": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        2
+      ]
+    },
+    "cell": 139,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 1,
+      "010": 2,
+      "011": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "93 104 108"
+  },
+  {
+    "base_price": "83",
+    "batch": "23",
+    "bounds": {
+      "a": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          2,
+          2,
+          0
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 140,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "011": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "93 104 108"
+  },
+  {
+    "base_price": "92",
+    "batch": "23",
+    "bounds": {
+      "a": [
+        [
+          2,
+          2,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 141,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "102 117 122"
+  },
+  {
+    "base_price": "92",
+    "batch": "23",
+    "bounds": {
+      "a": [
+        [
+          3,
+          1,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 142,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "102 117 122"
+  },
+  {
+    "base_price": "92",
+    "batch": "23",
+    "bounds": {
+      "a": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          0,
+          4,
+          0
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 143,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "001": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "102 117 122"
+  },
+  {
+    "base_price": "84",
+    "batch": "24",
+    "bounds": {
+      "a": [
+        [
+          0,
+          0,
+          4
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 144,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "94 105 109"
+  },
+  {
+    "base_price": "84",
+    "batch": "24",
+    "bounds": {
+      "a": [
+        [
+          0,
+          0,
+          4
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 145,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "94 105 109"
+  },
+  {
+    "base_price": "84",
+    "batch": "24",
+    "bounds": {
+      "a": [
+        [
+          0,
+          0,
+          4
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 146,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "94 105 109"
+  },
+  {
+    "base_price": "93",
+    "batch": "24",
+    "bounds": {
+      "a": [
+        [
+          1,
+          0,
+          3
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 147,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "103 118 123"
+  },
+  {
+    "base_price": "93",
+    "batch": "24",
+    "bounds": {
+      "a": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          0,
+          3
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 148,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "103 118 123"
+  },
+  {
+    "base_price": "93",
+    "batch": "24",
+    "bounds": {
+      "a": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 149,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "001": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "103 118 123"
+  },
+  {
+    "base_price": "92",
+    "batch": "25",
+    "bounds": {
+      "a": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 150,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "102 117 122"
+  },
+  {
+    "base_price": "92",
+    "batch": "25",
+    "bounds": {
+      "a": [
+        [
+          1,
+          0,
+          3
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          0,
+          3
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 151,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "102 117 122"
+  },
+  {
+    "base_price": "92",
+    "batch": "25",
+    "bounds": {
+      "a": [
+        [
+          1,
+          0,
+          3
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          1,
+          0,
+          3
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 152,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "001": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "102 117 122"
+  },
+  {
+    "base_price": "83",
+    "batch": "25",
+    "bounds": {
+      "a": [
+        [
+          3,
+          1,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 153,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "93 104 108"
+  },
+  {
+    "base_price": "83",
+    "batch": "25",
+    "bounds": {
+      "a": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 154,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "93 104 108"
+  },
+  {
+    "base_price": "83",
+    "batch": "25",
+    "bounds": {
+      "a": [
+        [
+          2,
+          2,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          3,
+          0
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 155,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 2,
+      "001": 2
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "93 104 108"
+  },
+  {
+    "base_price": "91",
+    "batch": "26",
+    "bounds": {
+      "a": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          0,
+          2,
+          2
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 156,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "101 116 121"
+  },
+  {
+    "base_price": "91",
+    "batch": "26",
+    "bounds": {
+      "a": [
+        [
+          2,
+          2,
+          0
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          1,
+          3,
+          0
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 157,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "101 116 121"
+  },
+  {
+    "base_price": "91",
+    "batch": "26",
+    "bounds": {
+      "a": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 158,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "101 116 121"
+  },
+  {
+    "base_price": "82",
+    "batch": "26",
+    "bounds": {
+      "a": [
+        [
+          0,
+          4,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 159,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "92 103 107"
+  },
+  {
+    "base_price": "82",
+    "batch": "26",
+    "bounds": {
+      "a": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          3,
+          1,
+          0
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 160,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "92 103 107"
+  },
+  {
+    "base_price": "82",
+    "batch": "26",
+    "bounds": {
+      "a": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          2,
+          0
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 161,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "92 103 107"
+  },
+  {
+    "base_price": "94",
+    "batch": "27",
+    "bounds": {
+      "a": [
+        [
+          3,
+          1,
+          0
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          1,
+          3,
+          0
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 162,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "011": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "104 119 124"
+  },
+  {
+    "base_price": "94",
+    "batch": "27",
+    "bounds": {
+      "a": [
+        [
+          4,
+          0,
+          0
+        ],
+        1,
+        1
+      ],
+      "b": [
+        [
+          0,
+          2,
+          2
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 163,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "101": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "104 119 124"
+  },
+  {
+    "base_price": "94",
+    "batch": "27",
+    "bounds": {
+      "a": [
+        [
+          0,
+          3,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          0,
+          4,
+          0
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 164,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "104 119 124"
+  },
+  {
+    "base_price": "85",
+    "batch": "27",
+    "bounds": {
+      "a": [
+        [
+          3,
+          0,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 165,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "95 106 110"
+  },
+  {
+    "base_price": "85",
+    "batch": "27",
+    "bounds": {
+      "a": [
+        [
+          3,
+          0,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          4,
+          0,
+          0
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 166,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 2,
+      "010": 2
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "95 106 110"
+  },
+  {
+    "base_price": "85",
+    "batch": "27",
+    "bounds": {
+      "a": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 167,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "95 106 110"
+  },
+  {
+    "base_price": "82",
+    "batch": "28",
+    "bounds": {
+      "a": [
+        [
+          3,
+          0,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          0,
+          1,
+          3
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 168,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "92 103 107"
+  },
+  {
+    "base_price": "82",
+    "batch": "28",
+    "bounds": {
+      "a": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        2
+      ],
+      "b": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        2
+      ]
+    },
+    "cell": 169,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 2,
+      "010": 2
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "92 103 107"
+  },
+  {
+    "base_price": "82",
+    "batch": "28",
+    "bounds": {
+      "a": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          0,
+          3,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 170,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "92 103 107"
+  },
+  {
+    "base_price": "91",
+    "batch": "28",
+    "bounds": {
+      "a": [
+        [
+          3,
+          0,
+          1
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          0,
+          2,
+          2
+        ],
+        1,
+        1
+      ]
+    },
+    "cell": 171,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "011": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "101 116 121"
+  },
+  {
+    "base_price": "91",
+    "batch": "28",
+    "bounds": {
+      "a": [
+        [
+          2,
+          0,
+          2
+        ],
+        1,
+        1
+      ],
+      "b": [
+        [
+          2,
+          0,
+          2
+        ],
+        1,
+        1
+      ]
+    },
+    "cell": 172,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 2,
+      "010": 1,
+      "111": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "101 116 121"
+  },
+  {
+    "base_price": "91",
+    "batch": "28",
+    "bounds": {
+      "a": [
+        [
+          0,
+          1,
+          3
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          0,
+          0,
+          4
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 173,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "101 116 121"
+  },
+  {
+    "base_price": "94",
+    "batch": "29",
+    "bounds": {
+      "a": [
+        [
+          0,
+          2,
+          2
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 174,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "104 119 124"
+  },
+  {
+    "base_price": "94",
+    "batch": "29",
+    "bounds": {
+      "a": [
+        [
+          0,
+          3,
+          1
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 175,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "104 119 124"
+  },
+  {
+    "base_price": "94",
+    "batch": "29",
+    "bounds": {
+      "a": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 176,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "104 119 124"
+  },
+  {
+    "base_price": "85",
+    "batch": "29",
+    "bounds": {
+      "a": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 177,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "95 106 110"
+  },
+  {
+    "base_price": "85",
+    "batch": "29",
+    "bounds": {
+      "a": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 178,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "95 106 110"
+  },
+  {
+    "base_price": "85",
+    "batch": "29",
+    "bounds": {
+      "a": [
+        [
+          0,
+          2,
+          2
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 179,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "95 106 110"
+  },
+  {
+    "base_price": "85",
+    "batch": "30",
+    "bounds": {
+      "a": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 180,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "95 106 110"
+  },
+  {
+    "base_price": "85",
+    "batch": "30",
+    "bounds": {
+      "a": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          0,
+          3
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 181,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "95 106 110"
+  },
+  {
+    "base_price": "85",
+    "batch": "30",
+    "bounds": {
+      "a": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 182,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "95 106 110"
+  },
+  {
+    "base_price": "94",
+    "batch": "30",
+    "bounds": {
+      "a": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          0,
+          3
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 183,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "104 119 124"
+  },
+  {
+    "base_price": "94",
+    "batch": "30",
+    "bounds": {
+      "a": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          3,
+          0,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 184,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "104 119 124"
+  },
+  {
+    "base_price": "94",
+    "batch": "30",
+    "bounds": {
+      "a": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          0,
+          3
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 185,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "104 119 124"
+  },
+  {
+    "base_price": "91",
+    "batch": "31",
+    "bounds": {
+      "a": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 186,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "101 116 121"
+  },
+  {
+    "base_price": "91",
+    "batch": "31",
+    "bounds": {
+      "a": [
+        [
+          0,
+          3,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          0,
+          3,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 187,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "101 116 121"
+  },
+  {
+    "base_price": "91",
+    "batch": "31",
+    "bounds": {
+      "a": [
+        [
+          1,
+          3,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          3,
+          1,
+          0
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 188,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 2,
+      "001": 2
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "101 116 121"
+  },
+  {
+    "base_price": "82",
+    "batch": "31",
+    "bounds": {
+      "a": [
+        [
+          0,
+          2,
+          2
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          0,
+          3
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 189,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "92 103 107"
+  },
+  {
+    "base_price": "82",
+    "batch": "31",
+    "bounds": {
+      "a": [
+        [
+          1,
+          0,
+          3
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          0,
+          3
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 190,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "92 103 107"
+  },
+  {
+    "base_price": "82",
+    "batch": "31",
+    "bounds": {
+      "a": [
+        [
+          0,
+          1,
+          3
+        ],
+        1,
+        2
+      ],
+      "b": [
+        [
+          1,
+          0,
+          3
+        ],
+        1,
+        2
+      ]
+    },
+    "cell": 191,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 2,
+      "001": 2
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "92 103 107"
+  },
+  {
+    "base_price": "82",
+    "batch": "32",
+    "bounds": {
+      "a": [
+        [
+          2,
+          2,
+          0
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          2,
+          2,
+          0
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 192,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "100": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "92 103 107"
+  },
+  {
+    "base_price": "82",
+    "batch": "32",
+    "bounds": {
+      "a": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 193,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "92 103 107"
+  },
+  {
+    "base_price": "82",
+    "batch": "32",
+    "bounds": {
+      "a": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 194,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "92 103 107"
+  },
+  {
+    "base_price": "91",
+    "batch": "32",
+    "bounds": {
+      "a": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 195,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "101 116 121"
+  },
+  {
+    "base_price": "91",
+    "batch": "32",
+    "bounds": {
+      "a": [
+        [
+          3,
+          1,
+          0
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        2
+      ]
+    },
+    "cell": 196,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 2,
+      "010": 2
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "101 116 121"
+  },
+  {
+    "base_price": "91",
+    "batch": "32",
+    "bounds": {
+      "a": [
+        [
+          2,
+          2,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          2,
+          0
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 197,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "101 116 121"
+  },
+  {
+    "base_price": "83",
+    "batch": "33",
+    "bounds": {
+      "a": [
+        [
+          1,
+          3,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 198,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "93 104 108"
+  },
+  {
+    "base_price": "83",
+    "batch": "33",
+    "bounds": {
+      "a": [
+        [
+          3,
+          1,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          3,
+          1,
+          0
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 199,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "93 104 108"
+  },
+  {
+    "base_price": "83",
+    "batch": "33",
+    "bounds": {
+      "a": [
+        [
+          1,
+          3,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          2,
+          0
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 200,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 2,
+      "001": 2
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "93 104 108"
+  },
+  {
+    "base_price": "92",
+    "batch": "33",
+    "bounds": {
+      "a": [
+        [
+          3,
+          1,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 201,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "102 117 122"
+  },
+  {
+    "base_price": "92",
+    "batch": "33",
+    "bounds": {
+      "a": [
+        [
+          4,
+          0,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 202,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "102 117 122"
+  },
+  {
+    "base_price": "92",
+    "batch": "33",
+    "bounds": {
+      "a": [
+        [
+          3,
+          1,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 203,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "102 117 122"
+  },
+  {
+    "base_price": "96",
+    "batch": "34",
+    "bounds": {
+      "a": [
+        [
+          0,
+          3,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          2,
+          0
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 204,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "106 121 126"
+  },
+  {
+    "base_price": "96",
+    "batch": "34",
+    "bounds": {
+      "a": [
+        [
+          0,
+          2,
+          2
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          3,
+          0,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 205,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "106 121 126"
+  },
+  {
+    "base_price": "96",
+    "batch": "34",
+    "bounds": {
+      "a": [
+        [
+          0,
+          3,
+          1
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          0,
+          3,
+          1
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 206,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 2,
+      "001": 2
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "106 121 126"
+  },
+  {
+    "base_price": "87",
+    "batch": "34",
+    "bounds": {
+      "a": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 207,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "97 108 112"
+  },
+  {
+    "base_price": "87",
+    "batch": "34",
+    "bounds": {
+      "a": [
+        [
+          1,
+          3,
+          0
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          2,
+          2,
+          0
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 208,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "97 108 112"
+  },
+  {
+    "base_price": "87",
+    "batch": "34",
+    "bounds": {
+      "a": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 209,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "001": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "97 108 112"
+  },
+  {
+    "base_price": "85",
+    "batch": "35",
+    "bounds": {
+      "a": [
+        [
+          1,
+          0,
+          3
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 210,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "95 106 110"
+  },
+  {
+    "base_price": "85",
+    "batch": "35",
+    "bounds": {
+      "a": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 211,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "95 106 110"
+  },
+  {
+    "base_price": "85",
+    "batch": "35",
+    "bounds": {
+      "a": [
+        [
+          1,
+          0,
+          3
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          3,
+          0,
+          1
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 212,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "001": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "95 106 110"
+  },
+  {
+    "base_price": "94",
+    "batch": "35",
+    "bounds": {
+      "a": [
+        [
+          0,
+          2,
+          2
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 213,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "104 119 124"
+  },
+  {
+    "base_price": "94",
+    "batch": "35",
+    "bounds": {
+      "a": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 214,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "104 119 124"
+  },
+  {
+    "base_price": "94",
+    "batch": "35",
+    "bounds": {
+      "a": [
+        [
+          0,
+          2,
+          2
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 215,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "104 119 124"
+  },
+  {
+    "base_price": "81",
+    "batch": "36",
+    "bounds": {
+      "a": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 216,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "91 102 106"
+  },
+  {
+    "base_price": "81",
+    "batch": "36",
+    "bounds": {
+      "a": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 217,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "91 102 106"
+  },
+  {
+    "base_price": "81",
+    "batch": "36",
+    "bounds": {
+      "a": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 218,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "001": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "91 102 106"
+  },
+  {
+    "base_price": "90",
+    "batch": "36",
+    "bounds": {
+      "a": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          1,
+          0,
+          3
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 219,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "100 115 120"
+  },
+  {
+    "base_price": "90",
+    "batch": "36",
+    "bounds": {
+      "a": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          1,
+          2,
+          1
+        ],
+        1,
+        2
+      ]
+    },
+    "cell": 220,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 1,
+      "010": 3
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "100 115 120"
+  },
+  {
+    "base_price": "90",
+    "batch": "36",
+    "bounds": {
+      "a": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        2
+      ],
+      "b": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 221,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 2,
+      "001": 2
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "100 115 120"
+  },
+  {
+    "base_price": "84",
+    "batch": "37",
+    "bounds": {
+      "a": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          3,
+          0,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 222,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "94 105 109"
+  },
+  {
+    "base_price": "84",
+    "batch": "37",
+    "bounds": {
+      "a": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 223,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "94 105 109"
+  },
+  {
+    "base_price": "84",
+    "batch": "37",
+    "bounds": {
+      "a": [
+        [
+          0,
+          1,
+          3
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 224,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "94 105 109"
+  },
+  {
+    "base_price": "93",
+    "batch": "37",
+    "bounds": {
+      "a": [
+        [
+          0,
+          0,
+          4
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 225,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "103 118 123"
+  },
+  {
+    "base_price": "93",
+    "batch": "37",
+    "bounds": {
+      "a": [
+        [
+          0,
+          1,
+          3
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          0,
+          2,
+          2
+        ],
+        0,
+        2
+      ]
+    },
+    "cell": 226,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 2,
+      "010": 2
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "103 118 123"
+  },
+  {
+    "base_price": "93",
+    "batch": "37",
+    "bounds": {
+      "a": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          0,
+          2,
+          2
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 227,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "001": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "103 118 123"
+  },
+  {
+    "base_price": "90",
+    "batch": "38",
+    "bounds": {
+      "a": [
+        [
+          2,
+          2,
+          0
+        ],
+        0,
+        2
+      ],
+      "b": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 228,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 2,
+      "010": 1,
+      "011": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "100 115 120"
+  },
+  {
+    "base_price": "90",
+    "batch": "38",
+    "bounds": {
+      "a": [
+        [
+          2,
+          2,
+          0
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 229,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "100 115 120"
+  },
+  {
+    "base_price": "90",
+    "batch": "38",
+    "bounds": {
+      "a": [
+        [
+          2,
+          2,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          3,
+          1,
+          0
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 230,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "100 115 120"
+  },
+  {
+    "base_price": "81",
+    "batch": "38",
+    "bounds": {
+      "a": [
+        [
+          3,
+          0,
+          1
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        2
+      ]
+    },
+    "cell": 231,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 2,
+      "001": 1,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "91 102 106"
+  },
+  {
+    "base_price": "81",
+    "batch": "38",
+    "bounds": {
+      "a": [
+        [
+          2,
+          2,
+          0
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          3,
+          1,
+          0
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 232,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "91 102 106"
+  },
+  {
+    "base_price": "81",
+    "batch": "38",
+    "bounds": {
+      "a": [
+        [
+          2,
+          2,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          3,
+          0,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 233,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "91 102 106"
+  },
+  {
+    "base_price": "94",
+    "batch": "39",
+    "bounds": {
+      "a": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 234,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "104 119 124"
+  },
+  {
+    "base_price": "94",
+    "batch": "39",
+    "bounds": {
+      "a": [
+        [
+          0,
+          0,
+          4
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 235,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "104 119 124"
+  },
+  {
+    "base_price": "94",
+    "batch": "39",
+    "bounds": {
+      "a": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 236,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "001": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "104 119 124"
+  },
+  {
+    "base_price": "85",
+    "batch": "39",
+    "bounds": {
+      "a": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          0,
+          3
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 237,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 2,
+      "010": 2
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "95 106 110"
+  },
+  {
+    "base_price": "85",
+    "batch": "39",
+    "bounds": {
+      "a": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 238,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "95 106 110"
+  },
+  {
+    "base_price": "85",
+    "batch": "39",
+    "bounds": {
+      "a": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 239,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "95 106 110"
+  },
+  {
+    "base_price": "93",
+    "batch": "40",
+    "bounds": {
+      "a": [
+        [
+          3,
+          0,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 240,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "103 118 123"
+  },
+  {
+    "base_price": "93",
+    "batch": "40",
+    "bounds": {
+      "a": [
+        [
+          4,
+          0,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          2,
+          0
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 241,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "103 118 123"
+  },
+  {
+    "base_price": "93",
+    "batch": "40",
+    "bounds": {
+      "a": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 242,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "103 118 123"
+  },
+  {
+    "base_price": "84",
+    "batch": "40",
+    "bounds": {
+      "a": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 243,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "94 105 109"
+  },
+  {
+    "base_price": "84",
+    "batch": "40",
+    "bounds": {
+      "a": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        2
+      ]
+    },
+    "cell": 244,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 2,
+      "010": 2
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "94 105 109"
+  },
+  {
+    "base_price": "84",
+    "batch": "40",
+    "bounds": {
+      "a": [
+        [
+          0,
+          1,
+          3
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 245,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "94 105 109"
+  },
+  {
+    "base_price": "85",
+    "batch": "41",
+    "bounds": {
+      "a": [
+        [
+          1,
+          0,
+          3
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          0,
+          0,
+          4
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 246,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "95 106 110"
+  },
+  {
+    "base_price": "85",
+    "batch": "41",
+    "bounds": {
+      "a": [
+        [
+          3,
+          0,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 247,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 2,
+      "010": 2
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "95 106 110"
+  },
+  {
+    "base_price": "85",
+    "batch": "41",
+    "bounds": {
+      "a": [
+        [
+          1,
+          1,
+          2
+        ],
+        1,
+        2
+      ],
+      "b": [
+        [
+          1,
+          1,
+          2
+        ],
+        1,
+        2
+      ]
+    },
+    "cell": 248,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 1,
+      "001": 3
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "95 106 110"
+  },
+  {
+    "base_price": "94",
+    "batch": "41",
+    "bounds": {
+      "a": [
+        [
+          4,
+          0,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 249,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "104 119 124"
+  },
+  {
+    "base_price": "94",
+    "batch": "41",
+    "bounds": {
+      "a": [
+        [
+          0,
+          3,
+          1
+        ],
+        2,
+        4
+      ],
+      "b": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        2
+      ]
+    },
+    "cell": 250,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "001": 1,
+      "010": 3
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "104 119 124"
+  },
+  {
+    "base_price": "94",
+    "batch": "41",
+    "bounds": {
+      "a": [
+        [
+          0,
+          2,
+          2
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          3,
+          1,
+          0
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 251,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "001": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "104 119 124"
+  },
+  {
+    "base_price": "82",
+    "batch": "42",
+    "bounds": {
+      "a": [
+        [
+          0,
+          1,
+          3
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 252,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "92 103 107"
+  },
+  {
+    "base_price": "82",
+    "batch": "42",
+    "bounds": {
+      "a": [
+        [
+          0,
+          0,
+          4
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 253,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "92 103 107"
+  },
+  {
+    "base_price": "82",
+    "batch": "42",
+    "bounds": {
+      "a": [
+        [
+          0,
+          0,
+          4
+        ],
+        1,
+        1
+      ],
+      "b": [
+        [
+          1,
+          0,
+          3
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 254,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "001": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "92 103 107"
+  },
+  {
+    "base_price": "91",
+    "batch": "42",
+    "bounds": {
+      "a": [
+        [
+          0,
+          1,
+          3
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 255,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "101 116 121"
+  },
+  {
+    "base_price": "91",
+    "batch": "42",
+    "bounds": {
+      "a": [
+        [
+          0,
+          1,
+          3
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          3,
+          1,
+          0
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 256,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "101 116 121"
+  },
+  {
+    "base_price": "91",
+    "batch": "42",
+    "bounds": {
+      "a": [
+        [
+          0,
+          3,
+          1
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 257,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "001": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "101 116 121"
+  },
+  {
+    "base_price": "93",
+    "batch": "43",
+    "bounds": {
+      "a": [
+        [
+          0,
+          1,
+          3
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 258,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "103 118 123"
+  },
+  {
+    "base_price": "93",
+    "batch": "43",
+    "bounds": {
+      "a": [
+        [
+          0,
+          1,
+          3
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 259,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "103 118 123"
+  },
+  {
+    "base_price": "93",
+    "batch": "43",
+    "bounds": {
+      "a": [
+        [
+          0,
+          1,
+          3
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 260,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "001": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "103 118 123"
+  },
+  {
+    "base_price": "84",
+    "batch": "43",
+    "bounds": {
+      "a": [
+        [
+          0,
+          2,
+          2
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          3,
+          0
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 261,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "94 105 109"
+  },
+  {
+    "base_price": "84",
+    "batch": "43",
+    "bounds": {
+      "a": [
+        [
+          2,
+          2,
+          0
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          4,
+          0,
+          0
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 262,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "94 105 109"
+  },
+  {
+    "base_price": "84",
+    "batch": "43",
+    "bounds": {
+      "a": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          3,
+          1,
+          0
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 263,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "001": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "94 105 109"
+  },
+  {
+    "base_price": "84",
+    "batch": "44",
+    "bounds": {
+      "a": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          3,
+          0,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 264,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "94 105 109"
+  },
+  {
+    "base_price": "84",
+    "batch": "44",
+    "bounds": {
+      "a": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          2,
+          2,
+          0
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 265,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "94 105 109"
+  },
+  {
+    "base_price": "84",
+    "batch": "44",
+    "bounds": {
+      "a": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          3,
+          0,
+          1
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 266,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "001": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "94 105 109"
+  },
+  {
+    "base_price": "93",
+    "batch": "44",
+    "bounds": {
+      "a": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 267,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "103 118 123"
+  },
+  {
+    "base_price": "93",
+    "batch": "44",
+    "bounds": {
+      "a": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 268,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "103 118 123"
+  },
+  {
+    "base_price": "93",
+    "batch": "44",
+    "bounds": {
+      "a": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          0,
+          2,
+          2
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 269,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "103 118 123"
+  },
+  {
+    "base_price": "92",
+    "batch": "45",
+    "bounds": {
+      "a": [
+        [
+          4,
+          0,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 270,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "102 117 122"
+  },
+  {
+    "base_price": "92",
+    "batch": "45",
+    "bounds": {
+      "a": [
+        [
+          2,
+          2,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          0,
+          3,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 271,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "102 117 122"
+  },
+  {
+    "base_price": "92",
+    "batch": "45",
+    "bounds": {
+      "a": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          0,
+          1,
+          3
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 272,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "102 117 122"
+  },
+  {
+    "base_price": "83",
+    "batch": "45",
+    "bounds": {
+      "a": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          3,
+          0
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 273,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "93 104 108"
+  },
+  {
+    "base_price": "83",
+    "batch": "45",
+    "bounds": {
+      "a": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 274,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "93 104 108"
+  },
+  {
+    "base_price": "83",
+    "batch": "45",
+    "bounds": {
+      "a": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 275,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "93 104 108"
+  },
+  {
+    "base_price": "91",
+    "batch": "46",
+    "bounds": {
+      "a": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 276,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "101 116 121"
+  },
+  {
+    "base_price": "91",
+    "batch": "46",
+    "bounds": {
+      "a": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        2
+      ],
+      "b": [
+        [
+          0,
+          2,
+          2
+        ],
+        0,
+        2
+      ]
+    },
+    "cell": 277,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 2,
+      "010": 2
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "101 116 121"
+  },
+  {
+    "base_price": "91",
+    "batch": "46",
+    "bounds": {
+      "a": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          0,
+          3,
+          1
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 278,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "001": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "101 116 121"
+  },
+  {
+    "base_price": "82",
+    "batch": "46",
+    "bounds": {
+      "a": [
+        [
+          2,
+          2,
+          0
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          1,
+          3,
+          0
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 279,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "92 103 107"
+  },
+  {
+    "base_price": "82",
+    "batch": "46",
+    "bounds": {
+      "a": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          0,
+          4,
+          0
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 280,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "100": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "92 103 107"
+  },
+  {
+    "base_price": "82",
+    "batch": "46",
+    "bounds": {
+      "a": [
+        [
+          1,
+          3,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          0,
+          4,
+          0
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 281,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "92 103 107"
+  },
+  {
+    "base_price": "93",
+    "batch": "47",
+    "bounds": {
+      "a": [
+        [
+          3,
+          1,
+          0
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 282,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "103 118 123"
+  },
+  {
+    "base_price": "93",
+    "batch": "47",
+    "bounds": {
+      "a": [
+        [
+          4,
+          0,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          0,
+          1,
+          3
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 283,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "103 118 123"
+  },
+  {
+    "base_price": "93",
+    "batch": "47",
+    "bounds": {
+      "a": [
+        [
+          1,
+          0,
+          3
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          0,
+          1,
+          3
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 284,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "103 118 123"
+  },
+  {
+    "base_price": "84",
+    "batch": "47",
+    "bounds": {
+      "a": [
+        [
+          4,
+          0,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 285,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "001": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "94 105 109"
+  },
+  {
+    "base_price": "84",
+    "batch": "47",
+    "bounds": {
+      "a": [
+        [
+          3,
+          1,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 286,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "94 105 109"
+  },
+  {
+    "base_price": "84",
+    "batch": "47",
+    "bounds": {
+      "a": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 287,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "94 105 109"
+  },
+  {
+    "base_price": "91",
+    "batch": "48",
+    "bounds": {
+      "a": [
+        [
+          3,
+          1,
+          0
+        ],
+        1,
+        2
+      ],
+      "b": [
+        [
+          0,
+          3,
+          1
+        ],
+        2,
+        3
+      ]
+    },
+    "cell": 288,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 1,
+      "010": 2,
+      "111": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "101 116 121"
+  },
+  {
+    "base_price": "91",
+    "batch": "48",
+    "bounds": {
+      "a": [
+        [
+          2,
+          2,
+          0
+        ],
+        1,
+        1
+      ],
+      "b": [
+        [
+          0,
+          3,
+          1
+        ],
+        1,
+        1
+      ]
+    },
+    "cell": 289,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "111": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "101 116 121"
+  },
+  {
+    "base_price": "91",
+    "batch": "48",
+    "bounds": {
+      "a": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          2,
+          0
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 290,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "101 116 121"
+  },
+  {
+    "base_price": "82",
+    "batch": "48",
+    "bounds": {
+      "a": [
+        [
+          3,
+          1,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 291,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "92 103 107"
+  },
+  {
+    "base_price": "82",
+    "batch": "48",
+    "bounds": {
+      "a": [
+        [
+          3,
+          1,
+          0
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          1,
+          3,
+          0
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 292,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "92 103 107"
+  },
+  {
+    "base_price": "82",
+    "batch": "48",
+    "bounds": {
+      "a": [
+        [
+          3,
+          1,
+          0
+        ],
+        1,
+        1
+      ],
+      "b": [
+        [
+          2,
+          1,
+          1
+        ],
+        1,
+        1
+      ]
+    },
+    "cell": 293,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "111": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "92 103 107"
+  },
+  {
+    "base_price": "92",
+    "batch": "49",
+    "bounds": {
+      "a": [
+        [
+          3,
+          1,
+          0
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 294,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "102 117 122"
+  },
+  {
+    "base_price": "92",
+    "batch": "49",
+    "bounds": {
+      "a": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          0,
+          1,
+          3
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 295,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "102 117 122"
+  },
+  {
+    "base_price": "92",
+    "batch": "49",
+    "bounds": {
+      "a": [
+        [
+          2,
+          0,
+          2
+        ],
+        1,
+        1
+      ],
+      "b": [
+        [
+          0,
+          2,
+          2
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 296,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "101": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "102 117 122"
+  },
+  {
+    "base_price": "83",
+    "batch": "49",
+    "bounds": {
+      "a": [
+        [
+          4,
+          0,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          0,
+          3,
+          1
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 297,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "93 104 108"
+  },
+  {
+    "base_price": "83",
+    "batch": "49",
+    "bounds": {
+      "a": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 298,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "93 104 108"
+  },
+  {
+    "base_price": "83",
+    "batch": "49",
+    "bounds": {
+      "a": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          2,
+          2,
+          0
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 299,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "001": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "93 104 108"
+  },
+  {
+    "base_price": "91",
+    "batch": "50",
+    "bounds": {
+      "a": [
+        [
+          4,
+          0,
+          0
+        ],
+        1,
+        1
+      ],
+      "b": [
+        [
+          2,
+          1,
+          1
+        ],
+        1,
+        1
+      ]
+    },
+    "cell": 300,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "111": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "101 116 121"
+  },
+  {
+    "base_price": "91",
+    "batch": "50",
+    "bounds": {
+      "a": [
+        [
+          3,
+          0,
+          1
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          0,
+          2,
+          2
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 301,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "001": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "101 116 121"
+  },
+  {
+    "base_price": "91",
+    "batch": "50",
+    "bounds": {
+      "a": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 302,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "101 116 121"
+  },
+  {
+    "base_price": "82",
+    "batch": "50",
+    "bounds": {
+      "a": [
+        [
+          2,
+          2,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 303,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "92 103 107"
+  },
+  {
+    "base_price": "82",
+    "batch": "50",
+    "bounds": {
+      "a": [
+        [
+          1,
+          3,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          3,
+          1,
+          0
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 304,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "92 103 107"
+  },
+  {
+    "base_price": "82",
+    "batch": "50",
+    "bounds": {
+      "a": [
+        [
+          2,
+          2,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          3,
+          0
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 305,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "92 103 107"
+  },
+  {
+    "base_price": "93",
+    "batch": "51",
+    "bounds": {
+      "a": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 306,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "103 118 123"
+  },
+  {
+    "base_price": "93",
+    "batch": "51",
+    "bounds": {
+      "a": [
+        [
+          0,
+          2,
+          2
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 307,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "103 118 123"
+  },
+  {
+    "base_price": "93",
+    "batch": "51",
+    "bounds": {
+      "a": [
+        [
+          1,
+          0,
+          3
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          0,
+          1,
+          3
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 308,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "103 118 123"
+  },
+  {
+    "base_price": "84",
+    "batch": "51",
+    "bounds": {
+      "a": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 309,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "94 105 109"
+  },
+  {
+    "base_price": "84",
+    "batch": "51",
+    "bounds": {
+      "a": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          0,
+          3
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 310,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "94 105 109"
+  },
+  {
+    "base_price": "84",
+    "batch": "51",
+    "bounds": {
+      "a": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          4,
+          0,
+          0
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 311,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "001": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "94 105 109"
+  },
+  {
+    "base_price": "81",
+    "batch": "52",
+    "bounds": {
+      "a": [
+        [
+          0,
+          4,
+          0
+        ],
+        1,
+        1
+      ],
+      "b": [
+        [
+          2,
+          2,
+          0
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 312,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "91 102 106"
+  },
+  {
+    "base_price": "81",
+    "batch": "52",
+    "bounds": {
+      "a": [
+        [
+          4,
+          0,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          0,
+          3,
+          1
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 313,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "91 102 106"
+  },
+  {
+    "base_price": "81",
+    "batch": "52",
+    "bounds": {
+      "a": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          0,
+          2,
+          2
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 314,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "001": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "91 102 106"
+  },
+  {
+    "base_price": "90",
+    "batch": "52",
+    "bounds": {
+      "a": [
+        [
+          3,
+          1,
+          0
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 315,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "100 115 120"
+  },
+  {
+    "base_price": "90",
+    "batch": "52",
+    "bounds": {
+      "a": [
+        [
+          1,
+          3,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          0,
+          2,
+          2
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 316,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "100 115 120"
+  },
+  {
+    "base_price": "90",
+    "batch": "52",
+    "bounds": {
+      "a": [
+        [
+          1,
+          0,
+          3
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 317,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "001": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "100 115 120"
+  },
+  {
+    "base_price": "86",
+    "batch": "53",
+    "bounds": {
+      "a": [
+        [
+          2,
+          0,
+          2
+        ],
+        1,
+        1
+      ],
+      "b": [
+        [
+          1,
+          0,
+          3
+        ],
+        1,
+        1
+      ]
+    },
+    "cell": 318,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 2,
+      "010": 1,
+      "111": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "96 107 111"
+  },
+  {
+    "base_price": "86",
+    "batch": "53",
+    "bounds": {
+      "a": [
+        [
+          3,
+          1,
+          0
+        ],
+        1,
+        1
+      ],
+      "b": [
+        [
+          0,
+          1,
+          3
+        ],
+        1,
+        1
+      ]
+    },
+    "cell": 319,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "111": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "96 107 111"
+  },
+  {
+    "base_price": "86",
+    "batch": "53",
+    "bounds": {
+      "a": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 320,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "001": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "96 107 111"
+  },
+  {
+    "base_price": "95",
+    "batch": "53",
+    "bounds": {
+      "a": [
+        [
+          3,
+          1,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 321,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "105 120 125"
+  },
+  {
+    "base_price": "95",
+    "batch": "53",
+    "bounds": {
+      "a": [
+        [
+          3,
+          0,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 322,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "105 120 125"
+  },
+  {
+    "base_price": "95",
+    "batch": "53",
+    "bounds": {
+      "a": [
+        [
+          0,
+          1,
+          3
+        ],
+        1,
+        1
+      ],
+      "b": [
+        [
+          1,
+          0,
+          3
+        ],
+        1,
+        1
+      ]
+    },
+    "cell": 323,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "111": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "105 120 125"
+  },
+  {
+    "base_price": "93",
+    "batch": "54",
+    "bounds": {
+      "a": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 324,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "103 118 123"
+  },
+  {
+    "base_price": "93",
+    "batch": "54",
+    "bounds": {
+      "a": [
+        [
+          0,
+          1,
+          3
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 325,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "103 118 123"
+  },
+  {
+    "base_price": "93",
+    "batch": "54",
+    "bounds": {
+      "a": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 326,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "001": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "103 118 123"
+  },
+  {
+    "base_price": "84",
+    "batch": "54",
+    "bounds": {
+      "a": [
+        [
+          0,
+          1,
+          3
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          0,
+          0,
+          4
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 327,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "94 105 109"
+  },
+  {
+    "base_price": "84",
+    "batch": "54",
+    "bounds": {
+      "a": [
+        [
+          0,
+          1,
+          3
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          0,
+          1,
+          3
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 328,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "94 105 109"
+  },
+  {
+    "base_price": "84",
+    "batch": "54",
+    "bounds": {
+      "a": [
+        [
+          1,
+          0,
+          3
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 329,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "001": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "94 105 109"
+  },
+  {
+    "base_price": "84",
+    "batch": "55",
+    "bounds": {
+      "a": [
+        [
+          2,
+          2,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 330,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "94 105 109"
+  },
+  {
+    "base_price": "84",
+    "batch": "55",
+    "bounds": {
+      "a": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        2
+      ],
+      "b": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        2
+      ]
+    },
+    "cell": 331,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 2,
+      "001": 1,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "94 105 109"
+  },
+  {
+    "base_price": "84",
+    "batch": "55",
+    "bounds": {
+      "a": [
+        [
+          0,
+          1,
+          3
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 332,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "001": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "94 105 109"
+  },
+  {
+    "base_price": "93",
+    "batch": "55",
+    "bounds": {
+      "a": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 333,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 2,
+      "010": 2
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "103 118 123"
+  },
+  {
+    "base_price": "93",
+    "batch": "55",
+    "bounds": {
+      "a": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        2
+      ],
+      "b": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        2
+      ]
+    },
+    "cell": 334,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 2,
+      "010": 2
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "103 118 123"
+  },
+  {
+    "base_price": "93",
+    "batch": "55",
+    "bounds": {
+      "a": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          3,
+          0,
+          1
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 335,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "001": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "103 118 123"
+  },
+  {
+    "base_price": "93",
+    "batch": "56",
+    "bounds": {
+      "a": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 336,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "011": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "103 118 123"
+  },
+  {
+    "base_price": "93",
+    "batch": "56",
+    "bounds": {
+      "a": [
+        [
+          3,
+          0,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 337,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "103 118 123"
+  },
+  {
+    "base_price": "93",
+    "batch": "56",
+    "bounds": {
+      "a": [
+        [
+          0,
+          1,
+          3
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 338,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "001": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "103 118 123"
+  },
+  {
+    "base_price": "84",
+    "batch": "56",
+    "bounds": {
+      "a": [
+        [
+          4,
+          0,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          3,
+          0
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 339,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "94 105 109"
+  },
+  {
+    "base_price": "84",
+    "batch": "56",
+    "bounds": {
+      "a": [
+        [
+          3,
+          1,
+          0
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 340,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "94 105 109"
+  },
+  {
+    "base_price": "84",
+    "batch": "56",
+    "bounds": {
+      "a": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          0,
+          1,
+          3
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 341,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "94 105 109"
+  },
+  {
+    "base_price": "83",
+    "batch": "57",
+    "bounds": {
+      "a": [
+        [
+          0,
+          1,
+          3
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          1,
+          0,
+          3
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 342,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 2,
+      "010": 2
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "93 104 108"
+  },
+  {
+    "base_price": "83",
+    "batch": "57",
+    "bounds": {
+      "a": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          1,
+          0,
+          3
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 343,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 2,
+      "010": 2
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "93 104 108"
+  },
+  {
+    "base_price": "83",
+    "batch": "57",
+    "bounds": {
+      "a": [
+        [
+          1,
+          0,
+          3
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          1,
+          0,
+          3
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 344,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "001": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "93 104 108"
+  },
+  {
+    "base_price": "92",
+    "batch": "57",
+    "bounds": {
+      "a": [
+        [
+          0,
+          1,
+          3
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 345,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "102 117 122"
+  },
+  {
+    "base_price": "92",
+    "batch": "57",
+    "bounds": {
+      "a": [
+        [
+          0,
+          2,
+          2
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 346,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "102 117 122"
+  },
+  {
+    "base_price": "92",
+    "batch": "57",
+    "bounds": {
+      "a": [
+        [
+          0,
+          1,
+          3
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 347,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "102 117 122"
+  },
+  {
+    "base_price": "92",
+    "batch": "58",
+    "bounds": {
+      "a": [
+        [
+          2,
+          2,
+          0
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 348,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "102 117 122"
+  },
+  {
+    "base_price": "92",
+    "batch": "58",
+    "bounds": {
+      "a": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 349,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "102 117 122"
+  },
+  {
+    "base_price": "92",
+    "batch": "58",
+    "bounds": {
+      "a": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          2,
+          0
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 350,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "102 117 122"
+  },
+  {
+    "base_price": "83",
+    "batch": "58",
+    "bounds": {
+      "a": [
+        [
+          1,
+          3,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          0,
+          2,
+          2
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 351,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "93 104 108"
+  },
+  {
+    "base_price": "83",
+    "batch": "58",
+    "bounds": {
+      "a": [
+        [
+          3,
+          1,
+          0
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 352,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "93 104 108"
+  },
+  {
+    "base_price": "83",
+    "batch": "58",
+    "bounds": {
+      "a": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 353,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "93 104 108"
+  },
+  {
+    "base_price": "95",
+    "batch": "59",
+    "bounds": {
+      "a": [
+        [
+          3,
+          0,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 354,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "105 120 125"
+  },
+  {
+    "base_price": "95",
+    "batch": "59",
+    "bounds": {
+      "a": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 355,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 2,
+      "010": 2
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "105 120 125"
+  },
+  {
+    "base_price": "95",
+    "batch": "59",
+    "bounds": {
+      "a": [
+        [
+          3,
+          1,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 356,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "105 120 125"
+  },
+  {
+    "base_price": "86",
+    "batch": "59",
+    "bounds": {
+      "a": [
+        [
+          3,
+          1,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 357,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "96 107 111"
+  },
+  {
+    "base_price": "86",
+    "batch": "59",
+    "bounds": {
+      "a": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 358,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "96 107 111"
+  },
+  {
+    "base_price": "86",
+    "batch": "59",
+    "bounds": {
+      "a": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        2
+      ],
+      "b": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        2
+      ]
+    },
+    "cell": 359,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 2,
+      "001": 1,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "96 107 111"
+  },
+  {
+    "base_price": "94",
+    "batch": "60",
+    "bounds": {
+      "a": [
+        [
+          0,
+          1,
+          3
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          2,
+          0
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 360,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "104 119 124"
+  },
+  {
+    "base_price": "94",
+    "batch": "60",
+    "bounds": {
+      "a": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 361,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "104 119 124"
+  },
+  {
+    "base_price": "94",
+    "batch": "60",
+    "bounds": {
+      "a": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 362,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "104 119 124"
+  },
+  {
+    "base_price": "85",
+    "batch": "60",
+    "bounds": {
+      "a": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          0,
+          1,
+          3
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 363,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "95 106 110"
+  },
+  {
+    "base_price": "85",
+    "batch": "60",
+    "bounds": {
+      "a": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 364,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "95 106 110"
+  },
+  {
+    "base_price": "85",
+    "batch": "60",
+    "bounds": {
+      "a": [
+        [
+          0,
+          3,
+          1
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 365,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "001": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "95 106 110"
+  },
+  {
+    "base_price": "83",
+    "batch": "61",
+    "bounds": {
+      "a": [
+        [
+          2,
+          2,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          3,
+          0
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 366,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "93 104 108"
+  },
+  {
+    "base_price": "83",
+    "batch": "61",
+    "bounds": {
+      "a": [
+        [
+          3,
+          1,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 367,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "93 104 108"
+  },
+  {
+    "base_price": "83",
+    "batch": "61",
+    "bounds": {
+      "a": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          3,
+          0
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 368,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "93 104 108"
+  },
+  {
+    "base_price": "92",
+    "batch": "61",
+    "bounds": {
+      "a": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        2
+      ],
+      "b": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 369,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 2,
+      "010": 2
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "102 117 122"
+  },
+  {
+    "base_price": "92",
+    "batch": "61",
+    "bounds": {
+      "a": [
+        [
+          2,
+          2,
+          0
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          0,
+          2,
+          2
+        ],
+        0,
+        2
+      ]
+    },
+    "cell": 370,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 2,
+      "001": 1,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "102 117 122"
+  },
+  {
+    "base_price": "92",
+    "batch": "61",
+    "bounds": {
+      "a": [
+        [
+          2,
+          1,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 371,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "102 117 122"
+  },
+  {
+    "base_price": "81",
+    "batch": "62",
+    "bounds": {
+      "a": [
+        [
+          3,
+          1,
+          0
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          2,
+          2,
+          0
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 372,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "91 102 106"
+  },
+  {
+    "base_price": "81",
+    "batch": "62",
+    "bounds": {
+      "a": [
+        [
+          2,
+          2,
+          0
+        ],
+        0,
+        2
+      ],
+      "b": [
+        [
+          3,
+          1,
+          0
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 373,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 2,
+      "010": 2
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "91 102 106"
+  },
+  {
+    "base_price": "81",
+    "batch": "62",
+    "bounds": {
+      "a": [
+        [
+          1,
+          3,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          0,
+          3,
+          1
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 374,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "001": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "91 102 106"
+  },
+  {
+    "base_price": "90",
+    "batch": "62",
+    "bounds": {
+      "a": [
+        [
+          3,
+          1,
+          0
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          0,
+          3,
+          1
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 375,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "100 115 120"
+  },
+  {
+    "base_price": "90",
+    "batch": "62",
+    "bounds": {
+      "a": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        1
+      ]
+    },
+    "cell": 376,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "010": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "100 115 120"
+  },
+  {
+    "base_price": "90",
+    "batch": "62",
+    "bounds": {
+      "a": [
+        [
+          2,
+          0,
+          2
+        ],
+        1,
+        1
+      ],
+      "b": [
+        [
+          0,
+          2,
+          2
+        ],
+        1,
+        1
+      ]
+    },
+    "cell": 377,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "111": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "100 115 120"
+  },
+  {
+    "base_price": "93",
+    "batch": "63",
+    "bounds": {
+      "a": [
+        [
+          3,
+          1,
+          0
+        ],
+        1,
+        1
+      ],
+      "b": [
+        [
+          0,
+          2,
+          2
+        ],
+        1,
+        1
+      ]
+    },
+    "cell": 378,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "111": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "103 118 123"
+  },
+  {
+    "base_price": "93",
+    "batch": "63",
+    "bounds": {
+      "a": [
+        [
+          3,
+          1,
+          0
+        ],
+        1,
+        1
+      ],
+      "b": [
+        [
+          0,
+          1,
+          3
+        ],
+        1,
+        1
+      ]
+    },
+    "cell": 379,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "111": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "103 118 123"
+  },
+  {
+    "base_price": "93",
+    "batch": "63",
+    "bounds": {
+      "a": [
+        [
+          2,
+          0,
+          2
+        ],
+        0,
+        1
+      ],
+      "b": [
+        [
+          0,
+          2,
+          2
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 380,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "100": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "103 118 123"
+  },
+  {
+    "base_price": "84",
+    "batch": "63",
+    "bounds": {
+      "a": [
+        [
+          2,
+          1,
+          1
+        ],
+        1,
+        1
+      ],
+      "b": [
+        [
+          1,
+          0,
+          3
+        ],
+        1,
+        1
+      ]
+    },
+    "cell": 381,
+    "comparison": "forced",
+    "history": "1",
+    "n": 4,
+    "outcomes": {
+      "000": 3,
+      "111": 1
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "94 105 109"
+  },
+  {
+    "base_price": "84",
+    "batch": "63",
+    "bounds": {
+      "a": [
+        [
+          3,
+          1,
+          0
+        ],
+        2,
+        3
+      ],
+      "b": [
+        [
+          0,
+          1,
+          3
+        ],
+        2,
+        3
+      ]
+    },
+    "cell": 382,
+    "comparison": "forced",
+    "history": "2",
+    "n": 4,
+    "outcomes": {
+      "000": 1,
+      "010": 1,
+      "111": 2
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "94 105 109"
+  },
+  {
+    "base_price": "84",
+    "batch": "63",
+    "bounds": {
+      "a": [
+        [
+          1,
+          2,
+          1
+        ],
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          1,
+          2
+        ],
+        0,
+        0
+      ]
+    },
+    "cell": 383,
+    "comparison": "forced",
+    "history": "3",
+    "n": 4,
+    "outcomes": {
+      "000": 4
+    },
+    "paid_a": "3",
+    "paid_b": "3",
+    "prices": "94 105 109"
+  }
+]

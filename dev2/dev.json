@@ -1,0 +1,176 @@
+{
+  "stage": "MI04 and MI05 development only. Gemma-2-9B-IT replaces 2B prior to collection. Reuse verified local weights only. No test data.",
+  "manifest": {
+    "g9": [
+      {
+        "Path": "config.json",
+        "Revision": "bf37eab02659820031ec6326194edb45a99230fd",
+        "Sha256": "7b881c1a317cc0ff34d36efdbd3668c10a2e7e6d5acae600a07f62bdd74d2cf8",
+        "Size": 927
+      },
+      {
+        "Path": "generation_config.json",
+        "Revision": "bf37eab02659820031ec6326194edb45a99230fd",
+        "Sha256": "4ebdb5448f194666939265b988d4e8f6437d970dcb271e6f3133ccb70df22798",
+        "Size": 190
+      },
+      {
+        "Path": "model-00001-of-00004.safetensors",
+        "Revision": "8bc91e366fcf9dfde5aebee6c611bd21c2ae27b3",
+        "Sha256": "a0d4eb4fcbddfe01b0dc7a58386a3980826ededaf0ecd67d1ef38995b89615ba",
+        "Size": 4903351912
+      },
+      {
+        "Path": "model-00002-of-00004.safetensors",
+        "Revision": "8bc91e366fcf9dfde5aebee6c611bd21c2ae27b3",
+        "Sha256": "712a589c333f49f7b6f3870838a9e0ab4b3c0260abd5130e8c54316e6c99640b",
+        "Size": 4947570872
+      },
+      {
+        "Path": "model-00003-of-00004.safetensors",
+        "Revision": "8bc91e366fcf9dfde5aebee6c611bd21c2ae27b3",
+        "Sha256": "5a9f84eb9846840802200c6502ccaaebf0a146ee89dcb8822fab795c392dd667",
+        "Size": 4962221464
+      },
+      {
+        "Path": "model-00004-of-00004.safetensors",
+        "Revision": "8bc91e366fcf9dfde5aebee6c611bd21c2ae27b3",
+        "Sha256": "3349b4960bbc0bf7e47a624e5c520881adb06e2da4bda6ed14b51c7f647fe26c",
+        "Size": 3670322200
+      },
+      {
+        "Path": "model.safetensors.index.json",
+        "Revision": "8bc91e366fcf9dfde5aebee6c611bd21c2ae27b3",
+        "Sha256": "c38b39b80b2d7aa422464a9b816af4c30d2177e471b89e5325df1336a23ad284",
+        "Size": 39072
+      },
+      {
+        "Path": "special_tokens_map.json",
+        "Revision": "8bc91e366fcf9dfde5aebee6c611bd21c2ae27b3",
+        "Sha256": "baec30ea10906f16adb8c18af7a34023002c1746542612b8b41c9f09e1351351",
+        "Size": 636
+      },
+      {
+        "Path": "tokenizer.json",
+        "Revision": "32803523e2d5ba1c554b19c5c36bbe5c8e5d31f3",
+        "Sha256": "3f289bc05132635a8bc7aca7aa21255efd5e18f3710f43e3cdb96bcd41be4922",
+        "Size": 17525357
+      },
+      {
+        "Path": "tokenizer.model",
+        "Revision": "8bc91e366fcf9dfde5aebee6c611bd21c2ae27b3",
+        "Sha256": "61a7b147390c64585d6c3543dd6fc636906c9af3865a5548f27f31aee1d4c8e2",
+        "Size": 4241003
+      },
+      {
+        "Path": "tokenizer_config.json",
+        "Revision": "32803523e2d5ba1c554b19c5c36bbe5c8e5d31f3",
+        "Sha256": "e5ac0f1cfb5f450763d368edacbb2448a3c02c8d8f7f98d963a820751fb0ddc3",
+        "Size": 47022
+      }
+    ],
+    "q8": [
+      {
+        "Path": "config.json",
+        "Size": 728,
+        "Sha256": "f7c4eadfbbf522470667b797a3c89be2524832d2d599797248dc304fff447c30",
+        "Revision": "8188480f040c5f1606a1bb3556abf14b31975155"
+      },
+      {
+        "Path": "generation_config.json",
+        "Size": 239,
+        "Sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2",
+        "Revision": "8188480f040c5f1606a1bb3556abf14b31975155"
+      },
+      {
+        "Path": "merges.txt",
+        "Size": 1671853,
+        "Sha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+        "Revision": "8188480f040c5f1606a1bb3556abf14b31975155"
+      },
+      {
+        "Path": "model-00001-of-00005.safetensors",
+        "Size": 3996250744,
+        "Sha256": "31d6a825ae35f11fb85b195b4c42c146c051e446433125a215336abdf95cbf5f",
+        "Revision": "7c9709d23bd2136dac1d6ea1fe30f4107d681cd6"
+      },
+      {
+        "Path": "model-00002-of-00005.safetensors",
+        "Size": 3993160032,
+        "Sha256": "5991236cea6fe21f3d43cab0f0e84448734fbbe0789816202989f2ddc9d18282",
+        "Revision": "7c9709d23bd2136dac1d6ea1fe30f4107d681cd6"
+      },
+      {
+        "Path": "model-00003-of-00005.safetensors",
+        "Size": 3959604768,
+        "Sha256": "c5185c4794be2d8a9784d5753c9922db38df478ce11f9ed0b415b7304d896836",
+        "Revision": "7c9709d23bd2136dac1d6ea1fe30f4107d681cd6"
+      },
+      {
+        "Path": "model-00004-of-00005.safetensors",
+        "Size": 3187841392,
+        "Sha256": "b5ee7de71fbf17db3d5704e0c8f2bc7d005ca9e1d7ca2aeb19827b0cfcaa917a",
+        "Revision": "7c9709d23bd2136dac1d6ea1fe30f4107d681cd6"
+      },
+      {
+        "Path": "model-00005-of-00005.safetensors",
+        "Size": 1244659840,
+        "Sha256": "20c2d6366ab85c90786ccdd829cd2b9e7d30ef3b2ebbb998280e7e4014b542ff",
+        "Revision": "7c9709d23bd2136dac1d6ea1fe30f4107d681cd6"
+      },
+      {
+        "Path": "model.safetensors.index.json",
+        "Size": 32878,
+        "Sha256": "f9fdbcb91c23971c13ec5d5f2573d2349e8f61f2f049371ec699281748fdb1bc",
+        "Revision": "8188480f040c5f1606a1bb3556abf14b31975155"
+      },
+      {
+        "Path": "tokenizer.json",
+        "Size": 11422654,
+        "Sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+        "Revision": "8188480f040c5f1606a1bb3556abf14b31975155"
+      },
+      {
+        "Path": "tokenizer_config.json",
+        "Size": 9732,
+        "Sha256": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101",
+        "Revision": "9a8d25579640d91ddc45ce1b991ef2df939d441f"
+      },
+      {
+        "Path": "vocab.json",
+        "Size": 2776833,
+        "Sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+        "Revision": "8188480f040c5f1606a1bb3556abf14b31975155"
+      }
+    ]
+  },
+  "seed": 251209,
+  "groups_per_task": 24,
+  "tasks": [
+    "lookup4",
+    "ticket5"
+  ],
+  "batch": 8,
+  "block": 3,
+  "histories": [
+    "clean",
+    "object",
+    "link",
+    "digit"
+  ],
+  "feedback": [
+    "top_flip",
+    "drop_initial",
+    "l2"
+  ],
+  "probes": "Each column keeps query object, matched key or emitted digit out of pair; for 4/5 rows draw pair from remaining cells. baseline uniform two positions; separate probe swap on copied corrupted state. Reuse exact same frozen responses in identity ablation.",
+  "reviews": [
+    "keep",
+    "object",
+    "link",
+    "digit",
+    "full"
+  ],
+  "metrics": "Four group folds by table index modulo 4, both domains pooled; simple L2 logistic C=1, train-fold standardization, no tuning; single histories 3-way accuracy; same-table bootstrap 95% 10000. Full review versus predicted field compulsory. Token cap 2.5 batch including initial, whole-column recomputation. Separate single object probe vs no purchase, greedy predicted gain per token; source features and direct. Development outcomes only. Invalid retained wrong.",
+  "timing": "shared GPU stop on insufficient memory; do not interrupt other tasks"
+}

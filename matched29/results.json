@@ -1,0 +1,554 @@
+{
+  "gate": false,
+  "lock": "966b39d0c1629331e2fa73b144210c02cd0dd3303f03e9d660f81cdfba8d8e15",
+  "models": {
+    "g9": {
+      "both_triggered": 384,
+      "claim_gate": false,
+      "clean_correct": 767,
+      "clean_valid": 767,
+      "collection_input": 263936,
+      "collection_output": 9326,
+      "exact": 768,
+      "groups": {
+        "all": {
+          "base_valid": 768,
+          "blocks": 48,
+          "both_wrong_valid_reread_diff": 44,
+          "discordant_gain": 54,
+          "full_correct": 672,
+          "full_valid": 768,
+          "gate": true,
+          "initial_correct": 0,
+          "input_bill": 131968,
+          "max_gap": 0.46272663348046894,
+          "mean_gap": 0.01674473332758438,
+          "n": 384,
+          "pairs_lost": 0,
+          "risk_brier": 0.0039603164826195365,
+          "risk_mean": [
+            0.9760222926726282,
+            0.977508711558162
+          ],
+          "valid_by_side": [
+            384,
+            384
+          ],
+          "valid_wrong_pairs": 310,
+          "wrong_count": [
+            384,
+            384
+          ]
+        },
+        "allvalid": {
+          "base_valid": 620,
+          "blocks": 48,
+          "both_wrong_valid_reread_diff": 44,
+          "discordant_gain": 44,
+          "full_correct": 536,
+          "full_valid": 620,
+          "gate": true,
+          "initial_correct": 0,
+          "input_bill": 106324,
+          "max_gap": 0.018822906284619467,
+          "mean_gap": 0.003564094214383126,
+          "n": 310,
+          "pairs_lost": 74,
+          "risk_brier": 0.00018340768272134437,
+          "risk_mean": [
+            0.9924564765476072,
+            0.9928471382815844
+          ],
+          "valid_by_side": [
+            310,
+            310
+          ],
+          "valid_wrong_pairs": 310,
+          "wrong_count": [
+            310,
+            310
+          ]
+        },
+        "match": {
+          "base_valid": 620,
+          "blocks": 48,
+          "both_wrong_valid_reread_diff": 44,
+          "discordant_gain": 44,
+          "full_correct": 536,
+          "full_valid": 620,
+          "gate": true,
+          "initial_correct": 0,
+          "input_bill": 106324,
+          "max_gap": 0.018822906284619467,
+          "mean_gap": 0.003564094214383126,
+          "n": 310,
+          "pairs_lost": 74,
+          "risk_brier": 0.00018340768272134437,
+          "risk_mean": [
+            0.9924564765476072,
+            0.9928471382815844
+          ],
+          "valid_by_side": [
+            310,
+            310
+          ],
+          "valid_wrong_pairs": 310,
+          "wrong_count": [
+            310,
+            310
+          ]
+        },
+        "tight": {
+          "base_valid": 540,
+          "blocks": 48,
+          "both_wrong_valid_reread_diff": 39,
+          "discordant_gain": 39,
+          "full_correct": 463,
+          "full_valid": 540,
+          "gate": true,
+          "initial_correct": 0,
+          "input_bill": 92382,
+          "max_gap": 0.009830525386263944,
+          "mean_gap": 0.0021043721383357766,
+          "n": 270,
+          "pairs_lost": 114,
+          "risk_brier": 0.00011465284146782936,
+          "risk_mean": [
+            0.9944738514981794,
+            0.9946194692411857
+          ],
+          "valid_by_side": [
+            270,
+            270
+          ],
+          "valid_wrong_pairs": 270,
+          "wrong_count": [
+            270,
+            270
+          ]
+        },
+        "wrong": {
+          "base_valid": 620,
+          "blocks": 48,
+          "both_wrong_valid_reread_diff": 44,
+          "discordant_gain": 44,
+          "full_correct": 536,
+          "full_valid": 620,
+          "gate": true,
+          "initial_correct": 0,
+          "input_bill": 106324,
+          "max_gap": 0.018822906284619467,
+          "mean_gap": 0.003564094214383126,
+          "n": 310,
+          "pairs_lost": 74,
+          "risk_brier": 0.00018340768272134437,
+          "risk_mean": [
+            0.9924564765476072,
+            0.9928471382815844
+          ],
+          "valid_by_side": [
+            310,
+            310
+          ],
+          "valid_wrong_pairs": 310,
+          "wrong_count": [
+            310,
+            310
+          ]
+        }
+      },
+      "model": "g9",
+      "ntables": 768,
+      "primary": [
+        {
+          "blocks": 48,
+          "cohort": "match",
+          "control": "risk",
+          "empty": 0,
+          "endpoint": "original",
+          "family": 8,
+          "hi": 2.2779298494058833,
+          "lo": -1.5151515151515151,
+          "losses": 108,
+          "model": "g9",
+          "negative_blocks": 7,
+          "net": 2,
+          "p": 0.8172636547269054,
+          "p_adjusted": 1,
+          "pair_losses": 10,
+          "pair_wins": 12,
+          "pairs": 310,
+          "positive_blocks": 8,
+          "pp": 0.3225806451612903,
+          "primary": 1,
+          "risk_part": 0,
+          "success_part": 2,
+          "switch_pp": 0.7633587786259542,
+          "switch_rate": 0.42258064516129035,
+          "switches": 131,
+          "wins": 110
+        },
+        {
+          "blocks": 48,
+          "cohort": "match",
+          "control": "public_out",
+          "empty": 0,
+          "endpoint": "original",
+          "family": 8,
+          "hi": 1.1317840458294026,
+          "lo": -2.932098765432099,
+          "losses": 117,
+          "model": "g9",
+          "negative_blocks": 11,
+          "net": -6,
+          "p": 0.2909541809163817,
+          "p_adjusted": 1,
+          "pair_losses": 14,
+          "pair_wins": 8,
+          "pairs": 310,
+          "positive_blocks": 5,
+          "pp": -0.967741935483871,
+          "primary": 1,
+          "risk_part": 0,
+          "success_part": -6,
+          "switch_pp": -2.2222222222222223,
+          "switch_rate": 0.43548387096774194,
+          "switches": 135,
+          "wins": 111
+        },
+        {
+          "blocks": 48,
+          "cohort": "wrong",
+          "control": "risk",
+          "empty": 0,
+          "endpoint": "original",
+          "family": 8,
+          "hi": 2.2779298494058833,
+          "lo": -1.5151515151515151,
+          "losses": 108,
+          "model": "g9",
+          "negative_blocks": 7,
+          "net": 2,
+          "p": 0.8172636547269054,
+          "p_adjusted": 1,
+          "pair_losses": 10,
+          "pair_wins": 12,
+          "pairs": 310,
+          "positive_blocks": 8,
+          "pp": 0.3225806451612903,
+          "primary": 1,
+          "risk_part": 0,
+          "success_part": 2,
+          "switch_pp": 0.7633587786259542,
+          "switch_rate": 0.42258064516129035,
+          "switches": 131,
+          "wins": 110
+        },
+        {
+          "blocks": 48,
+          "cohort": "wrong",
+          "control": "public_out",
+          "empty": 0,
+          "endpoint": "original",
+          "family": 8,
+          "hi": 1.1317840458294026,
+          "lo": -2.932098765432099,
+          "losses": 117,
+          "model": "g9",
+          "negative_blocks": 11,
+          "net": -6,
+          "p": 0.2909541809163817,
+          "p_adjusted": 1,
+          "pair_losses": 14,
+          "pair_wins": 8,
+          "pairs": 310,
+          "positive_blocks": 5,
+          "pp": -0.967741935483871,
+          "primary": 1,
+          "risk_part": 0,
+          "success_part": -6,
+          "switch_pp": -2.2222222222222223,
+          "switch_rate": 0.43548387096774194,
+          "switches": 135,
+          "wins": 111
+        }
+      ],
+      "template_blocks": 48,
+      "total_calls": 2304
+    },
+    "q8": {
+      "both_triggered": 384,
+      "claim_gate": false,
+      "clean_correct": 729,
+      "clean_valid": 730,
+      "collection_input": 260864,
+      "collection_output": 182706,
+      "exact": 768,
+      "groups": {
+        "all": {
+          "base_valid": 726,
+          "blocks": 48,
+          "both_wrong_valid_reread_diff": 72,
+          "discordant_gain": 78,
+          "full_correct": 558,
+          "full_valid": 761,
+          "gate": true,
+          "initial_correct": 0,
+          "input_bill": 130432,
+          "max_gap": 0.05144839574077775,
+          "mean_gap": 0.0009460033138595329,
+          "n": 384,
+          "pairs_lost": 0,
+          "risk_brier": 1.4813864091954365e-05,
+          "risk_mean": [
+            0.9986450586529694,
+            0.9987329451179128
+          ],
+          "valid_by_side": [
+            356,
+            370
+          ],
+          "valid_wrong_pairs": 346,
+          "wrong_count": [
+            384,
+            384
+          ]
+        },
+        "allvalid": {
+          "base_valid": 686,
+          "blocks": 48,
+          "both_wrong_valid_reread_diff": 69,
+          "discordant_gain": 69,
+          "full_correct": 487,
+          "full_valid": 686,
+          "gate": true,
+          "initial_correct": 0,
+          "input_bill": 116458,
+          "max_gap": 0.01529088334658002,
+          "mean_gap": 0.0008381187410331032,
+          "n": 343,
+          "pairs_lost": 41,
+          "risk_brier": 1.0381891183847153e-05,
+          "risk_mean": [
+            0.9987531833969431,
+            0.9986360936445019
+          ],
+          "valid_by_side": [
+            343,
+            343
+          ],
+          "valid_wrong_pairs": 343,
+          "wrong_count": [
+            343,
+            343
+          ]
+        },
+        "match": {
+          "base_valid": 722,
+          "blocks": 48,
+          "both_wrong_valid_reread_diff": 72,
+          "discordant_gain": 77,
+          "full_correct": 555,
+          "full_valid": 757,
+          "gate": true,
+          "initial_correct": 0,
+          "input_bill": 129792,
+          "max_gap": 0.01529088334658002,
+          "mean_gap": 0.0007617289618729898,
+          "n": 382,
+          "pairs_lost": 2,
+          "risk_brier": 9.33149797238197e-06,
+          "risk_mean": [
+            0.9988619480007229,
+            0.9987610673553085
+          ],
+          "valid_by_side": [
+            354,
+            368
+          ],
+          "valid_wrong_pairs": 346,
+          "wrong_count": [
+            382,
+            382
+          ]
+        },
+        "tight": {
+          "base_valid": 714,
+          "blocks": 48,
+          "both_wrong_valid_reread_diff": 72,
+          "discordant_gain": 77,
+          "full_correct": 553,
+          "full_valid": 749,
+          "gate": true,
+          "initial_correct": 0,
+          "input_bill": 128480,
+          "max_gap": 0.009881021403055912,
+          "mean_gap": 0.0006389156635442123,
+          "n": 378,
+          "pairs_lost": 6,
+          "risk_brier": 7.212027444312837e-06,
+          "risk_mean": [
+            0.9989462163290531,
+            0.9989219390054119
+          ],
+          "valid_by_side": [
+            350,
+            364
+          ],
+          "valid_wrong_pairs": 342,
+          "wrong_count": [
+            378,
+            378
+          ]
+        },
+        "wrong": {
+          "base_valid": 692,
+          "blocks": 48,
+          "both_wrong_valid_reread_diff": 72,
+          "discordant_gain": 72,
+          "full_correct": 490,
+          "full_valid": 689,
+          "gate": true,
+          "initial_correct": 0,
+          "input_bill": 117483,
+          "max_gap": 0.01529088334658002,
+          "mean_gap": 0.0008332533066990711,
+          "n": 346,
+          "pairs_lost": 38,
+          "risk_brier": 1.0293370576489472e-05,
+          "risk_mean": [
+            0.998760578154838,
+            0.9986469051226308
+          ],
+          "valid_by_side": [
+            346,
+            346
+          ],
+          "valid_wrong_pairs": 346,
+          "wrong_count": [
+            346,
+            346
+          ]
+        }
+      },
+      "model": "q8",
+      "ntables": 768,
+      "primary": [
+        {
+          "blocks": 48,
+          "cohort": "match",
+          "control": "risk",
+          "empty": 0,
+          "endpoint": "original",
+          "family": 8,
+          "hi": 4.308093994778068,
+          "lo": -0.13089005235602094,
+          "losses": 143,
+          "model": "q8",
+          "negative_blocks": 6,
+          "net": 15,
+          "p": 0.02911941761164777,
+          "p_adjusted": 0.23295534089318215,
+          "pair_losses": 12,
+          "pair_wins": 27,
+          "pairs": 382,
+          "positive_blocks": 15,
+          "pp": 1.963350785340314,
+          "primary": 1,
+          "risk_part": 0,
+          "success_part": 15,
+          "switch_pp": 3.5714285714285716,
+          "switch_rate": 0.5497382198952879,
+          "switches": 210,
+          "wins": 158
+        },
+        {
+          "blocks": 48,
+          "cohort": "match",
+          "control": "public_out",
+          "empty": 0,
+          "endpoint": "original",
+          "family": 8,
+          "hi": 1.3089005235602094,
+          "lo": -1.5748031496062993,
+          "losses": 68,
+          "model": "q8",
+          "negative_blocks": 9,
+          "net": -1,
+          "p": 1.0,
+          "p_adjusted": 1,
+          "pair_losses": 11,
+          "pair_wins": 10,
+          "pairs": 382,
+          "positive_blocks": 8,
+          "pp": -0.13089005235602094,
+          "primary": 1,
+          "risk_part": 0,
+          "success_part": -1,
+          "switch_pp": -0.5263157894736842,
+          "switch_rate": 0.2486910994764398,
+          "switches": 95,
+          "wins": 67
+        },
+        {
+          "blocks": 48,
+          "cohort": "wrong",
+          "control": "risk",
+          "empty": 0,
+          "endpoint": "original",
+          "family": 8,
+          "hi": 4.661016949152542,
+          "lo": 0.0,
+          "losses": 125,
+          "model": "q8",
+          "negative_blocks": 5,
+          "net": 15,
+          "p": 0.024919501609967802,
+          "p_adjusted": 0.19935601287974242,
+          "pair_losses": 10,
+          "pair_wins": 25,
+          "pairs": 346,
+          "positive_blocks": 14,
+          "pp": 2.167630057803468,
+          "primary": 1,
+          "risk_part": 0,
+          "success_part": 15,
+          "switch_pp": 3.9682539682539684,
+          "switch_rate": 0.546242774566474,
+          "switches": 189,
+          "wins": 140
+        },
+        {
+          "blocks": 48,
+          "cohort": "wrong",
+          "control": "public_out",
+          "empty": 0,
+          "endpoint": "original",
+          "family": 8,
+          "hi": 1.5714285714285714,
+          "lo": -1.6129032258064515,
+          "losses": 63,
+          "model": "q8",
+          "negative_blocks": 8,
+          "net": 0,
+          "p": 1.0,
+          "p_adjusted": 1,
+          "pair_losses": 10,
+          "pair_wins": 10,
+          "pairs": 346,
+          "positive_blocks": 8,
+          "pp": 0.0,
+          "primary": 1,
+          "risk_part": 0,
+          "success_part": 0,
+          "switch_pp": 0.0,
+          "switch_rate": 0.26011560693641617,
+          "switches": 90,
+          "wins": 63
+        }
+      ],
+      "template_blocks": 48,
+      "total_calls": 2304
+    }
+  }
+}

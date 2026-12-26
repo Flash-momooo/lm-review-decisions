@@ -1,0 +1,7569 @@
+{
+  "summary": {
+    "old25.json": {
+      "n": 48,
+      "texts_seen": 0,
+      "maps_seen": 0,
+      "alphabet": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "J",
+        "K",
+        "L",
+        "M",
+        "N",
+        "P",
+        "Q",
+        "R",
+        "S",
+        "T",
+        "U",
+        "V",
+        "W",
+        "X",
+        "Y",
+        "Z"
+      ],
+      "num_triples": 209,
+      "digest": "7cd38f45b0d261bf05a1275dfc026f3f2c5ca41cf9477f12f5e7806bb72146b5"
+    },
+    "old26.json": {
+      "n": 48,
+      "texts_seen": 0,
+      "maps_seen": 0,
+      "alphabet": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "J",
+        "K",
+        "L",
+        "M",
+        "N",
+        "P",
+        "Q",
+        "R",
+        "S",
+        "T",
+        "U",
+        "V",
+        "W",
+        "X",
+        "Y",
+        "Z"
+      ],
+      "num_triples": 214,
+      "digest": "82d843e1756428e0c2c51a1f67e83d3a56c6d8d2fb05a428d879acea9ad5da7f"
+    },
+    "train": {
+      "n": 80,
+      "texts_seen": 0,
+      "maps_seen": 0,
+      "alphabet": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "num_triples": 276,
+      "digest": "f3f8e3809d96b0ddb3de71e187a75082a5065750f8659dbab2ad749365190afe"
+    },
+    "dev": {
+      "n": 48,
+      "texts_seen": 0,
+      "maps_seen": 0,
+      "alphabet": [
+        "I",
+        "J",
+        "K",
+        "L",
+        "M",
+        "N",
+        "O"
+      ],
+      "num_triples": 168,
+      "digest": "ab89f2f95524abbdfa60b84221f32803913668baa1df0c5b16a1679a05b13498"
+    }
+  },
+  "rows": [
+    {
+      "split": "dev",
+      "g": 0,
+      "batch": 0,
+      "n": 5,
+      "domain": 1,
+      "reverse": 1,
+      "text": "Use the paired records. What digit is assigned to ticket J? Answer with one digit only.\ndesk to digit:\no : 4\ni : 1\nl : 7\nn : 5\nm : 3\nticket to desk:\nM : o\nO : l\nL : m\nJ : i\nN : n\n",
+      "cols": [
+        [
+          "M",
+          "O",
+          "L",
+          "J",
+          "N"
+        ],
+        [
+          "o",
+          "l",
+          "m",
+          "i",
+          "n"
+        ],
+        [
+          "4",
+          "1",
+          "7",
+          "5",
+          "3"
+        ]
+      ],
+      "offsets": [
+        [
+          149,
+          155,
+          161,
+          167,
+          173
+        ],
+        [
+          153,
+          159,
+          165,
+          171,
+          177
+        ],
+        [
+          107,
+          113,
+          119,
+          125,
+          131
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on ticket J. Ignore the other tickets.",
+        "\nRecheck these assignments: M : o, O : l, L : m, J : i, N : n",
+        "\nRecheck these digits: o : 4, i : 1, l : 7, n : 5, m : 3",
+        "\nRead all entries again:\nUse the paired records. What digit is assigned to ticket J? Answer with one digit only.\ndesk to digit:\no : 4\ni : 1\nl : 7\nn : 5\nm : 3\nticket to desk:\nM : o\nO : l\nL : m\nJ : i\nN : n\n"
+      ],
+      "tail": "\nWhat digit is assigned to ticket J? Answer:",
+      "query": "J",
+      "scan": [
+        [
+          1,
+          2,
+          3,
+          0,
+          4
+        ],
+        [
+          4,
+          1,
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          2,
+          4,
+          1,
+          0
+        ]
+      ],
+      "fallback": [
+        0,
+        1,
+        4,
+        3,
+        2
+      ],
+      "target": [
+        3,
+        3,
+        1
+      ],
+      "goal": "1",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            1,
+            2,
+            3
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "J",
+          "i",
+          "1"
+        ],
+        [
+          "L",
+          "m",
+          "3"
+        ],
+        [
+          "M",
+          "o",
+          "4"
+        ],
+        [
+          "N",
+          "n",
+          "5"
+        ],
+        [
+          "O",
+          "l",
+          "7"
+        ]
+      ]
+    },
+    {
+      "split": "dev",
+      "g": 1,
+      "batch": 0,
+      "n": 5,
+      "domain": 0,
+      "reverse": 0,
+      "text": "Use the paired records. What digit is assigned to item J? Answer with one digit only.\nitem to folder:\nK : l\nL : m\nM : o\nJ : j\nO : i\nfolder to digit:\nl : 5\nj : 6\nm : 1\ni : 7\no : 9\n",
+      "cols": [
+        [
+          "K",
+          "L",
+          "M",
+          "J",
+          "O"
+        ],
+        [
+          "l",
+          "m",
+          "o",
+          "j",
+          "i"
+        ],
+        [
+          "5",
+          "6",
+          "1",
+          "7",
+          "9"
+        ]
+      ],
+      "offsets": [
+        [
+          102,
+          108,
+          114,
+          120,
+          126
+        ],
+        [
+          106,
+          112,
+          118,
+          124,
+          130
+        ],
+        [
+          153,
+          159,
+          165,
+          171,
+          177
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on item J. Ignore the other items.",
+        "\nRecheck these assignments: K : l, L : m, M : o, J : j, O : i",
+        "\nRecheck these digits: l : 5, j : 6, m : 1, i : 7, o : 9",
+        "\nRead all entries again:\nUse the paired records. What digit is assigned to item J? Answer with one digit only.\nitem to folder:\nK : l\nL : m\nM : o\nJ : j\nO : i\nfolder to digit:\nl : 5\nj : 6\nm : 1\ni : 7\no : 9\n"
+      ],
+      "tail": "\nWhat digit is assigned to item J? Answer:",
+      "query": "J",
+      "scan": [
+        [
+          1,
+          0,
+          3,
+          4,
+          2
+        ],
+        [
+          1,
+          4,
+          2,
+          0,
+          3
+        ],
+        [
+          1,
+          0,
+          4,
+          3,
+          2
+        ]
+      ],
+      "fallback": [
+        4,
+        2,
+        0,
+        1,
+        3
+      ],
+      "target": [
+        3,
+        3,
+        1
+      ],
+      "goal": "6",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            0,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            3
+          ],
+          [
+            2,
+            1,
+            3
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "J",
+          "j",
+          "6"
+        ],
+        [
+          "K",
+          "l",
+          "5"
+        ],
+        [
+          "L",
+          "m",
+          "1"
+        ],
+        [
+          "M",
+          "o",
+          "9"
+        ],
+        [
+          "O",
+          "i",
+          "7"
+        ]
+      ]
+    },
+    {
+      "split": "dev",
+      "g": 2,
+      "batch": 0,
+      "n": 4,
+      "domain": 1,
+      "reverse": 0,
+      "text": "Use the paired records. What digit is assigned to ticket J? Answer with one digit only.\nticket to desk:\nJ : o\nL : n\nM : j\nO : k\ndesk to digit:\no : 3\nk : 2\nj : 7\nn : 4\n",
+      "cols": [
+        [
+          "J",
+          "L",
+          "M",
+          "O"
+        ],
+        [
+          "o",
+          "n",
+          "j",
+          "k"
+        ],
+        [
+          "3",
+          "2",
+          "7",
+          "4"
+        ]
+      ],
+      "offsets": [
+        [
+          104,
+          110,
+          116,
+          122
+        ],
+        [
+          108,
+          114,
+          120,
+          126
+        ],
+        [
+          147,
+          153,
+          159,
+          165
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on ticket J. Ignore the other tickets.",
+        "\nRecheck these assignments: J : o, L : n, M : j, O : k",
+        "\nRecheck these digits: o : 3, k : 2, j : 7, n : 4",
+        "\nRead all entries again:\nUse the paired records. What digit is assigned to ticket J? Answer with one digit only.\nticket to desk:\nJ : o\nL : n\nM : j\nO : k\ndesk to digit:\no : 3\nk : 2\nj : 7\nn : 4\n"
+      ],
+      "tail": "\nWhat digit is assigned to ticket J? Answer:",
+      "query": "J",
+      "scan": [
+        [
+          1,
+          3,
+          2,
+          0
+        ],
+        [
+          1,
+          3,
+          0,
+          2
+        ],
+        [
+          1,
+          2,
+          0,
+          3
+        ]
+      ],
+      "fallback": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "goal": "3",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            2,
+            0,
+            1
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "J",
+          "o",
+          "3"
+        ],
+        [
+          "L",
+          "n",
+          "4"
+        ],
+        [
+          "M",
+          "j",
+          "7"
+        ],
+        [
+          "O",
+          "k",
+          "2"
+        ]
+      ]
+    },
+    {
+      "split": "dev",
+      "g": 3,
+      "batch": 0,
+      "n": 4,
+      "domain": 1,
+      "reverse": 1,
+      "text": "Use the paired records. What digit is assigned to ticket N? Answer with one digit only.\ndesk to digit:\nk : 6\ni : 5\nl : 8\nj : 4\nticket to desk:\nM : l\nN : j\nJ : k\nK : i\n",
+      "cols": [
+        [
+          "M",
+          "N",
+          "J",
+          "K"
+        ],
+        [
+          "l",
+          "j",
+          "k",
+          "i"
+        ],
+        [
+          "6",
+          "5",
+          "8",
+          "4"
+        ]
+      ],
+      "offsets": [
+        [
+          143,
+          149,
+          155,
+          161
+        ],
+        [
+          147,
+          153,
+          159,
+          165
+        ],
+        [
+          107,
+          113,
+          119,
+          125
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on ticket N. Ignore the other tickets.",
+        "\nRecheck these assignments: M : l, N : j, J : k, K : i",
+        "\nRecheck these digits: k : 6, i : 5, l : 8, j : 4",
+        "\nRead all entries again:\nUse the paired records. What digit is assigned to ticket N? Answer with one digit only.\ndesk to digit:\nk : 6\ni : 5\nl : 8\nj : 4\nticket to desk:\nM : l\nN : j\nJ : k\nK : i\n"
+      ],
+      "tail": "\nWhat digit is assigned to ticket N? Answer:",
+      "query": "N",
+      "scan": [
+        [
+          2,
+          0,
+          3,
+          1
+        ],
+        [
+          2,
+          1,
+          0,
+          3
+        ],
+        [
+          1,
+          0,
+          2,
+          3
+        ]
+      ],
+      "fallback": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "target": [
+        1,
+        1,
+        3
+      ],
+      "goal": "4",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            2
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "J",
+          "k",
+          "6"
+        ],
+        [
+          "K",
+          "i",
+          "5"
+        ],
+        [
+          "M",
+          "l",
+          "8"
+        ],
+        [
+          "N",
+          "j",
+          "4"
+        ]
+      ]
+    },
+    {
+      "split": "dev",
+      "g": 4,
+      "batch": 0,
+      "n": 4,
+      "domain": 0,
+      "reverse": 1,
+      "text": "Use the paired records. What digit is assigned to item J? Answer with one digit only.\nfolder to digit:\nj : 1\ni : 5\nn : 2\nl : 8\nitem to folder:\nN : l\nO : i\nJ : n\nL : j\n",
+      "cols": [
+        [
+          "N",
+          "O",
+          "J",
+          "L"
+        ],
+        [
+          "l",
+          "i",
+          "n",
+          "j"
+        ],
+        [
+          "1",
+          "5",
+          "2",
+          "8"
+        ]
+      ],
+      "offsets": [
+        [
+          143,
+          149,
+          155,
+          161
+        ],
+        [
+          147,
+          153,
+          159,
+          165
+        ],
+        [
+          107,
+          113,
+          119,
+          125
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on item J. Ignore the other items.",
+        "\nRecheck these assignments: N : l, O : i, J : n, L : j",
+        "\nRecheck these digits: j : 1, i : 5, n : 2, l : 8",
+        "\nRead all entries again:\nUse the paired records. What digit is assigned to item J? Answer with one digit only.\nfolder to digit:\nj : 1\ni : 5\nn : 2\nl : 8\nitem to folder:\nN : l\nO : i\nJ : n\nL : j\n"
+      ],
+      "tail": "\nWhat digit is assigned to item J? Answer:",
+      "query": "J",
+      "scan": [
+        [
+          1,
+          0,
+          3,
+          2
+        ],
+        [
+          0,
+          3,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          0,
+          2
+        ]
+      ],
+      "fallback": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "target": [
+        2,
+        2,
+        2
+      ],
+      "goal": "2",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            2,
+            1,
+            2
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "J",
+          "n",
+          "2"
+        ],
+        [
+          "L",
+          "j",
+          "1"
+        ],
+        [
+          "N",
+          "l",
+          "8"
+        ],
+        [
+          "O",
+          "i",
+          "5"
+        ]
+      ]
+    },
+    {
+      "split": "dev",
+      "g": 5,
+      "batch": 0,
+      "n": 5,
+      "domain": 1,
+      "reverse": 0,
+      "text": "Use the paired records. What digit is assigned to ticket J? Answer with one digit only.\nticket to desk:\nJ : k\nM : i\nN : l\nK : m\nO : o\ndesk to digit:\nm : 8\nl : 9\ni : 2\no : 7\nk : 1\n",
+      "cols": [
+        [
+          "J",
+          "M",
+          "N",
+          "K",
+          "O"
+        ],
+        [
+          "k",
+          "i",
+          "l",
+          "m",
+          "o"
+        ],
+        [
+          "8",
+          "9",
+          "2",
+          "7",
+          "1"
+        ]
+      ],
+      "offsets": [
+        [
+          104,
+          110,
+          116,
+          122,
+          128
+        ],
+        [
+          108,
+          114,
+          120,
+          126,
+          132
+        ],
+        [
+          153,
+          159,
+          165,
+          171,
+          177
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on ticket J. Ignore the other tickets.",
+        "\nRecheck these assignments: J : k, M : i, N : l, K : m, O : o",
+        "\nRecheck these digits: m : 8, l : 9, i : 2, o : 7, k : 1",
+        "\nRead all entries again:\nUse the paired records. What digit is assigned to ticket J? Answer with one digit only.\nticket to desk:\nJ : k\nM : i\nN : l\nK : m\nO : o\ndesk to digit:\nm : 8\nl : 9\ni : 2\no : 7\nk : 1\n"
+      ],
+      "tail": "\nWhat digit is assigned to ticket J? Answer:",
+      "query": "J",
+      "scan": [
+        [
+          2,
+          3,
+          1,
+          4,
+          0
+        ],
+        [
+          1,
+          2,
+          4,
+          0,
+          3
+        ],
+        [
+          1,
+          2,
+          4,
+          3,
+          0
+        ]
+      ],
+      "fallback": [
+        0,
+        1,
+        4,
+        3,
+        2
+      ],
+      "target": [
+        0,
+        0,
+        4
+      ],
+      "goal": "1",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            2,
+            0,
+            4
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "J",
+          "k",
+          "1"
+        ],
+        [
+          "K",
+          "m",
+          "8"
+        ],
+        [
+          "M",
+          "i",
+          "2"
+        ],
+        [
+          "N",
+          "l",
+          "9"
+        ],
+        [
+          "O",
+          "o",
+          "7"
+        ]
+      ]
+    },
+    {
+      "split": "dev",
+      "g": 6,
+      "batch": 0,
+      "n": 4,
+      "domain": 0,
+      "reverse": 0,
+      "text": "Use the paired records. What digit is assigned to item N? Answer with one digit only.\nitem to folder:\nO : i\nN : o\nM : m\nK : k\nfolder to digit:\no : 9\nk : 2\nm : 7\ni : 5\n",
+      "cols": [
+        [
+          "O",
+          "N",
+          "M",
+          "K"
+        ],
+        [
+          "i",
+          "o",
+          "m",
+          "k"
+        ],
+        [
+          "9",
+          "2",
+          "7",
+          "5"
+        ]
+      ],
+      "offsets": [
+        [
+          102,
+          108,
+          114,
+          120
+        ],
+        [
+          106,
+          112,
+          118,
+          124
+        ],
+        [
+          147,
+          153,
+          159,
+          165
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on item N. Ignore the other items.",
+        "\nRecheck these assignments: O : i, N : o, M : m, K : k",
+        "\nRecheck these digits: o : 9, k : 2, m : 7, i : 5",
+        "\nRead all entries again:\nUse the paired records. What digit is assigned to item N? Answer with one digit only.\nitem to folder:\nO : i\nN : o\nM : m\nK : k\nfolder to digit:\no : 9\nk : 2\nm : 7\ni : 5\n"
+      ],
+      "tail": "\nWhat digit is assigned to item N? Answer:",
+      "query": "N",
+      "scan": [
+        [
+          1,
+          0,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          3,
+          0
+        ],
+        [
+          2,
+          3,
+          1,
+          0
+        ]
+      ],
+      "fallback": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "target": [
+        1,
+        1,
+        0
+      ],
+      "goal": "9",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "K",
+          "k",
+          "2"
+        ],
+        [
+          "M",
+          "m",
+          "7"
+        ],
+        [
+          "N",
+          "o",
+          "9"
+        ],
+        [
+          "O",
+          "i",
+          "5"
+        ]
+      ]
+    },
+    {
+      "split": "dev",
+      "g": 7,
+      "batch": 0,
+      "n": 5,
+      "domain": 0,
+      "reverse": 1,
+      "text": "Use the paired records. What digit is assigned to item I? Answer with one digit only.\nfolder to digit:\nl : 3\nk : 7\no : 1\nj : 2\nm : 4\nitem to folder:\nM : o\nN : m\nI : j\nO : k\nJ : l\n",
+      "cols": [
+        [
+          "M",
+          "N",
+          "I",
+          "O",
+          "J"
+        ],
+        [
+          "o",
+          "m",
+          "j",
+          "k",
+          "l"
+        ],
+        [
+          "3",
+          "7",
+          "1",
+          "2",
+          "4"
+        ]
+      ],
+      "offsets": [
+        [
+          149,
+          155,
+          161,
+          167,
+          173
+        ],
+        [
+          153,
+          159,
+          165,
+          171,
+          177
+        ],
+        [
+          107,
+          113,
+          119,
+          125,
+          131
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on item I. Ignore the other items.",
+        "\nRecheck these assignments: M : o, N : m, I : j, O : k, J : l",
+        "\nRecheck these digits: l : 3, k : 7, o : 1, j : 2, m : 4",
+        "\nRead all entries again:\nUse the paired records. What digit is assigned to item I? Answer with one digit only.\nfolder to digit:\nl : 3\nk : 7\no : 1\nj : 2\nm : 4\nitem to folder:\nM : o\nN : m\nI : j\nO : k\nJ : l\n"
+      ],
+      "tail": "\nWhat digit is assigned to item I? Answer:",
+      "query": "I",
+      "scan": [
+        [
+          4,
+          2,
+          0,
+          1,
+          3
+        ],
+        [
+          2,
+          3,
+          4,
+          1,
+          0
+        ],
+        [
+          1,
+          4,
+          2,
+          0,
+          3
+        ]
+      ],
+      "fallback": [
+        3,
+        4,
+        2,
+        0,
+        1
+      ],
+      "target": [
+        2,
+        2,
+        3
+      ],
+      "goal": "2",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            3,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            2,
+            3,
+            4
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "I",
+          "j",
+          "2"
+        ],
+        [
+          "J",
+          "l",
+          "3"
+        ],
+        [
+          "M",
+          "o",
+          "1"
+        ],
+        [
+          "N",
+          "m",
+          "4"
+        ],
+        [
+          "O",
+          "k",
+          "7"
+        ]
+      ]
+    },
+    {
+      "split": "dev",
+      "g": 8,
+      "batch": 1,
+      "n": 4,
+      "domain": 1,
+      "reverse": 0,
+      "text": "Read these two lists carefully. What digit is assigned to ticket L? Answer with one digit only.\nticket to desk:\nL : i\nN : k\nK : j\nO : m\ndesk to digit:\nm : 1\nj : 2\ni : 7\nk : 6\n",
+      "cols": [
+        [
+          "L",
+          "N",
+          "K",
+          "O"
+        ],
+        [
+          "i",
+          "k",
+          "j",
+          "m"
+        ],
+        [
+          "1",
+          "2",
+          "7",
+          "6"
+        ]
+      ],
+      "offsets": [
+        [
+          112,
+          118,
+          124,
+          130
+        ],
+        [
+          116,
+          122,
+          128,
+          134
+        ],
+        [
+          155,
+          161,
+          167,
+          173
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on ticket L. Ignore the other tickets.",
+        "\nRecheck these assignments: L : i, N : k, K : j, O : m",
+        "\nRecheck these digits: m : 1, j : 2, i : 7, k : 6",
+        "\nRead all entries again:\nRead these two lists carefully. What digit is assigned to ticket L? Answer with one digit only.\nticket to desk:\nL : i\nN : k\nK : j\nO : m\ndesk to digit:\nm : 1\nj : 2\ni : 7\nk : 6\n"
+      ],
+      "tail": "\nWhat digit is assigned to ticket L? Answer:",
+      "query": "L",
+      "scan": [
+        [
+          1,
+          2,
+          3,
+          0
+        ],
+        [
+          3,
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          0,
+          2
+        ]
+      ],
+      "fallback": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "target": [
+        0,
+        0,
+        2
+      ],
+      "goal": "7",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            3
+          ],
+          [
+            2,
+            1,
+            2
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "K",
+          "j",
+          "2"
+        ],
+        [
+          "L",
+          "i",
+          "7"
+        ],
+        [
+          "N",
+          "k",
+          "6"
+        ],
+        [
+          "O",
+          "m",
+          "1"
+        ]
+      ]
+    },
+    {
+      "split": "dev",
+      "g": 9,
+      "batch": 1,
+      "n": 5,
+      "domain": 1,
+      "reverse": 1,
+      "text": "Read these two lists carefully. What digit is assigned to ticket N? Answer with one digit only.\ndesk to digit:\nk : 3\nj : 2\nl : 8\ni : 5\no : 1\nticket to desk:\nN : o\nL : k\nM : l\nO : i\nJ : j\n",
+      "cols": [
+        [
+          "N",
+          "L",
+          "M",
+          "O",
+          "J"
+        ],
+        [
+          "o",
+          "k",
+          "l",
+          "i",
+          "j"
+        ],
+        [
+          "3",
+          "2",
+          "8",
+          "5",
+          "1"
+        ]
+      ],
+      "offsets": [
+        [
+          157,
+          163,
+          169,
+          175,
+          181
+        ],
+        [
+          161,
+          167,
+          173,
+          179,
+          185
+        ],
+        [
+          115,
+          121,
+          127,
+          133,
+          139
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on ticket N. Ignore the other tickets.",
+        "\nRecheck these assignments: N : o, L : k, M : l, O : i, J : j",
+        "\nRecheck these digits: k : 3, j : 2, l : 8, i : 5, o : 1",
+        "\nRead all entries again:\nRead these two lists carefully. What digit is assigned to ticket N? Answer with one digit only.\ndesk to digit:\nk : 3\nj : 2\nl : 8\ni : 5\no : 1\nticket to desk:\nN : o\nL : k\nM : l\nO : i\nJ : j\n"
+      ],
+      "tail": "\nWhat digit is assigned to ticket N? Answer:",
+      "query": "N",
+      "scan": [
+        [
+          1,
+          2,
+          3,
+          4,
+          0
+        ],
+        [
+          3,
+          4,
+          1,
+          0,
+          2
+        ],
+        [
+          2,
+          0,
+          1,
+          4,
+          3
+        ]
+      ],
+      "fallback": [
+        2,
+        1,
+        0,
+        4,
+        3
+      ],
+      "target": [
+        0,
+        0,
+        4
+      ],
+      "goal": "1",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            0,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            3
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "J",
+          "j",
+          "2"
+        ],
+        [
+          "L",
+          "k",
+          "3"
+        ],
+        [
+          "M",
+          "l",
+          "8"
+        ],
+        [
+          "N",
+          "o",
+          "1"
+        ],
+        [
+          "O",
+          "i",
+          "5"
+        ]
+      ]
+    },
+    {
+      "split": "dev",
+      "g": 10,
+      "batch": 1,
+      "n": 5,
+      "domain": 0,
+      "reverse": 0,
+      "text": "Read these two lists carefully. What digit is assigned to item J? Answer with one digit only.\nitem to folder:\nM : m\nK : n\nO : l\nI : i\nJ : k\nfolder to digit:\nm : 7\nk : 4\nl : 8\nn : 5\ni : 9\n",
+      "cols": [
+        [
+          "M",
+          "K",
+          "O",
+          "I",
+          "J"
+        ],
+        [
+          "m",
+          "n",
+          "l",
+          "i",
+          "k"
+        ],
+        [
+          "7",
+          "4",
+          "8",
+          "5",
+          "9"
+        ]
+      ],
+      "offsets": [
+        [
+          110,
+          116,
+          122,
+          128,
+          134
+        ],
+        [
+          114,
+          120,
+          126,
+          132,
+          138
+        ],
+        [
+          161,
+          167,
+          173,
+          179,
+          185
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on item J. Ignore the other items.",
+        "\nRecheck these assignments: M : m, K : n, O : l, I : i, J : k",
+        "\nRecheck these digits: m : 7, k : 4, l : 8, n : 5, i : 9",
+        "\nRead all entries again:\nRead these two lists carefully. What digit is assigned to item J? Answer with one digit only.\nitem to folder:\nM : m\nK : n\nO : l\nI : i\nJ : k\nfolder to digit:\nm : 7\nk : 4\nl : 8\nn : 5\ni : 9\n"
+      ],
+      "tail": "\nWhat digit is assigned to item J? Answer:",
+      "query": "J",
+      "scan": [
+        [
+          0,
+          3,
+          2,
+          4,
+          1
+        ],
+        [
+          1,
+          0,
+          4,
+          3,
+          2
+        ],
+        [
+          1,
+          3,
+          2,
+          0,
+          4
+        ]
+      ],
+      "fallback": [
+        2,
+        3,
+        4,
+        0,
+        1
+      ],
+      "target": [
+        4,
+        4,
+        1
+      ],
+      "goal": "4",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            4
+          ],
+          [
+            2,
+            1,
+            2
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "I",
+          "i",
+          "9"
+        ],
+        [
+          "J",
+          "k",
+          "4"
+        ],
+        [
+          "K",
+          "n",
+          "5"
+        ],
+        [
+          "M",
+          "m",
+          "7"
+        ],
+        [
+          "O",
+          "l",
+          "8"
+        ]
+      ]
+    },
+    {
+      "split": "dev",
+      "g": 11,
+      "batch": 1,
+      "n": 5,
+      "domain": 1,
+      "reverse": 0,
+      "text": "Read these two lists carefully. What digit is assigned to ticket N? Answer with one digit only.\nticket to desk:\nI : j\nO : o\nJ : l\nN : k\nM : m\ndesk to digit:\nj : 8\nl : 4\nm : 2\no : 6\nk : 7\n",
+      "cols": [
+        [
+          "I",
+          "O",
+          "J",
+          "N",
+          "M"
+        ],
+        [
+          "j",
+          "o",
+          "l",
+          "k",
+          "m"
+        ],
+        [
+          "8",
+          "4",
+          "2",
+          "6",
+          "7"
+        ]
+      ],
+      "offsets": [
+        [
+          112,
+          118,
+          124,
+          130,
+          136
+        ],
+        [
+          116,
+          122,
+          128,
+          134,
+          140
+        ],
+        [
+          161,
+          167,
+          173,
+          179,
+          185
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on ticket N. Ignore the other tickets.",
+        "\nRecheck these assignments: I : j, O : o, J : l, N : k, M : m",
+        "\nRecheck these digits: j : 8, l : 4, m : 2, o : 6, k : 7",
+        "\nRead all entries again:\nRead these two lists carefully. What digit is assigned to ticket N? Answer with one digit only.\nticket to desk:\nI : j\nO : o\nJ : l\nN : k\nM : m\ndesk to digit:\nj : 8\nl : 4\nm : 2\no : 6\nk : 7\n"
+      ],
+      "tail": "\nWhat digit is assigned to ticket N? Answer:",
+      "query": "N",
+      "scan": [
+        [
+          4,
+          1,
+          0,
+          3,
+          2
+        ],
+        [
+          1,
+          4,
+          3,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          3,
+          2,
+          4
+        ]
+      ],
+      "fallback": [
+        0,
+        4,
+        1,
+        3,
+        2
+      ],
+      "target": [
+        3,
+        3,
+        4
+      ],
+      "goal": "7",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            0,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            3
+          ],
+          [
+            2,
+            2,
+            4
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "I",
+          "j",
+          "8"
+        ],
+        [
+          "J",
+          "l",
+          "4"
+        ],
+        [
+          "M",
+          "m",
+          "2"
+        ],
+        [
+          "N",
+          "k",
+          "7"
+        ],
+        [
+          "O",
+          "o",
+          "6"
+        ]
+      ]
+    },
+    {
+      "split": "dev",
+      "g": 12,
+      "batch": 1,
+      "n": 4,
+      "domain": 1,
+      "reverse": 1,
+      "text": "Read these two lists carefully. What digit is assigned to ticket I? Answer with one digit only.\ndesk to digit:\nk : 5\ni : 9\nm : 6\nj : 7\nticket to desk:\nI : j\nM : k\nO : m\nN : i\n",
+      "cols": [
+        [
+          "I",
+          "M",
+          "O",
+          "N"
+        ],
+        [
+          "j",
+          "k",
+          "m",
+          "i"
+        ],
+        [
+          "5",
+          "9",
+          "6",
+          "7"
+        ]
+      ],
+      "offsets": [
+        [
+          151,
+          157,
+          163,
+          169
+        ],
+        [
+          155,
+          161,
+          167,
+          173
+        ],
+        [
+          115,
+          121,
+          127,
+          133
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on ticket I. Ignore the other tickets.",
+        "\nRecheck these assignments: I : j, M : k, O : m, N : i",
+        "\nRecheck these digits: k : 5, i : 9, m : 6, j : 7",
+        "\nRead all entries again:\nRead these two lists carefully. What digit is assigned to ticket I? Answer with one digit only.\ndesk to digit:\nk : 5\ni : 9\nm : 6\nj : 7\nticket to desk:\nI : j\nM : k\nO : m\nN : i\n"
+      ],
+      "tail": "\nWhat digit is assigned to ticket I? Answer:",
+      "query": "I",
+      "scan": [
+        [
+          0,
+          3,
+          1,
+          2
+        ],
+        [
+          3,
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3,
+          2
+        ]
+      ],
+      "fallback": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "target": [
+        0,
+        0,
+        3
+      ],
+      "goal": "7",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            0,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            3
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "I",
+          "j",
+          "7"
+        ],
+        [
+          "M",
+          "k",
+          "5"
+        ],
+        [
+          "N",
+          "i",
+          "9"
+        ],
+        [
+          "O",
+          "m",
+          "6"
+        ]
+      ]
+    },
+    {
+      "split": "dev",
+      "g": 13,
+      "batch": 1,
+      "n": 4,
+      "domain": 0,
+      "reverse": 0,
+      "text": "Read these two lists carefully. What digit is assigned to item M? Answer with one digit only.\nitem to folder:\nM : m\nK : i\nN : o\nO : j\nfolder to digit:\ni : 5\nm : 4\no : 3\nj : 6\n",
+      "cols": [
+        [
+          "M",
+          "K",
+          "N",
+          "O"
+        ],
+        [
+          "m",
+          "i",
+          "o",
+          "j"
+        ],
+        [
+          "5",
+          "4",
+          "3",
+          "6"
+        ]
+      ],
+      "offsets": [
+        [
+          110,
+          116,
+          122,
+          128
+        ],
+        [
+          114,
+          120,
+          126,
+          132
+        ],
+        [
+          155,
+          161,
+          167,
+          173
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on item M. Ignore the other items.",
+        "\nRecheck these assignments: M : m, K : i, N : o, O : j",
+        "\nRecheck these digits: i : 5, m : 4, o : 3, j : 6",
+        "\nRead all entries again:\nRead these two lists carefully. What digit is assigned to item M? Answer with one digit only.\nitem to folder:\nM : m\nK : i\nN : o\nO : j\nfolder to digit:\ni : 5\nm : 4\no : 3\nj : 6\n"
+      ],
+      "tail": "\nWhat digit is assigned to item M? Answer:",
+      "query": "M",
+      "scan": [
+        [
+          1,
+          3,
+          2,
+          0
+        ],
+        [
+          1,
+          3,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          3,
+          1
+        ]
+      ],
+      "fallback": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "target": [
+        0,
+        0,
+        1
+      ],
+      "goal": "4",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            2,
+            1,
+            2
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "K",
+          "i",
+          "5"
+        ],
+        [
+          "M",
+          "m",
+          "4"
+        ],
+        [
+          "N",
+          "o",
+          "3"
+        ],
+        [
+          "O",
+          "j",
+          "6"
+        ]
+      ]
+    },
+    {
+      "split": "dev",
+      "g": 14,
+      "batch": 1,
+      "n": 4,
+      "domain": 0,
+      "reverse": 1,
+      "text": "Read these two lists carefully. What digit is assigned to item N? Answer with one digit only.\nfolder to digit:\nn : 9\ni : 2\nk : 5\nl : 8\nitem to folder:\nO : l\nN : n\nK : k\nJ : i\n",
+      "cols": [
+        [
+          "O",
+          "N",
+          "K",
+          "J"
+        ],
+        [
+          "l",
+          "n",
+          "k",
+          "i"
+        ],
+        [
+          "9",
+          "2",
+          "5",
+          "8"
+        ]
+      ],
+      "offsets": [
+        [
+          151,
+          157,
+          163,
+          169
+        ],
+        [
+          155,
+          161,
+          167,
+          173
+        ],
+        [
+          115,
+          121,
+          127,
+          133
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on item N. Ignore the other items.",
+        "\nRecheck these assignments: O : l, N : n, K : k, J : i",
+        "\nRecheck these digits: n : 9, i : 2, k : 5, l : 8",
+        "\nRead all entries again:\nRead these two lists carefully. What digit is assigned to item N? Answer with one digit only.\nfolder to digit:\nn : 9\ni : 2\nk : 5\nl : 8\nitem to folder:\nO : l\nN : n\nK : k\nJ : i\n"
+      ],
+      "tail": "\nWhat digit is assigned to item N? Answer:",
+      "query": "N",
+      "scan": [
+        [
+          0,
+          1,
+          3,
+          2
+        ],
+        [
+          0,
+          2,
+          3,
+          1
+        ],
+        [
+          2,
+          0,
+          3,
+          1
+        ]
+      ],
+      "fallback": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "target": [
+        1,
+        1,
+        0
+      ],
+      "goal": "9",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            3
+          ],
+          [
+            2,
+            0,
+            2
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "J",
+          "i",
+          "2"
+        ],
+        [
+          "K",
+          "k",
+          "5"
+        ],
+        [
+          "N",
+          "n",
+          "9"
+        ],
+        [
+          "O",
+          "l",
+          "8"
+        ]
+      ]
+    },
+    {
+      "split": "dev",
+      "g": 15,
+      "batch": 1,
+      "n": 5,
+      "domain": 0,
+      "reverse": 1,
+      "text": "Read these two lists carefully. What digit is assigned to item O? Answer with one digit only.\nfolder to digit:\ni : 6\nl : 4\nm : 9\nj : 7\no : 5\nitem to folder:\nM : l\nO : o\nJ : m\nL : i\nK : j\n",
+      "cols": [
+        [
+          "M",
+          "O",
+          "J",
+          "L",
+          "K"
+        ],
+        [
+          "l",
+          "o",
+          "m",
+          "i",
+          "j"
+        ],
+        [
+          "6",
+          "4",
+          "9",
+          "7",
+          "5"
+        ]
+      ],
+      "offsets": [
+        [
+          157,
+          163,
+          169,
+          175,
+          181
+        ],
+        [
+          161,
+          167,
+          173,
+          179,
+          185
+        ],
+        [
+          115,
+          121,
+          127,
+          133,
+          139
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on item O. Ignore the other items.",
+        "\nRecheck these assignments: M : l, O : o, J : m, L : i, K : j",
+        "\nRecheck these digits: i : 6, l : 4, m : 9, j : 7, o : 5",
+        "\nRead all entries again:\nRead these two lists carefully. What digit is assigned to item O? Answer with one digit only.\nfolder to digit:\ni : 6\nl : 4\nm : 9\nj : 7\no : 5\nitem to folder:\nM : l\nO : o\nJ : m\nL : i\nK : j\n"
+      ],
+      "tail": "\nWhat digit is assigned to item O? Answer:",
+      "query": "O",
+      "scan": [
+        [
+          4,
+          0,
+          3,
+          2,
+          1
+        ],
+        [
+          2,
+          0,
+          4,
+          3,
+          1
+        ],
+        [
+          0,
+          1,
+          4,
+          2,
+          3
+        ]
+      ],
+      "fallback": [
+        3,
+        2,
+        0,
+        1,
+        4
+      ],
+      "target": [
+        1,
+        1,
+        4
+      ],
+      "goal": "5",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            1,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            1,
+            1,
+            3
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "J",
+          "m",
+          "9"
+        ],
+        [
+          "K",
+          "j",
+          "7"
+        ],
+        [
+          "L",
+          "i",
+          "6"
+        ],
+        [
+          "M",
+          "l",
+          "4"
+        ],
+        [
+          "O",
+          "o",
+          "5"
+        ]
+      ]
+    },
+    {
+      "split": "dev",
+      "g": 16,
+      "batch": 2,
+      "n": 5,
+      "domain": 0,
+      "reverse": 1,
+      "text": "Read these two lists carefully. Report the digit for item J. Output only one digit.\nfolder to digit:\no : 6\nl : 8\nm : 5\nj : 4\nk : 7\nitem to folder:\nK : l\nJ : m\nI : j\nO : k\nL : o\n",
+      "cols": [
+        [
+          "K",
+          "J",
+          "I",
+          "O",
+          "L"
+        ],
+        [
+          "l",
+          "m",
+          "j",
+          "k",
+          "o"
+        ],
+        [
+          "6",
+          "8",
+          "5",
+          "4",
+          "7"
+        ]
+      ],
+      "offsets": [
+        [
+          147,
+          153,
+          159,
+          165,
+          171
+        ],
+        [
+          151,
+          157,
+          163,
+          169,
+          175
+        ],
+        [
+          105,
+          111,
+          117,
+          123,
+          129
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on item J. Ignore the other items.",
+        "\nRecheck these assignments: K : l, J : m, I : j, O : k, L : o",
+        "\nRecheck these digits: o : 6, l : 8, m : 5, j : 4, k : 7",
+        "\nRead all entries again:\nRead these two lists carefully. Report the digit for item J. Output only one digit.\nfolder to digit:\no : 6\nl : 8\nm : 5\nj : 4\nk : 7\nitem to folder:\nK : l\nJ : m\nI : j\nO : k\nL : o\n"
+      ],
+      "tail": "\nReport the digit for item J. Answer:",
+      "query": "J",
+      "scan": [
+        [
+          2,
+          4,
+          0,
+          3,
+          1
+        ],
+        [
+          1,
+          3,
+          0,
+          2,
+          4
+        ],
+        [
+          1,
+          3,
+          2,
+          4,
+          0
+        ]
+      ],
+      "fallback": [
+        0,
+        2,
+        4,
+        3,
+        1
+      ],
+      "target": [
+        1,
+        1,
+        2
+      ],
+      "goal": "5",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            2,
+            2,
+            4
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "I",
+          "j",
+          "4"
+        ],
+        [
+          "J",
+          "m",
+          "5"
+        ],
+        [
+          "K",
+          "l",
+          "8"
+        ],
+        [
+          "L",
+          "o",
+          "6"
+        ],
+        [
+          "O",
+          "k",
+          "7"
+        ]
+      ]
+    },
+    {
+      "split": "dev",
+      "g": 17,
+      "batch": 2,
+      "n": 4,
+      "domain": 1,
+      "reverse": 1,
+      "text": "Read these two lists carefully. Report the digit for ticket J. Output only one digit.\ndesk to digit:\nn : 8\no : 4\nk : 5\nj : 1\nticket to desk:\nJ : k\nI : j\nL : n\nM : o\n",
+      "cols": [
+        [
+          "J",
+          "I",
+          "L",
+          "M"
+        ],
+        [
+          "k",
+          "j",
+          "n",
+          "o"
+        ],
+        [
+          "8",
+          "4",
+          "5",
+          "1"
+        ]
+      ],
+      "offsets": [
+        [
+          141,
+          147,
+          153,
+          159
+        ],
+        [
+          145,
+          151,
+          157,
+          163
+        ],
+        [
+          105,
+          111,
+          117,
+          123
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on ticket J. Ignore the other tickets.",
+        "\nRecheck these assignments: J : k, I : j, L : n, M : o",
+        "\nRecheck these digits: n : 8, o : 4, k : 5, j : 1",
+        "\nRead all entries again:\nRead these two lists carefully. Report the digit for ticket J. Output only one digit.\ndesk to digit:\nn : 8\no : 4\nk : 5\nj : 1\nticket to desk:\nJ : k\nI : j\nL : n\nM : o\n"
+      ],
+      "tail": "\nReport the digit for ticket J. Answer:",
+      "query": "J",
+      "scan": [
+        [
+          0,
+          2,
+          1,
+          3
+        ],
+        [
+          2,
+          1,
+          3,
+          0
+        ],
+        [
+          0,
+          2,
+          1,
+          3
+        ]
+      ],
+      "fallback": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "target": [
+        0,
+        0,
+        2
+      ],
+      "goal": "5",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            3
+          ],
+          [
+            2,
+            2,
+            3
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "I",
+          "j",
+          "1"
+        ],
+        [
+          "J",
+          "k",
+          "5"
+        ],
+        [
+          "L",
+          "n",
+          "8"
+        ],
+        [
+          "M",
+          "o",
+          "4"
+        ]
+      ]
+    },
+    {
+      "split": "dev",
+      "g": 18,
+      "batch": 2,
+      "n": 5,
+      "domain": 1,
+      "reverse": 0,
+      "text": "Read these two lists carefully. Report the digit for ticket L. Output only one digit.\nticket to desk:\nK : i\nM : m\nL : j\nJ : o\nO : l\ndesk to digit:\nj : 8\ni : 7\nm : 9\no : 6\nl : 4\n",
+      "cols": [
+        [
+          "K",
+          "M",
+          "L",
+          "J",
+          "O"
+        ],
+        [
+          "i",
+          "m",
+          "j",
+          "o",
+          "l"
+        ],
+        [
+          "8",
+          "7",
+          "9",
+          "6",
+          "4"
+        ]
+      ],
+      "offsets": [
+        [
+          102,
+          108,
+          114,
+          120,
+          126
+        ],
+        [
+          106,
+          112,
+          118,
+          124,
+          130
+        ],
+        [
+          151,
+          157,
+          163,
+          169,
+          175
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on ticket L. Ignore the other tickets.",
+        "\nRecheck these assignments: K : i, M : m, L : j, J : o, O : l",
+        "\nRecheck these digits: j : 8, i : 7, m : 9, o : 6, l : 4",
+        "\nRead all entries again:\nRead these two lists carefully. Report the digit for ticket L. Output only one digit.\nticket to desk:\nK : i\nM : m\nL : j\nJ : o\nO : l\ndesk to digit:\nj : 8\ni : 7\nm : 9\no : 6\nl : 4\n"
+      ],
+      "tail": "\nReport the digit for ticket L. Answer:",
+      "query": "L",
+      "scan": [
+        [
+          0,
+          3,
+          2,
+          4,
+          1
+        ],
+        [
+          0,
+          1,
+          3,
+          4,
+          2
+        ],
+        [
+          1,
+          0,
+          4,
+          3,
+          2
+        ]
+      ],
+      "fallback": [
+        3,
+        0,
+        1,
+        4,
+        2
+      ],
+      "target": [
+        2,
+        2,
+        0
+      ],
+      "goal": "8",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            1,
+            1,
+            2
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "J",
+          "o",
+          "6"
+        ],
+        [
+          "K",
+          "i",
+          "7"
+        ],
+        [
+          "L",
+          "j",
+          "8"
+        ],
+        [
+          "M",
+          "m",
+          "9"
+        ],
+        [
+          "O",
+          "l",
+          "4"
+        ]
+      ]
+    },
+    {
+      "split": "dev",
+      "g": 19,
+      "batch": 2,
+      "n": 4,
+      "domain": 0,
+      "reverse": 1,
+      "text": "Read these two lists carefully. Report the digit for item O. Output only one digit.\nfolder to digit:\nm : 5\nj : 2\nl : 9\no : 3\nitem to folder:\nN : l\nO : j\nJ : m\nI : o\n",
+      "cols": [
+        [
+          "N",
+          "O",
+          "J",
+          "I"
+        ],
+        [
+          "l",
+          "j",
+          "m",
+          "o"
+        ],
+        [
+          "5",
+          "2",
+          "9",
+          "3"
+        ]
+      ],
+      "offsets": [
+        [
+          141,
+          147,
+          153,
+          159
+        ],
+        [
+          145,
+          151,
+          157,
+          163
+        ],
+        [
+          105,
+          111,
+          117,
+          123
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on item O. Ignore the other items.",
+        "\nRecheck these assignments: N : l, O : j, J : m, I : o",
+        "\nRecheck these digits: m : 5, j : 2, l : 9, o : 3",
+        "\nRead all entries again:\nRead these two lists carefully. Report the digit for item O. Output only one digit.\nfolder to digit:\nm : 5\nj : 2\nl : 9\no : 3\nitem to folder:\nN : l\nO : j\nJ : m\nI : o\n"
+      ],
+      "tail": "\nReport the digit for item O. Answer:",
+      "query": "O",
+      "scan": [
+        [
+          1,
+          2,
+          0,
+          3
+        ],
+        [
+          3,
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          3,
+          0,
+          2
+        ]
+      ],
+      "fallback": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "target": [
+        1,
+        1,
+        1
+      ],
+      "goal": "2",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            2,
+            1,
+            2
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "I",
+          "o",
+          "3"
+        ],
+        [
+          "J",
+          "m",
+          "5"
+        ],
+        [
+          "N",
+          "l",
+          "9"
+        ],
+        [
+          "O",
+          "j",
+          "2"
+        ]
+      ]
+    },
+    {
+      "split": "dev",
+      "g": 20,
+      "batch": 2,
+      "n": 4,
+      "domain": 1,
+      "reverse": 0,
+      "text": "Read these two lists carefully. Report the digit for ticket J. Output only one digit.\nticket to desk:\nJ : j\nM : l\nK : o\nO : m\ndesk to digit:\nl : 4\nj : 1\nm : 3\no : 2\n",
+      "cols": [
+        [
+          "J",
+          "M",
+          "K",
+          "O"
+        ],
+        [
+          "j",
+          "l",
+          "o",
+          "m"
+        ],
+        [
+          "4",
+          "1",
+          "3",
+          "2"
+        ]
+      ],
+      "offsets": [
+        [
+          102,
+          108,
+          114,
+          120
+        ],
+        [
+          106,
+          112,
+          118,
+          124
+        ],
+        [
+          145,
+          151,
+          157,
+          163
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on ticket J. Ignore the other tickets.",
+        "\nRecheck these assignments: J : j, M : l, K : o, O : m",
+        "\nRecheck these digits: l : 4, j : 1, m : 3, o : 2",
+        "\nRead all entries again:\nRead these two lists carefully. Report the digit for ticket J. Output only one digit.\nticket to desk:\nJ : j\nM : l\nK : o\nO : m\ndesk to digit:\nl : 4\nj : 1\nm : 3\no : 2\n"
+      ],
+      "tail": "\nReport the digit for ticket J. Answer:",
+      "query": "J",
+      "scan": [
+        [
+          3,
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          2,
+          0,
+          1
+        ]
+      ],
+      "fallback": [
+        2,
+        3,
+        1,
+        0
+      ],
+      "target": [
+        0,
+        0,
+        1
+      ],
+      "goal": "1",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            2,
+            1,
+            2
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "J",
+          "j",
+          "1"
+        ],
+        [
+          "K",
+          "o",
+          "2"
+        ],
+        [
+          "M",
+          "l",
+          "4"
+        ],
+        [
+          "O",
+          "m",
+          "3"
+        ]
+      ]
+    },
+    {
+      "split": "dev",
+      "g": 21,
+      "batch": 2,
+      "n": 4,
+      "domain": 0,
+      "reverse": 0,
+      "text": "Read these two lists carefully. Report the digit for item I. Output only one digit.\nitem to folder:\nI : k\nK : n\nO : o\nM : i\nfolder to digit:\no : 7\nk : 3\ni : 6\nn : 1\n",
+      "cols": [
+        [
+          "I",
+          "K",
+          "O",
+          "M"
+        ],
+        [
+          "k",
+          "n",
+          "o",
+          "i"
+        ],
+        [
+          "7",
+          "3",
+          "6",
+          "1"
+        ]
+      ],
+      "offsets": [
+        [
+          100,
+          106,
+          112,
+          118
+        ],
+        [
+          104,
+          110,
+          116,
+          122
+        ],
+        [
+          145,
+          151,
+          157,
+          163
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on item I. Ignore the other items.",
+        "\nRecheck these assignments: I : k, K : n, O : o, M : i",
+        "\nRecheck these digits: o : 7, k : 3, i : 6, n : 1",
+        "\nRead all entries again:\nRead these two lists carefully. Report the digit for item I. Output only one digit.\nitem to folder:\nI : k\nK : n\nO : o\nM : i\nfolder to digit:\no : 7\nk : 3\ni : 6\nn : 1\n"
+      ],
+      "tail": "\nReport the digit for item I. Answer:",
+      "query": "I",
+      "scan": [
+        [
+          2,
+          0,
+          3,
+          1
+        ],
+        [
+          3,
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          3,
+          0
+        ]
+      ],
+      "fallback": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "target": [
+        0,
+        0,
+        1
+      ],
+      "goal": "3",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "I",
+          "k",
+          "3"
+        ],
+        [
+          "K",
+          "n",
+          "1"
+        ],
+        [
+          "M",
+          "i",
+          "6"
+        ],
+        [
+          "O",
+          "o",
+          "7"
+        ]
+      ]
+    },
+    {
+      "split": "dev",
+      "g": 22,
+      "batch": 2,
+      "n": 5,
+      "domain": 1,
+      "reverse": 1,
+      "text": "Read these two lists carefully. Report the digit for ticket M. Output only one digit.\ndesk to digit:\nm : 3\no : 2\nj : 8\nn : 7\ni : 6\nticket to desk:\nL : j\nM : m\nN : i\nJ : n\nK : o\n",
+      "cols": [
+        [
+          "L",
+          "M",
+          "N",
+          "J",
+          "K"
+        ],
+        [
+          "j",
+          "m",
+          "i",
+          "n",
+          "o"
+        ],
+        [
+          "3",
+          "2",
+          "8",
+          "7",
+          "6"
+        ]
+      ],
+      "offsets": [
+        [
+          147,
+          153,
+          159,
+          165,
+          171
+        ],
+        [
+          151,
+          157,
+          163,
+          169,
+          175
+        ],
+        [
+          105,
+          111,
+          117,
+          123,
+          129
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on ticket M. Ignore the other tickets.",
+        "\nRecheck these assignments: L : j, M : m, N : i, J : n, K : o",
+        "\nRecheck these digits: m : 3, o : 2, j : 8, n : 7, i : 6",
+        "\nRead all entries again:\nRead these two lists carefully. Report the digit for ticket M. Output only one digit.\ndesk to digit:\nm : 3\no : 2\nj : 8\nn : 7\ni : 6\nticket to desk:\nL : j\nM : m\nN : i\nJ : n\nK : o\n"
+      ],
+      "tail": "\nReport the digit for ticket M. Answer:",
+      "query": "M",
+      "scan": [
+        [
+          2,
+          4,
+          3,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          4,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          4,
+          3
+        ]
+      ],
+      "fallback": [
+        3,
+        2,
+        0,
+        4,
+        1
+      ],
+      "target": [
+        1,
+        1,
+        0
+      ],
+      "goal": "3",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            1,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            0,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            2,
+            0,
+            3
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "J",
+          "n",
+          "7"
+        ],
+        [
+          "K",
+          "o",
+          "2"
+        ],
+        [
+          "L",
+          "j",
+          "8"
+        ],
+        [
+          "M",
+          "m",
+          "3"
+        ],
+        [
+          "N",
+          "i",
+          "6"
+        ]
+      ]
+    },
+    {
+      "split": "dev",
+      "g": 23,
+      "batch": 2,
+      "n": 5,
+      "domain": 0,
+      "reverse": 0,
+      "text": "Read these two lists carefully. Report the digit for item K. Output only one digit.\nitem to folder:\nL : l\nN : o\nK : k\nM : i\nJ : n\nfolder to digit:\nn : 9\nk : 2\ni : 3\nl : 8\no : 1\n",
+      "cols": [
+        [
+          "L",
+          "N",
+          "K",
+          "M",
+          "J"
+        ],
+        [
+          "l",
+          "o",
+          "k",
+          "i",
+          "n"
+        ],
+        [
+          "9",
+          "2",
+          "3",
+          "8",
+          "1"
+        ]
+      ],
+      "offsets": [
+        [
+          100,
+          106,
+          112,
+          118,
+          124
+        ],
+        [
+          104,
+          110,
+          116,
+          122,
+          128
+        ],
+        [
+          151,
+          157,
+          163,
+          169,
+          175
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on item K. Ignore the other items.",
+        "\nRecheck these assignments: L : l, N : o, K : k, M : i, J : n",
+        "\nRecheck these digits: n : 9, k : 2, i : 3, l : 8, o : 1",
+        "\nRead all entries again:\nRead these two lists carefully. Report the digit for item K. Output only one digit.\nitem to folder:\nL : l\nN : o\nK : k\nM : i\nJ : n\nfolder to digit:\nn : 9\nk : 2\ni : 3\nl : 8\no : 1\n"
+      ],
+      "tail": "\nReport the digit for item K. Answer:",
+      "query": "K",
+      "scan": [
+        [
+          2,
+          0,
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          1,
+          0,
+          4,
+          3
+        ],
+        [
+          0,
+          3,
+          4,
+          2,
+          1
+        ]
+      ],
+      "fallback": [
+        0,
+        3,
+        1,
+        4,
+        2
+      ],
+      "target": [
+        2,
+        2,
+        1
+      ],
+      "goal": "2",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            2,
+            0,
+            1
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "J",
+          "n",
+          "9"
+        ],
+        [
+          "K",
+          "k",
+          "2"
+        ],
+        [
+          "L",
+          "l",
+          "8"
+        ],
+        [
+          "M",
+          "i",
+          "3"
+        ],
+        [
+          "N",
+          "o",
+          "1"
+        ]
+      ]
+    },
+    {
+      "split": "dev",
+      "g": 24,
+      "batch": 3,
+      "n": 4,
+      "domain": 0,
+      "reverse": 1,
+      "text": "Use the paired records. Report the digit for item L. Give just one digit.\nfolder to digit:\nj : 6\nn : 9\no : 8\nl : 1\nitem to folder:\nK : j\nL : n\nI : l\nJ : o\n",
+      "cols": [
+        [
+          "K",
+          "L",
+          "I",
+          "J"
+        ],
+        [
+          "j",
+          "n",
+          "l",
+          "o"
+        ],
+        [
+          "6",
+          "9",
+          "8",
+          "1"
+        ]
+      ],
+      "offsets": [
+        [
+          131,
+          137,
+          143,
+          149
+        ],
+        [
+          135,
+          141,
+          147,
+          153
+        ],
+        [
+          95,
+          101,
+          107,
+          113
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on item L. Ignore the other items.",
+        "\nRecheck these assignments: K : j, L : n, I : l, J : o",
+        "\nRecheck these digits: j : 6, n : 9, o : 8, l : 1",
+        "\nRead all entries again:\nUse the paired records. Report the digit for item L. Give just one digit.\nfolder to digit:\nj : 6\nn : 9\no : 8\nl : 1\nitem to folder:\nK : j\nL : n\nI : l\nJ : o\n"
+      ],
+      "tail": "\nReport the digit for item L. Answer:",
+      "query": "L",
+      "scan": [
+        [
+          2,
+          3,
+          0,
+          1
+        ],
+        [
+          2,
+          3,
+          0,
+          1
+        ],
+        [
+          1,
+          3,
+          2,
+          0
+        ]
+      ],
+      "fallback": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "target": [
+        1,
+        1,
+        1
+      ],
+      "goal": "9",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            2
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "I",
+          "l",
+          "1"
+        ],
+        [
+          "J",
+          "o",
+          "8"
+        ],
+        [
+          "K",
+          "j",
+          "6"
+        ],
+        [
+          "L",
+          "n",
+          "9"
+        ]
+      ]
+    },
+    {
+      "split": "dev",
+      "g": 25,
+      "batch": 3,
+      "n": 4,
+      "domain": 0,
+      "reverse": 0,
+      "text": "Use the paired records. Report the digit for item O. Give just one digit.\nitem to folder:\nO : n\nM : j\nJ : i\nK : k\nfolder to digit:\nk : 5\ni : 3\nn : 1\nj : 4\n",
+      "cols": [
+        [
+          "O",
+          "M",
+          "J",
+          "K"
+        ],
+        [
+          "n",
+          "j",
+          "i",
+          "k"
+        ],
+        [
+          "5",
+          "3",
+          "1",
+          "4"
+        ]
+      ],
+      "offsets": [
+        [
+          90,
+          96,
+          102,
+          108
+        ],
+        [
+          94,
+          100,
+          106,
+          112
+        ],
+        [
+          135,
+          141,
+          147,
+          153
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on item O. Ignore the other items.",
+        "\nRecheck these assignments: O : n, M : j, J : i, K : k",
+        "\nRecheck these digits: k : 5, i : 3, n : 1, j : 4",
+        "\nRead all entries again:\nUse the paired records. Report the digit for item O. Give just one digit.\nitem to folder:\nO : n\nM : j\nJ : i\nK : k\nfolder to digit:\nk : 5\ni : 3\nn : 1\nj : 4\n"
+      ],
+      "tail": "\nReport the digit for item O. Answer:",
+      "query": "O",
+      "scan": [
+        [
+          2,
+          0,
+          1,
+          3
+        ],
+        [
+          1,
+          3,
+          2,
+          0
+        ],
+        [
+          3,
+          0,
+          2,
+          1
+        ]
+      ],
+      "fallback": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "target": [
+        0,
+        0,
+        2
+      ],
+      "goal": "1",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            0,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            3
+          ],
+          [
+            2,
+            2,
+            3
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "J",
+          "i",
+          "3"
+        ],
+        [
+          "K",
+          "k",
+          "5"
+        ],
+        [
+          "M",
+          "j",
+          "4"
+        ],
+        [
+          "O",
+          "n",
+          "1"
+        ]
+      ]
+    },
+    {
+      "split": "dev",
+      "g": 26,
+      "batch": 3,
+      "n": 4,
+      "domain": 1,
+      "reverse": 1,
+      "text": "Use the paired records. Report the digit for ticket N. Give just one digit.\ndesk to digit:\nn : 6\nl : 4\nj : 8\ni : 2\nticket to desk:\nN : i\nJ : n\nI : l\nL : j\n",
+      "cols": [
+        [
+          "N",
+          "J",
+          "I",
+          "L"
+        ],
+        [
+          "i",
+          "n",
+          "l",
+          "j"
+        ],
+        [
+          "6",
+          "4",
+          "8",
+          "2"
+        ]
+      ],
+      "offsets": [
+        [
+          131,
+          137,
+          143,
+          149
+        ],
+        [
+          135,
+          141,
+          147,
+          153
+        ],
+        [
+          95,
+          101,
+          107,
+          113
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on ticket N. Ignore the other tickets.",
+        "\nRecheck these assignments: N : i, J : n, I : l, L : j",
+        "\nRecheck these digits: n : 6, l : 4, j : 8, i : 2",
+        "\nRead all entries again:\nUse the paired records. Report the digit for ticket N. Give just one digit.\ndesk to digit:\nn : 6\nl : 4\nj : 8\ni : 2\nticket to desk:\nN : i\nJ : n\nI : l\nL : j\n"
+      ],
+      "tail": "\nReport the digit for ticket N. Answer:",
+      "query": "N",
+      "scan": [
+        [
+          1,
+          2,
+          0,
+          3
+        ],
+        [
+          2,
+          1,
+          3,
+          0
+        ],
+        [
+          1,
+          3,
+          0,
+          2
+        ]
+      ],
+      "fallback": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "target": [
+        0,
+        0,
+        3
+      ],
+      "goal": "2",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            2,
+            2,
+            3
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "I",
+          "l",
+          "4"
+        ],
+        [
+          "J",
+          "n",
+          "6"
+        ],
+        [
+          "L",
+          "j",
+          "8"
+        ],
+        [
+          "N",
+          "i",
+          "2"
+        ]
+      ]
+    },
+    {
+      "split": "dev",
+      "g": 27,
+      "batch": 3,
+      "n": 4,
+      "domain": 1,
+      "reverse": 0,
+      "text": "Use the paired records. Report the digit for ticket L. Give just one digit.\nticket to desk:\nL : o\nN : l\nI : j\nM : i\ndesk to digit:\no : 1\nj : 3\ni : 4\nl : 5\n",
+      "cols": [
+        [
+          "L",
+          "N",
+          "I",
+          "M"
+        ],
+        [
+          "o",
+          "l",
+          "j",
+          "i"
+        ],
+        [
+          "1",
+          "3",
+          "4",
+          "5"
+        ]
+      ],
+      "offsets": [
+        [
+          92,
+          98,
+          104,
+          110
+        ],
+        [
+          96,
+          102,
+          108,
+          114
+        ],
+        [
+          135,
+          141,
+          147,
+          153
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on ticket L. Ignore the other tickets.",
+        "\nRecheck these assignments: L : o, N : l, I : j, M : i",
+        "\nRecheck these digits: o : 1, j : 3, i : 4, l : 5",
+        "\nRead all entries again:\nUse the paired records. Report the digit for ticket L. Give just one digit.\nticket to desk:\nL : o\nN : l\nI : j\nM : i\ndesk to digit:\no : 1\nj : 3\ni : 4\nl : 5\n"
+      ],
+      "tail": "\nReport the digit for ticket L. Answer:",
+      "query": "L",
+      "scan": [
+        [
+          0,
+          3,
+          2,
+          1
+        ],
+        [
+          3,
+          0,
+          2,
+          1
+        ],
+        [
+          1,
+          2,
+          3,
+          0
+        ]
+      ],
+      "fallback": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "goal": "1",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            3
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "I",
+          "j",
+          "3"
+        ],
+        [
+          "L",
+          "o",
+          "1"
+        ],
+        [
+          "M",
+          "i",
+          "4"
+        ],
+        [
+          "N",
+          "l",
+          "5"
+        ]
+      ]
+    },
+    {
+      "split": "dev",
+      "g": 28,
+      "batch": 3,
+      "n": 5,
+      "domain": 1,
+      "reverse": 0,
+      "text": "Use the paired records. Report the digit for ticket O. Give just one digit.\nticket to desk:\nJ : m\nL : o\nM : k\nN : l\nO : j\ndesk to digit:\nj : 3\no : 1\nl : 7\nm : 4\nk : 8\n",
+      "cols": [
+        [
+          "J",
+          "L",
+          "M",
+          "N",
+          "O"
+        ],
+        [
+          "m",
+          "o",
+          "k",
+          "l",
+          "j"
+        ],
+        [
+          "3",
+          "1",
+          "7",
+          "4",
+          "8"
+        ]
+      ],
+      "offsets": [
+        [
+          92,
+          98,
+          104,
+          110,
+          116
+        ],
+        [
+          96,
+          102,
+          108,
+          114,
+          120
+        ],
+        [
+          141,
+          147,
+          153,
+          159,
+          165
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on ticket O. Ignore the other tickets.",
+        "\nRecheck these assignments: J : m, L : o, M : k, N : l, O : j",
+        "\nRecheck these digits: j : 3, o : 1, l : 7, m : 4, k : 8",
+        "\nRead all entries again:\nUse the paired records. Report the digit for ticket O. Give just one digit.\nticket to desk:\nJ : m\nL : o\nM : k\nN : l\nO : j\ndesk to digit:\nj : 3\no : 1\nl : 7\nm : 4\nk : 8\n"
+      ],
+      "tail": "\nReport the digit for ticket O. Answer:",
+      "query": "O",
+      "scan": [
+        [
+          2,
+          1,
+          4,
+          3,
+          0
+        ],
+        [
+          1,
+          4,
+          3,
+          0,
+          2
+        ],
+        [
+          0,
+          2,
+          3,
+          4,
+          1
+        ]
+      ],
+      "fallback": [
+        4,
+        3,
+        0,
+        1,
+        2
+      ],
+      "target": [
+        4,
+        4,
+        0
+      ],
+      "goal": "3",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            1,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            0,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            2,
+            0,
+            3
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "J",
+          "m",
+          "4"
+        ],
+        [
+          "L",
+          "o",
+          "1"
+        ],
+        [
+          "M",
+          "k",
+          "8"
+        ],
+        [
+          "N",
+          "l",
+          "7"
+        ],
+        [
+          "O",
+          "j",
+          "3"
+        ]
+      ]
+    },
+    {
+      "split": "dev",
+      "g": 29,
+      "batch": 3,
+      "n": 5,
+      "domain": 0,
+      "reverse": 0,
+      "text": "Use the paired records. Report the digit for item M. Give just one digit.\nitem to folder:\nJ : l\nM : m\nN : j\nK : i\nI : o\nfolder to digit:\ni : 2\nj : 4\nl : 9\nm : 7\no : 5\n",
+      "cols": [
+        [
+          "J",
+          "M",
+          "N",
+          "K",
+          "I"
+        ],
+        [
+          "l",
+          "m",
+          "j",
+          "i",
+          "o"
+        ],
+        [
+          "2",
+          "4",
+          "9",
+          "7",
+          "5"
+        ]
+      ],
+      "offsets": [
+        [
+          90,
+          96,
+          102,
+          108,
+          114
+        ],
+        [
+          94,
+          100,
+          106,
+          112,
+          118
+        ],
+        [
+          141,
+          147,
+          153,
+          159,
+          165
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on item M. Ignore the other items.",
+        "\nRecheck these assignments: J : l, M : m, N : j, K : i, I : o",
+        "\nRecheck these digits: i : 2, j : 4, l : 9, m : 7, o : 5",
+        "\nRead all entries again:\nUse the paired records. Report the digit for item M. Give just one digit.\nitem to folder:\nJ : l\nM : m\nN : j\nK : i\nI : o\nfolder to digit:\ni : 2\nj : 4\nl : 9\nm : 7\no : 5\n"
+      ],
+      "tail": "\nReport the digit for item M. Answer:",
+      "query": "M",
+      "scan": [
+        [
+          4,
+          2,
+          0,
+          3,
+          1
+        ],
+        [
+          3,
+          0,
+          4,
+          1,
+          2
+        ],
+        [
+          2,
+          3,
+          0,
+          4,
+          1
+        ]
+      ],
+      "fallback": [
+        0,
+        2,
+        1,
+        3,
+        4
+      ],
+      "target": [
+        1,
+        1,
+        3
+      ],
+      "goal": "7",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            4
+          ],
+          [
+            2,
+            2,
+            3
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "I",
+          "o",
+          "5"
+        ],
+        [
+          "J",
+          "l",
+          "9"
+        ],
+        [
+          "K",
+          "i",
+          "2"
+        ],
+        [
+          "M",
+          "m",
+          "7"
+        ],
+        [
+          "N",
+          "j",
+          "4"
+        ]
+      ]
+    },
+    {
+      "split": "dev",
+      "g": 30,
+      "batch": 3,
+      "n": 5,
+      "domain": 1,
+      "reverse": 1,
+      "text": "Use the paired records. Report the digit for ticket I. Give just one digit.\ndesk to digit:\nn : 8\nk : 2\nl : 6\ni : 4\nj : 3\nticket to desk:\nO : k\nJ : n\nK : j\nL : i\nI : l\n",
+      "cols": [
+        [
+          "O",
+          "J",
+          "K",
+          "L",
+          "I"
+        ],
+        [
+          "k",
+          "n",
+          "j",
+          "i",
+          "l"
+        ],
+        [
+          "8",
+          "2",
+          "6",
+          "4",
+          "3"
+        ]
+      ],
+      "offsets": [
+        [
+          137,
+          143,
+          149,
+          155,
+          161
+        ],
+        [
+          141,
+          147,
+          153,
+          159,
+          165
+        ],
+        [
+          95,
+          101,
+          107,
+          113,
+          119
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on ticket I. Ignore the other tickets.",
+        "\nRecheck these assignments: O : k, J : n, K : j, L : i, I : l",
+        "\nRecheck these digits: n : 8, k : 2, l : 6, i : 4, j : 3",
+        "\nRead all entries again:\nUse the paired records. Report the digit for ticket I. Give just one digit.\ndesk to digit:\nn : 8\nk : 2\nl : 6\ni : 4\nj : 3\nticket to desk:\nO : k\nJ : n\nK : j\nL : i\nI : l\n"
+      ],
+      "tail": "\nReport the digit for ticket I. Answer:",
+      "query": "I",
+      "scan": [
+        [
+          1,
+          4,
+          3,
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          4,
+          3,
+          1,
+          0
+        ]
+      ],
+      "fallback": [
+        0,
+        4,
+        1,
+        2,
+        3
+      ],
+      "target": [
+        4,
+        4,
+        2
+      ],
+      "goal": "6",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            1,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            3,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            1,
+            3,
+            4
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "I",
+          "l",
+          "6"
+        ],
+        [
+          "J",
+          "n",
+          "8"
+        ],
+        [
+          "K",
+          "j",
+          "3"
+        ],
+        [
+          "L",
+          "i",
+          "4"
+        ],
+        [
+          "O",
+          "k",
+          "2"
+        ]
+      ]
+    },
+    {
+      "split": "dev",
+      "g": 31,
+      "batch": 3,
+      "n": 5,
+      "domain": 0,
+      "reverse": 1,
+      "text": "Use the paired records. Report the digit for item M. Give just one digit.\nfolder to digit:\ni : 9\nm : 1\no : 3\nj : 2\nl : 4\nitem to folder:\nJ : i\nL : o\nO : j\nM : m\nN : l\n",
+      "cols": [
+        [
+          "J",
+          "L",
+          "O",
+          "M",
+          "N"
+        ],
+        [
+          "i",
+          "o",
+          "j",
+          "m",
+          "l"
+        ],
+        [
+          "9",
+          "1",
+          "3",
+          "2",
+          "4"
+        ]
+      ],
+      "offsets": [
+        [
+          137,
+          143,
+          149,
+          155,
+          161
+        ],
+        [
+          141,
+          147,
+          153,
+          159,
+          165
+        ],
+        [
+          95,
+          101,
+          107,
+          113,
+          119
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on item M. Ignore the other items.",
+        "\nRecheck these assignments: J : i, L : o, O : j, M : m, N : l",
+        "\nRecheck these digits: i : 9, m : 1, o : 3, j : 2, l : 4",
+        "\nRead all entries again:\nUse the paired records. Report the digit for item M. Give just one digit.\nfolder to digit:\ni : 9\nm : 1\no : 3\nj : 2\nl : 4\nitem to folder:\nJ : i\nL : o\nO : j\nM : m\nN : l\n"
+      ],
+      "tail": "\nReport the digit for item M. Answer:",
+      "query": "M",
+      "scan": [
+        [
+          4,
+          0,
+          1,
+          3,
+          2
+        ],
+        [
+          2,
+          4,
+          0,
+          1,
+          3
+        ],
+        [
+          1,
+          0,
+          4,
+          3,
+          2
+        ]
+      ],
+      "fallback": [
+        1,
+        0,
+        4,
+        2,
+        3
+      ],
+      "target": [
+        3,
+        3,
+        1
+      ],
+      "goal": "1",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            2,
+            0,
+            1
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "J",
+          "i",
+          "9"
+        ],
+        [
+          "L",
+          "o",
+          "3"
+        ],
+        [
+          "M",
+          "m",
+          "1"
+        ],
+        [
+          "N",
+          "l",
+          "4"
+        ],
+        [
+          "O",
+          "j",
+          "2"
+        ]
+      ]
+    },
+    {
+      "split": "dev",
+      "g": 32,
+      "batch": 4,
+      "n": 5,
+      "domain": 0,
+      "reverse": 0,
+      "text": "Read these two lists carefully. Report the digit for item M. Give just one digit.\nitem to folder:\nO : k\nJ : m\nM : l\nN : i\nI : j\nfolder to digit:\nm : 7\ni : 4\nj : 1\nl : 5\nk : 9\n",
+      "cols": [
+        [
+          "O",
+          "J",
+          "M",
+          "N",
+          "I"
+        ],
+        [
+          "k",
+          "m",
+          "l",
+          "i",
+          "j"
+        ],
+        [
+          "7",
+          "4",
+          "1",
+          "5",
+          "9"
+        ]
+      ],
+      "offsets": [
+        [
+          98,
+          104,
+          110,
+          116,
+          122
+        ],
+        [
+          102,
+          108,
+          114,
+          120,
+          126
+        ],
+        [
+          149,
+          155,
+          161,
+          167,
+          173
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on item M. Ignore the other items.",
+        "\nRecheck these assignments: O : k, J : m, M : l, N : i, I : j",
+        "\nRecheck these digits: m : 7, i : 4, j : 1, l : 5, k : 9",
+        "\nRead all entries again:\nRead these two lists carefully. Report the digit for item M. Give just one digit.\nitem to folder:\nO : k\nJ : m\nM : l\nN : i\nI : j\nfolder to digit:\nm : 7\ni : 4\nj : 1\nl : 5\nk : 9\n"
+      ],
+      "tail": "\nReport the digit for item M. Answer:",
+      "query": "M",
+      "scan": [
+        [
+          2,
+          3,
+          1,
+          0,
+          4
+        ],
+        [
+          3,
+          2,
+          1,
+          4,
+          0
+        ],
+        [
+          4,
+          2,
+          0,
+          3,
+          1
+        ]
+      ],
+      "fallback": [
+        4,
+        0,
+        1,
+        2,
+        3
+      ],
+      "target": [
+        2,
+        2,
+        3
+      ],
+      "goal": "5",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            2,
+            1,
+            3
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "I",
+          "j",
+          "1"
+        ],
+        [
+          "J",
+          "m",
+          "7"
+        ],
+        [
+          "M",
+          "l",
+          "5"
+        ],
+        [
+          "N",
+          "i",
+          "4"
+        ],
+        [
+          "O",
+          "k",
+          "9"
+        ]
+      ]
+    },
+    {
+      "split": "dev",
+      "g": 33,
+      "batch": 4,
+      "n": 4,
+      "domain": 1,
+      "reverse": 1,
+      "text": "Read these two lists carefully. Report the digit for ticket L. Give just one digit.\ndesk to digit:\no : 6\ni : 4\nk : 8\nn : 9\nticket to desk:\nM : i\nL : k\nI : n\nN : o\n",
+      "cols": [
+        [
+          "M",
+          "L",
+          "I",
+          "N"
+        ],
+        [
+          "i",
+          "k",
+          "n",
+          "o"
+        ],
+        [
+          "6",
+          "4",
+          "8",
+          "9"
+        ]
+      ],
+      "offsets": [
+        [
+          139,
+          145,
+          151,
+          157
+        ],
+        [
+          143,
+          149,
+          155,
+          161
+        ],
+        [
+          103,
+          109,
+          115,
+          121
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on ticket L. Ignore the other tickets.",
+        "\nRecheck these assignments: M : i, L : k, I : n, N : o",
+        "\nRecheck these digits: o : 6, i : 4, k : 8, n : 9",
+        "\nRead all entries again:\nRead these two lists carefully. Report the digit for ticket L. Give just one digit.\ndesk to digit:\no : 6\ni : 4\nk : 8\nn : 9\nticket to desk:\nM : i\nL : k\nI : n\nN : o\n"
+      ],
+      "tail": "\nReport the digit for ticket L. Answer:",
+      "query": "L",
+      "scan": [
+        [
+          2,
+          0,
+          1,
+          3
+        ],
+        [
+          2,
+          1,
+          3,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "fallback": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "target": [
+        1,
+        1,
+        2
+      ],
+      "goal": "8",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            1,
+            1,
+            2
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "I",
+          "n",
+          "9"
+        ],
+        [
+          "L",
+          "k",
+          "8"
+        ],
+        [
+          "M",
+          "i",
+          "4"
+        ],
+        [
+          "N",
+          "o",
+          "6"
+        ]
+      ]
+    },
+    {
+      "split": "dev",
+      "g": 34,
+      "batch": 4,
+      "n": 4,
+      "domain": 0,
+      "reverse": 1,
+      "text": "Read these two lists carefully. Report the digit for item O. Give just one digit.\nfolder to digit:\nm : 4\ni : 6\nl : 8\nj : 5\nitem to folder:\nL : m\nN : j\nK : l\nO : i\n",
+      "cols": [
+        [
+          "L",
+          "N",
+          "K",
+          "O"
+        ],
+        [
+          "m",
+          "j",
+          "l",
+          "i"
+        ],
+        [
+          "4",
+          "6",
+          "8",
+          "5"
+        ]
+      ],
+      "offsets": [
+        [
+          139,
+          145,
+          151,
+          157
+        ],
+        [
+          143,
+          149,
+          155,
+          161
+        ],
+        [
+          103,
+          109,
+          115,
+          121
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on item O. Ignore the other items.",
+        "\nRecheck these assignments: L : m, N : j, K : l, O : i",
+        "\nRecheck these digits: m : 4, i : 6, l : 8, j : 5",
+        "\nRead all entries again:\nRead these two lists carefully. Report the digit for item O. Give just one digit.\nfolder to digit:\nm : 4\ni : 6\nl : 8\nj : 5\nitem to folder:\nL : m\nN : j\nK : l\nO : i\n"
+      ],
+      "tail": "\nReport the digit for item O. Answer:",
+      "query": "O",
+      "scan": [
+        [
+          0,
+          3,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          3,
+          2
+        ]
+      ],
+      "fallback": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "target": [
+        3,
+        3,
+        1
+      ],
+      "goal": "6",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            2,
+            0,
+            1
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "K",
+          "l",
+          "8"
+        ],
+        [
+          "L",
+          "m",
+          "4"
+        ],
+        [
+          "N",
+          "j",
+          "5"
+        ],
+        [
+          "O",
+          "i",
+          "6"
+        ]
+      ]
+    },
+    {
+      "split": "dev",
+      "g": 35,
+      "batch": 4,
+      "n": 4,
+      "domain": 0,
+      "reverse": 0,
+      "text": "Read these two lists carefully. Report the digit for item N. Give just one digit.\nitem to folder:\nO : j\nI : m\nJ : l\nN : i\nfolder to digit:\ni : 6\nm : 7\nj : 3\nl : 1\n",
+      "cols": [
+        [
+          "O",
+          "I",
+          "J",
+          "N"
+        ],
+        [
+          "j",
+          "m",
+          "l",
+          "i"
+        ],
+        [
+          "6",
+          "7",
+          "3",
+          "1"
+        ]
+      ],
+      "offsets": [
+        [
+          98,
+          104,
+          110,
+          116
+        ],
+        [
+          102,
+          108,
+          114,
+          120
+        ],
+        [
+          143,
+          149,
+          155,
+          161
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on item N. Ignore the other items.",
+        "\nRecheck these assignments: O : j, I : m, J : l, N : i",
+        "\nRecheck these digits: i : 6, m : 7, j : 3, l : 1",
+        "\nRead all entries again:\nRead these two lists carefully. Report the digit for item N. Give just one digit.\nitem to folder:\nO : j\nI : m\nJ : l\nN : i\nfolder to digit:\ni : 6\nm : 7\nj : 3\nl : 1\n"
+      ],
+      "tail": "\nReport the digit for item N. Answer:",
+      "query": "N",
+      "scan": [
+        [
+          1,
+          3,
+          0,
+          2
+        ],
+        [
+          3,
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          3,
+          2,
+          0
+        ]
+      ],
+      "fallback": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "target": [
+        3,
+        3,
+        0
+      ],
+      "goal": "6",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            0,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            3
+          ],
+          [
+            2,
+            0,
+            3
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "I",
+          "m",
+          "7"
+        ],
+        [
+          "J",
+          "l",
+          "1"
+        ],
+        [
+          "N",
+          "i",
+          "6"
+        ],
+        [
+          "O",
+          "j",
+          "3"
+        ]
+      ]
+    },
+    {
+      "split": "dev",
+      "g": 36,
+      "batch": 4,
+      "n": 4,
+      "domain": 1,
+      "reverse": 0,
+      "text": "Read these two lists carefully. Report the digit for ticket N. Give just one digit.\nticket to desk:\nI : o\nN : i\nK : j\nO : k\ndesk to digit:\nk : 3\nj : 4\no : 1\ni : 7\n",
+      "cols": [
+        [
+          "I",
+          "N",
+          "K",
+          "O"
+        ],
+        [
+          "o",
+          "i",
+          "j",
+          "k"
+        ],
+        [
+          "3",
+          "4",
+          "1",
+          "7"
+        ]
+      ],
+      "offsets": [
+        [
+          100,
+          106,
+          112,
+          118
+        ],
+        [
+          104,
+          110,
+          116,
+          122
+        ],
+        [
+          143,
+          149,
+          155,
+          161
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on ticket N. Ignore the other tickets.",
+        "\nRecheck these assignments: I : o, N : i, K : j, O : k",
+        "\nRecheck these digits: k : 3, j : 4, o : 1, i : 7",
+        "\nRead all entries again:\nRead these two lists carefully. Report the digit for ticket N. Give just one digit.\nticket to desk:\nI : o\nN : i\nK : j\nO : k\ndesk to digit:\nk : 3\nj : 4\no : 1\ni : 7\n"
+      ],
+      "tail": "\nReport the digit for ticket N. Answer:",
+      "query": "N",
+      "scan": [
+        [
+          3,
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3,
+          2
+        ],
+        [
+          3,
+          0,
+          2,
+          1
+        ]
+      ],
+      "fallback": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "target": [
+        1,
+        1,
+        3
+      ],
+      "goal": "7",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "I",
+          "o",
+          "1"
+        ],
+        [
+          "K",
+          "j",
+          "4"
+        ],
+        [
+          "N",
+          "i",
+          "7"
+        ],
+        [
+          "O",
+          "k",
+          "3"
+        ]
+      ]
+    },
+    {
+      "split": "dev",
+      "g": 37,
+      "batch": 4,
+      "n": 5,
+      "domain": 0,
+      "reverse": 1,
+      "text": "Read these two lists carefully. Report the digit for item L. Give just one digit.\nfolder to digit:\ni : 2\nm : 8\nn : 9\nl : 7\nk : 5\nitem to folder:\nN : n\nJ : k\nM : m\nI : i\nL : l\n",
+      "cols": [
+        [
+          "N",
+          "J",
+          "M",
+          "I",
+          "L"
+        ],
+        [
+          "n",
+          "k",
+          "m",
+          "i",
+          "l"
+        ],
+        [
+          "2",
+          "8",
+          "9",
+          "7",
+          "5"
+        ]
+      ],
+      "offsets": [
+        [
+          145,
+          151,
+          157,
+          163,
+          169
+        ],
+        [
+          149,
+          155,
+          161,
+          167,
+          173
+        ],
+        [
+          103,
+          109,
+          115,
+          121,
+          127
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on item L. Ignore the other items.",
+        "\nRecheck these assignments: N : n, J : k, M : m, I : i, L : l",
+        "\nRecheck these digits: i : 2, m : 8, n : 9, l : 7, k : 5",
+        "\nRead all entries again:\nRead these two lists carefully. Report the digit for item L. Give just one digit.\nfolder to digit:\ni : 2\nm : 8\nn : 9\nl : 7\nk : 5\nitem to folder:\nN : n\nJ : k\nM : m\nI : i\nL : l\n"
+      ],
+      "tail": "\nReport the digit for item L. Answer:",
+      "query": "L",
+      "scan": [
+        [
+          1,
+          4,
+          3,
+          0,
+          2
+        ],
+        [
+          3,
+          4,
+          2,
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          1,
+          3,
+          4
+        ]
+      ],
+      "fallback": [
+        0,
+        3,
+        2,
+        4,
+        1
+      ],
+      "target": [
+        4,
+        4,
+        3
+      ],
+      "goal": "7",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            1,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            0,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            2,
+            0,
+            3
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "I",
+          "i",
+          "2"
+        ],
+        [
+          "J",
+          "k",
+          "5"
+        ],
+        [
+          "L",
+          "l",
+          "7"
+        ],
+        [
+          "M",
+          "m",
+          "8"
+        ],
+        [
+          "N",
+          "n",
+          "9"
+        ]
+      ]
+    },
+    {
+      "split": "dev",
+      "g": 38,
+      "batch": 4,
+      "n": 5,
+      "domain": 1,
+      "reverse": 0,
+      "text": "Read these two lists carefully. Report the digit for ticket O. Give just one digit.\nticket to desk:\nN : j\nO : o\nL : n\nM : m\nK : i\ndesk to digit:\nm : 1\nj : 4\nn : 2\no : 9\ni : 3\n",
+      "cols": [
+        [
+          "N",
+          "O",
+          "L",
+          "M",
+          "K"
+        ],
+        [
+          "j",
+          "o",
+          "n",
+          "m",
+          "i"
+        ],
+        [
+          "1",
+          "4",
+          "2",
+          "9",
+          "3"
+        ]
+      ],
+      "offsets": [
+        [
+          100,
+          106,
+          112,
+          118,
+          124
+        ],
+        [
+          104,
+          110,
+          116,
+          122,
+          128
+        ],
+        [
+          149,
+          155,
+          161,
+          167,
+          173
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on ticket O. Ignore the other tickets.",
+        "\nRecheck these assignments: N : j, O : o, L : n, M : m, K : i",
+        "\nRecheck these digits: m : 1, j : 4, n : 2, o : 9, i : 3",
+        "\nRead all entries again:\nRead these two lists carefully. Report the digit for ticket O. Give just one digit.\nticket to desk:\nN : j\nO : o\nL : n\nM : m\nK : i\ndesk to digit:\nm : 1\nj : 4\nn : 2\no : 9\ni : 3\n"
+      ],
+      "tail": "\nReport the digit for ticket O. Answer:",
+      "query": "O",
+      "scan": [
+        [
+          0,
+          3,
+          4,
+          2,
+          1
+        ],
+        [
+          0,
+          4,
+          2,
+          3,
+          1
+        ],
+        [
+          1,
+          0,
+          3,
+          4,
+          2
+        ]
+      ],
+      "fallback": [
+        4,
+        3,
+        0,
+        2,
+        1
+      ],
+      "target": [
+        1,
+        1,
+        3
+      ],
+      "goal": "9",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            3
+          ],
+          [
+            2,
+            1,
+            3
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "K",
+          "i",
+          "3"
+        ],
+        [
+          "L",
+          "n",
+          "2"
+        ],
+        [
+          "M",
+          "m",
+          "1"
+        ],
+        [
+          "N",
+          "j",
+          "4"
+        ],
+        [
+          "O",
+          "o",
+          "9"
+        ]
+      ]
+    },
+    {
+      "split": "dev",
+      "g": 39,
+      "batch": 4,
+      "n": 5,
+      "domain": 1,
+      "reverse": 1,
+      "text": "Read these two lists carefully. Report the digit for ticket M. Give just one digit.\ndesk to digit:\no : 3\nn : 4\nl : 9\nj : 6\ni : 7\nticket to desk:\nK : n\nL : j\nM : i\nJ : o\nO : l\n",
+      "cols": [
+        [
+          "K",
+          "L",
+          "M",
+          "J",
+          "O"
+        ],
+        [
+          "n",
+          "j",
+          "i",
+          "o",
+          "l"
+        ],
+        [
+          "3",
+          "4",
+          "9",
+          "6",
+          "7"
+        ]
+      ],
+      "offsets": [
+        [
+          145,
+          151,
+          157,
+          163,
+          169
+        ],
+        [
+          149,
+          155,
+          161,
+          167,
+          173
+        ],
+        [
+          103,
+          109,
+          115,
+          121,
+          127
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on ticket M. Ignore the other tickets.",
+        "\nRecheck these assignments: K : n, L : j, M : i, J : o, O : l",
+        "\nRecheck these digits: o : 3, n : 4, l : 9, j : 6, i : 7",
+        "\nRead all entries again:\nRead these two lists carefully. Report the digit for ticket M. Give just one digit.\ndesk to digit:\no : 3\nn : 4\nl : 9\nj : 6\ni : 7\nticket to desk:\nK : n\nL : j\nM : i\nJ : o\nO : l\n"
+      ],
+      "tail": "\nReport the digit for ticket M. Answer:",
+      "query": "M",
+      "scan": [
+        [
+          4,
+          0,
+          2,
+          3,
+          1
+        ],
+        [
+          1,
+          4,
+          3,
+          2,
+          0
+        ],
+        [
+          1,
+          4,
+          2,
+          0,
+          3
+        ]
+      ],
+      "fallback": [
+        0,
+        3,
+        4,
+        1,
+        2
+      ],
+      "target": [
+        2,
+        2,
+        4
+      ],
+      "goal": "7",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            1,
+            1,
+            2
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "J",
+          "o",
+          "3"
+        ],
+        [
+          "K",
+          "n",
+          "4"
+        ],
+        [
+          "L",
+          "j",
+          "6"
+        ],
+        [
+          "M",
+          "i",
+          "7"
+        ],
+        [
+          "O",
+          "l",
+          "9"
+        ]
+      ]
+    },
+    {
+      "split": "dev",
+      "g": 40,
+      "batch": 5,
+      "n": 5,
+      "domain": 0,
+      "reverse": 1,
+      "text": "Use the paired records. What digit is assigned to item L? Output only one digit.\nfolder to digit:\nm : 7\nl : 8\nj : 5\nn : 2\no : 1\nitem to folder:\nJ : l\nM : j\nI : m\nK : o\nL : n\n",
+      "cols": [
+        [
+          "J",
+          "M",
+          "I",
+          "K",
+          "L"
+        ],
+        [
+          "l",
+          "j",
+          "m",
+          "o",
+          "n"
+        ],
+        [
+          "7",
+          "8",
+          "5",
+          "2",
+          "1"
+        ]
+      ],
+      "offsets": [
+        [
+          144,
+          150,
+          156,
+          162,
+          168
+        ],
+        [
+          148,
+          154,
+          160,
+          166,
+          172
+        ],
+        [
+          102,
+          108,
+          114,
+          120,
+          126
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on item L. Ignore the other items.",
+        "\nRecheck these assignments: J : l, M : j, I : m, K : o, L : n",
+        "\nRecheck these digits: m : 7, l : 8, j : 5, n : 2, o : 1",
+        "\nRead all entries again:\nUse the paired records. What digit is assigned to item L? Output only one digit.\nfolder to digit:\nm : 7\nl : 8\nj : 5\nn : 2\no : 1\nitem to folder:\nJ : l\nM : j\nI : m\nK : o\nL : n\n"
+      ],
+      "tail": "\nWhat digit is assigned to item L? Answer:",
+      "query": "L",
+      "scan": [
+        [
+          4,
+          2,
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          1,
+          2,
+          0
+        ],
+        [
+          4,
+          0,
+          3,
+          2,
+          1
+        ]
+      ],
+      "fallback": [
+        3,
+        4,
+        0,
+        1,
+        2
+      ],
+      "target": [
+        4,
+        4,
+        3
+      ],
+      "goal": "2",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            3,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            2,
+            1,
+            3
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "I",
+          "m",
+          "7"
+        ],
+        [
+          "J",
+          "l",
+          "8"
+        ],
+        [
+          "K",
+          "o",
+          "1"
+        ],
+        [
+          "L",
+          "n",
+          "2"
+        ],
+        [
+          "M",
+          "j",
+          "5"
+        ]
+      ]
+    },
+    {
+      "split": "dev",
+      "g": 41,
+      "batch": 5,
+      "n": 4,
+      "domain": 1,
+      "reverse": 1,
+      "text": "Use the paired records. What digit is assigned to ticket O? Output only one digit.\ndesk to digit:\nk : 6\nj : 7\nm : 5\ni : 1\nticket to desk:\nJ : k\nO : i\nK : j\nL : m\n",
+      "cols": [
+        [
+          "J",
+          "O",
+          "K",
+          "L"
+        ],
+        [
+          "k",
+          "i",
+          "j",
+          "m"
+        ],
+        [
+          "6",
+          "7",
+          "5",
+          "1"
+        ]
+      ],
+      "offsets": [
+        [
+          138,
+          144,
+          150,
+          156
+        ],
+        [
+          142,
+          148,
+          154,
+          160
+        ],
+        [
+          102,
+          108,
+          114,
+          120
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on ticket O. Ignore the other tickets.",
+        "\nRecheck these assignments: J : k, O : i, K : j, L : m",
+        "\nRecheck these digits: k : 6, j : 7, m : 5, i : 1",
+        "\nRead all entries again:\nUse the paired records. What digit is assigned to ticket O? Output only one digit.\ndesk to digit:\nk : 6\nj : 7\nm : 5\ni : 1\nticket to desk:\nJ : k\nO : i\nK : j\nL : m\n"
+      ],
+      "tail": "\nWhat digit is assigned to ticket O? Answer:",
+      "query": "O",
+      "scan": [
+        [
+          3,
+          1,
+          0,
+          2
+        ],
+        [
+          3,
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          3,
+          2,
+          0
+        ]
+      ],
+      "fallback": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "target": [
+        1,
+        1,
+        3
+      ],
+      "goal": "1",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            2,
+            2,
+            3
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "J",
+          "k",
+          "6"
+        ],
+        [
+          "K",
+          "j",
+          "7"
+        ],
+        [
+          "L",
+          "m",
+          "5"
+        ],
+        [
+          "O",
+          "i",
+          "1"
+        ]
+      ]
+    },
+    {
+      "split": "dev",
+      "g": 42,
+      "batch": 5,
+      "n": 4,
+      "domain": 1,
+      "reverse": 0,
+      "text": "Use the paired records. What digit is assigned to ticket M? Output only one digit.\nticket to desk:\nK : o\nL : n\nJ : k\nM : m\ndesk to digit:\nm : 3\nn : 2\no : 7\nk : 1\n",
+      "cols": [
+        [
+          "K",
+          "L",
+          "J",
+          "M"
+        ],
+        [
+          "o",
+          "n",
+          "k",
+          "m"
+        ],
+        [
+          "3",
+          "2",
+          "7",
+          "1"
+        ]
+      ],
+      "offsets": [
+        [
+          99,
+          105,
+          111,
+          117
+        ],
+        [
+          103,
+          109,
+          115,
+          121
+        ],
+        [
+          142,
+          148,
+          154,
+          160
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on ticket M. Ignore the other tickets.",
+        "\nRecheck these assignments: K : o, L : n, J : k, M : m",
+        "\nRecheck these digits: m : 3, n : 2, o : 7, k : 1",
+        "\nRead all entries again:\nUse the paired records. What digit is assigned to ticket M? Output only one digit.\nticket to desk:\nK : o\nL : n\nJ : k\nM : m\ndesk to digit:\nm : 3\nn : 2\no : 7\nk : 1\n"
+      ],
+      "tail": "\nWhat digit is assigned to ticket M? Answer:",
+      "query": "M",
+      "scan": [
+        [
+          3,
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          3,
+          2
+        ],
+        [
+          1,
+          0,
+          3,
+          2
+        ]
+      ],
+      "fallback": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "target": [
+        3,
+        3,
+        0
+      ],
+      "goal": "3",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            1,
+            1,
+            3
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "J",
+          "k",
+          "1"
+        ],
+        [
+          "K",
+          "o",
+          "7"
+        ],
+        [
+          "L",
+          "n",
+          "2"
+        ],
+        [
+          "M",
+          "m",
+          "3"
+        ]
+      ]
+    },
+    {
+      "split": "dev",
+      "g": 43,
+      "batch": 5,
+      "n": 5,
+      "domain": 1,
+      "reverse": 0,
+      "text": "Use the paired records. What digit is assigned to ticket L? Output only one digit.\nticket to desk:\nL : j\nN : i\nM : k\nK : n\nO : m\ndesk to digit:\nj : 6\nm : 9\nk : 3\nn : 5\ni : 1\n",
+      "cols": [
+        [
+          "L",
+          "N",
+          "M",
+          "K",
+          "O"
+        ],
+        [
+          "j",
+          "i",
+          "k",
+          "n",
+          "m"
+        ],
+        [
+          "6",
+          "9",
+          "3",
+          "5",
+          "1"
+        ]
+      ],
+      "offsets": [
+        [
+          99,
+          105,
+          111,
+          117,
+          123
+        ],
+        [
+          103,
+          109,
+          115,
+          121,
+          127
+        ],
+        [
+          148,
+          154,
+          160,
+          166,
+          172
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on ticket L. Ignore the other tickets.",
+        "\nRecheck these assignments: L : j, N : i, M : k, K : n, O : m",
+        "\nRecheck these digits: j : 6, m : 9, k : 3, n : 5, i : 1",
+        "\nRead all entries again:\nUse the paired records. What digit is assigned to ticket L? Output only one digit.\nticket to desk:\nL : j\nN : i\nM : k\nK : n\nO : m\ndesk to digit:\nj : 6\nm : 9\nk : 3\nn : 5\ni : 1\n"
+      ],
+      "tail": "\nWhat digit is assigned to ticket L? Answer:",
+      "query": "L",
+      "scan": [
+        [
+          1,
+          4,
+          3,
+          0,
+          2
+        ],
+        [
+          0,
+          2,
+          3,
+          1,
+          4
+        ],
+        [
+          4,
+          0,
+          2,
+          3,
+          1
+        ]
+      ],
+      "fallback": [
+        2,
+        3,
+        0,
+        1,
+        4
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "goal": "6",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            0,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            3
+          ],
+          [
+            2,
+            0,
+            2
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "K",
+          "n",
+          "5"
+        ],
+        [
+          "L",
+          "j",
+          "6"
+        ],
+        [
+          "M",
+          "k",
+          "3"
+        ],
+        [
+          "N",
+          "i",
+          "1"
+        ],
+        [
+          "O",
+          "m",
+          "9"
+        ]
+      ]
+    },
+    {
+      "split": "dev",
+      "g": 44,
+      "batch": 5,
+      "n": 5,
+      "domain": 1,
+      "reverse": 1,
+      "text": "Use the paired records. What digit is assigned to ticket I? Output only one digit.\ndesk to digit:\nm : 9\nl : 4\no : 2\nk : 1\nj : 6\nticket to desk:\nN : m\nL : o\nI : l\nM : j\nK : k\n",
+      "cols": [
+        [
+          "N",
+          "L",
+          "I",
+          "M",
+          "K"
+        ],
+        [
+          "m",
+          "o",
+          "l",
+          "j",
+          "k"
+        ],
+        [
+          "9",
+          "4",
+          "2",
+          "1",
+          "6"
+        ]
+      ],
+      "offsets": [
+        [
+          144,
+          150,
+          156,
+          162,
+          168
+        ],
+        [
+          148,
+          154,
+          160,
+          166,
+          172
+        ],
+        [
+          102,
+          108,
+          114,
+          120,
+          126
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on ticket I. Ignore the other tickets.",
+        "\nRecheck these assignments: N : m, L : o, I : l, M : j, K : k",
+        "\nRecheck these digits: m : 9, l : 4, o : 2, k : 1, j : 6",
+        "\nRead all entries again:\nUse the paired records. What digit is assigned to ticket I? Output only one digit.\ndesk to digit:\nm : 9\nl : 4\no : 2\nk : 1\nj : 6\nticket to desk:\nN : m\nL : o\nI : l\nM : j\nK : k\n"
+      ],
+      "tail": "\nWhat digit is assigned to ticket I? Answer:",
+      "query": "I",
+      "scan": [
+        [
+          1,
+          3,
+          0,
+          2,
+          4
+        ],
+        [
+          4,
+          1,
+          3,
+          2,
+          0
+        ],
+        [
+          2,
+          3,
+          4,
+          1,
+          0
+        ]
+      ],
+      "fallback": [
+        1,
+        4,
+        2,
+        0,
+        3
+      ],
+      "target": [
+        2,
+        2,
+        1
+      ],
+      "goal": "4",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            2,
+            0,
+            1
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "I",
+          "l",
+          "4"
+        ],
+        [
+          "K",
+          "k",
+          "1"
+        ],
+        [
+          "L",
+          "o",
+          "2"
+        ],
+        [
+          "M",
+          "j",
+          "6"
+        ],
+        [
+          "N",
+          "m",
+          "9"
+        ]
+      ]
+    },
+    {
+      "split": "dev",
+      "g": 45,
+      "batch": 5,
+      "n": 4,
+      "domain": 0,
+      "reverse": 0,
+      "text": "Use the paired records. What digit is assigned to item K? Output only one digit.\nitem to folder:\nI : o\nK : m\nO : l\nJ : k\nfolder to digit:\nk : 5\no : 4\nl : 2\nm : 7\n",
+      "cols": [
+        [
+          "I",
+          "K",
+          "O",
+          "J"
+        ],
+        [
+          "o",
+          "m",
+          "l",
+          "k"
+        ],
+        [
+          "5",
+          "4",
+          "2",
+          "7"
+        ]
+      ],
+      "offsets": [
+        [
+          97,
+          103,
+          109,
+          115
+        ],
+        [
+          101,
+          107,
+          113,
+          119
+        ],
+        [
+          142,
+          148,
+          154,
+          160
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on item K. Ignore the other items.",
+        "\nRecheck these assignments: I : o, K : m, O : l, J : k",
+        "\nRecheck these digits: k : 5, o : 4, l : 2, m : 7",
+        "\nRead all entries again:\nUse the paired records. What digit is assigned to item K? Output only one digit.\nitem to folder:\nI : o\nK : m\nO : l\nJ : k\nfolder to digit:\nk : 5\no : 4\nl : 2\nm : 7\n"
+      ],
+      "tail": "\nWhat digit is assigned to item K? Answer:",
+      "query": "K",
+      "scan": [
+        [
+          1,
+          2,
+          3,
+          0
+        ],
+        [
+          2,
+          1,
+          3,
+          0
+        ],
+        [
+          2,
+          3,
+          0,
+          1
+        ]
+      ],
+      "fallback": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "target": [
+        1,
+        1,
+        3
+      ],
+      "goal": "7",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            0,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "I",
+          "o",
+          "4"
+        ],
+        [
+          "J",
+          "k",
+          "5"
+        ],
+        [
+          "K",
+          "m",
+          "7"
+        ],
+        [
+          "O",
+          "l",
+          "2"
+        ]
+      ]
+    },
+    {
+      "split": "dev",
+      "g": 46,
+      "batch": 5,
+      "n": 4,
+      "domain": 0,
+      "reverse": 1,
+      "text": "Use the paired records. What digit is assigned to item I? Output only one digit.\nfolder to digit:\nk : 3\nl : 8\no : 6\ni : 1\nitem to folder:\nN : i\nJ : o\nO : k\nI : l\n",
+      "cols": [
+        [
+          "N",
+          "J",
+          "O",
+          "I"
+        ],
+        [
+          "i",
+          "o",
+          "k",
+          "l"
+        ],
+        [
+          "3",
+          "8",
+          "6",
+          "1"
+        ]
+      ],
+      "offsets": [
+        [
+          138,
+          144,
+          150,
+          156
+        ],
+        [
+          142,
+          148,
+          154,
+          160
+        ],
+        [
+          102,
+          108,
+          114,
+          120
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on item I. Ignore the other items.",
+        "\nRecheck these assignments: N : i, J : o, O : k, I : l",
+        "\nRecheck these digits: k : 3, l : 8, o : 6, i : 1",
+        "\nRead all entries again:\nUse the paired records. What digit is assigned to item I? Output only one digit.\nfolder to digit:\nk : 3\nl : 8\no : 6\ni : 1\nitem to folder:\nN : i\nJ : o\nO : k\nI : l\n"
+      ],
+      "tail": "\nWhat digit is assigned to item I? Answer:",
+      "query": "I",
+      "scan": [
+        [
+          2,
+          1,
+          3,
+          0
+        ],
+        [
+          1,
+          3,
+          0,
+          2
+        ],
+        [
+          1,
+          3,
+          2,
+          0
+        ]
+      ],
+      "fallback": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "target": [
+        3,
+        3,
+        1
+      ],
+      "goal": "8",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            2,
+            1,
+            3
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "I",
+          "l",
+          "8"
+        ],
+        [
+          "J",
+          "o",
+          "6"
+        ],
+        [
+          "N",
+          "i",
+          "1"
+        ],
+        [
+          "O",
+          "k",
+          "3"
+        ]
+      ]
+    },
+    {
+      "split": "dev",
+      "g": 47,
+      "batch": 5,
+      "n": 5,
+      "domain": 0,
+      "reverse": 0,
+      "text": "Use the paired records. What digit is assigned to item N? Output only one digit.\nitem to folder:\nN : k\nK : i\nI : n\nM : l\nJ : o\nfolder to digit:\nk : 8\no : 6\ni : 1\nl : 9\nn : 4\n",
+      "cols": [
+        [
+          "N",
+          "K",
+          "I",
+          "M",
+          "J"
+        ],
+        [
+          "k",
+          "i",
+          "n",
+          "l",
+          "o"
+        ],
+        [
+          "8",
+          "6",
+          "1",
+          "9",
+          "4"
+        ]
+      ],
+      "offsets": [
+        [
+          97,
+          103,
+          109,
+          115,
+          121
+        ],
+        [
+          101,
+          107,
+          113,
+          119,
+          125
+        ],
+        [
+          148,
+          154,
+          160,
+          166,
+          172
+        ]
+      ],
+      "extra": [
+        "",
+        "\nFocus on item N. Ignore the other items.",
+        "\nRecheck these assignments: N : k, K : i, I : n, M : l, J : o",
+        "\nRecheck these digits: k : 8, o : 6, i : 1, l : 9, n : 4",
+        "\nRead all entries again:\nUse the paired records. What digit is assigned to item N? Output only one digit.\nitem to folder:\nN : k\nK : i\nI : n\nM : l\nJ : o\nfolder to digit:\nk : 8\no : 6\ni : 1\nl : 9\nn : 4\n"
+      ],
+      "tail": "\nWhat digit is assigned to item N? Answer:",
+      "query": "N",
+      "scan": [
+        [
+          4,
+          1,
+          3,
+          2,
+          0
+        ],
+        [
+          1,
+          2,
+          4,
+          3,
+          0
+        ],
+        [
+          0,
+          3,
+          2,
+          4,
+          1
+        ]
+      ],
+      "fallback": [
+        3,
+        0,
+        2,
+        1,
+        4
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "goal": "8",
+      "histories": [
+        [],
+        [
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            3
+          ],
+          [
+            2,
+            0,
+            1
+          ]
+        ]
+      ],
+      "triples": [
+        [
+          "I",
+          "n",
+          "4"
+        ],
+        [
+          "J",
+          "o",
+          "6"
+        ],
+        [
+          "K",
+          "i",
+          "1"
+        ],
+        [
+          "M",
+          "l",
+          "9"
+        ],
+        [
+          "N",
+          "k",
+          "8"
+        ]
+      ]
+    }
+  ]
+}

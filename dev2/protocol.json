@@ -1,0 +1,52 @@
+{
+  "scope": "MI27 Generative table: new prospective development and then locked held-out replication conditional on synthetic templates and vocabulary. No training on held-out.",
+  "seed": 270406,
+  "models": [
+    "g9",
+    "q8"
+  ],
+  "injection": 3,
+  "reading": 11,
+  "diagnostic_blocks": [
+    3,
+    11,
+    23
+  ],
+  "max_new": 192,
+  "precision": "bfloat16 eager",
+  "batch": 32,
+  "probe_rel": 0.42,
+  "tables_per_batch": 8,
+  "train": 80,
+  "dev": 48,
+  "old_sets": [
+    "old25.json",
+    "old26.json"
+  ],
+  "sample_variants": [
+    "normal",
+    "object",
+    "assignment",
+    "digit",
+    "double"
+  ],
+  "input_caps": [
+    1.5,
+    2,
+    2.5,
+    3
+  ],
+  "primary_cap": 2.5,
+  "stop": "No performance-based stopping. Dev only before locking final analysis. Do not pool old trials. Confirm if calibrated on new clean rows. Report both primary and sensitivity results even if failed.",
+  "families": {
+    "localization": [
+      "role vs random",
+      "role vs shuffled-index"
+    ],
+    "budget": [
+      "optional common-action vs same-observation direct",
+      "optional common-action vs confidence-reread"
+    ],
+    "gates": "primary 8 Bonferroni, practical 5 and 2 points, holdout bootstrap 50k batches. Separate exact site/replay family and compensation family."
+  }
+}

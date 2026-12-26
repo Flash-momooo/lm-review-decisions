@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "mi02": {
+    "kmax": 3,
+    "radii": [
+      0,
+      0.25,
+      0.5,
+      0.75
+    ],
+    "menus": {
+      "local": [
+        0,
+        1,
+        1
+      ],
+      "full": [
+        0,
+        1,
+        1,
+        3
+      ],
+      "toggle": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    "sources": [
+      4,
+      2,
+      1
+    ],
+    "blind": "protect fixed coordinate 0..3; three stages; output visible; action and source estimated separately",
+    "scope": "nominal, shifted, pooled. full-panel collision certificates. worst cost counts measurement and action."
+  },
+  "mi03": {
+    "split_seed": 25103,
+    "seeds": [
+      25111,
+      25112,
+      25113,
+      25114,
+      25115
+    ],
+    "train": 336,
+    "dev": 96,
+    "test": 144,
+    "epochs": 24,
+    "lr": 0.03,
+    "steps": 220,
+    "hidden": 32,
+    "pass_dev": 0.98,
+    "architecture": "learned bilinear object-folder-digit routing; three fault injection sites; one-hot merge; single, full, constant and misaligned bypass; held-out states; probes and passive controls",
+    "target": "three balanced single faults. clean negatives separately. full state must agree before optional bypass. halt on leakage."
+  },
+  "pilot": {
+    "alpha": 0.05,
+    "comparisons": 8,
+    "draws": 20000,
+    "seed": 25105,
+    "deltas": [
+      0.05,
+      0.02
+    ],
+    "powers": [
+      0.8,
+      0.9
+    ]
+  }
+}

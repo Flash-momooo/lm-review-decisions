@@ -1,0 +1,217 @@
+{
+  "bounds": {
+    "confidence": {
+      "cases": 2560,
+      "groups": 865,
+      "separate_bills": 128,
+      "totals": {
+        "actual": 66,
+        "lower": -58,
+        "upper": 190
+      }
+    },
+    "forced": {
+      "cases": 1536,
+      "groups": 384,
+      "separate_bills": 128,
+      "totals": {
+        "actual": 45,
+        "lower": -164,
+        "upper": 210
+      }
+    },
+    "optional_role_direct": {
+      "cases": 2560,
+      "groups": 865,
+      "separate_bills": 128,
+      "totals": {
+        "actual": 97,
+        "lower": -16,
+        "upper": 228
+      }
+    }
+  },
+  "inverse": {
+    "across_same_width": {
+      "clean": 38,
+      "lost": 0,
+      "n": 42,
+      "same_correct": 42,
+      "same_first_id": 42,
+      "same_marker_correct": 42,
+      "same_parsed": 42,
+      "same_terminated": 42,
+      "same_text": 42,
+      "undo": 38,
+      "won": 0
+    },
+    "all": {
+      "clean": 1221,
+      "lost": 0,
+      "n": 1536,
+      "same_correct": 1536,
+      "same_first_id": 1536,
+      "same_marker_correct": 1536,
+      "same_parsed": 1536,
+      "same_terminated": 1536,
+      "same_text": 1530,
+      "undo": 1221,
+      "won": 0
+    },
+    "by_history": [
+      {
+        "clean": 407,
+        "lost": 0,
+        "n": 512,
+        "same_correct": 512,
+        "same_first_id": 512,
+        "same_marker_correct": 512,
+        "same_parsed": 512,
+        "same_terminated": 512,
+        "same_text": 511,
+        "undo": 407,
+        "won": 0
+      },
+      {
+        "clean": 407,
+        "lost": 0,
+        "n": 512,
+        "same_correct": 512,
+        "same_first_id": 512,
+        "same_marker_correct": 512,
+        "same_parsed": 512,
+        "same_terminated": 512,
+        "same_text": 510,
+        "undo": 407,
+        "won": 0
+      },
+      {
+        "clean": 407,
+        "lost": 0,
+        "n": 512,
+        "same_correct": 512,
+        "same_first_id": 512,
+        "same_marker_correct": 512,
+        "same_parsed": 512,
+        "same_terminated": 512,
+        "same_text": 509,
+        "undo": 407,
+        "won": 0
+      }
+    ],
+    "different_width": {
+      "clean": 42,
+      "lost": 0,
+      "n": 54,
+      "same_correct": 54,
+      "same_first_id": 54,
+      "same_marker_correct": 54,
+      "same_parsed": 54,
+      "same_terminated": 54,
+      "same_text": 48,
+      "undo": 42,
+      "won": 0
+    },
+    "same_batch": {
+      "clean": 1141,
+      "lost": 0,
+      "n": 1440,
+      "same_correct": 1440,
+      "same_first_id": 1440,
+      "same_marker_correct": 1440,
+      "same_parsed": 1440,
+      "same_terminated": 1440,
+      "same_text": 1440,
+      "undo": 1141,
+      "won": 0
+    }
+  },
+  "slot_results": [
+    {
+      "actions_changed": 90,
+      "certified": 0,
+      "coarse": 882,
+      "fine": 886,
+      "fixes_c": 441,
+      "fixes_f": 445,
+      "hi": 0.390625,
+      "k": 8,
+      "lo": -0.078125,
+      "losses": 38,
+      "model": "g9",
+      "net": 4,
+      "pp": 0.15625,
+      "same": 27,
+      "score_gain": 0.3267274338625993,
+      "spoils_c": 2,
+      "spoils_f": 2,
+      "wins": 42
+    },
+    {
+      "actions_changed": 558,
+      "certified": 0,
+      "coarse": 1291,
+      "fine": 1332,
+      "fixes_c": 852,
+      "fixes_f": 891,
+      "hi": 2.2265625,
+      "k": 16,
+      "lo": 0.9765625,
+      "losses": 214,
+      "model": "g9",
+      "net": 41,
+      "pp": 1.6015624999999998,
+      "same": 0,
+      "score_gain": 16.750245927676026,
+      "spoils_c": 4,
+      "spoils_f": 2,
+      "wins": 255
+    },
+    {
+      "actions_changed": 0,
+      "certified": 64,
+      "coarse": 2136,
+      "fine": 2136,
+      "fixes_c": 1698,
+      "fixes_f": 1698,
+      "hi": 0.0,
+      "k": 32,
+      "lo": 0.0,
+      "losses": 0,
+      "model": "g9",
+      "net": 0,
+      "pp": 0.0,
+      "same": 64,
+      "score_gain": 0.0,
+      "spoils_c": 5,
+      "spoils_f": 5,
+      "wins": 0
+    }
+  ],
+  "stress": {
+    "gap": 137,
+    "omit_pp": [
+      70.83333333333333,
+      72.61904761904762,
+      68.45238095238095,
+      69.04761904761905,
+      76.19047619047619,
+      71.42857142857143,
+      68.45238095238095,
+      73.80952380952381
+    ],
+    "totals": {
+      "clean": 150,
+      "fix_off": 7,
+      "fix_on": 1,
+      "loss_off": 10,
+      "loss_on": 147,
+      "n": 192,
+      "net_damage_gap": 137,
+      "off": 147,
+      "off_detect": 192,
+      "on": 4,
+      "on_detect": 192
+    }
+  }
+}

@@ -1,0 +1,351 @@
+{
+  "unit_extrema": 560,
+  "g9": {
+    "forced": {
+      "menu": [
+        "obj",
+        "link",
+        "digit"
+      ],
+      "n": 1536,
+      "source": {
+        "cells": 3,
+        "min": -273,
+        "actual": 45,
+        "max": 273,
+        "both_signs": true,
+        "within_batch_bills_certified": false,
+        "reassigned_for_min": [
+          1000,
+          1005
+        ],
+        "reassigned_for_max": [
+          964,
+          1000
+        ]
+      },
+      "budget": {
+        "cells": 384,
+        "min": -164,
+        "actual": 45,
+        "max": 210,
+        "both_signs": true,
+        "within_batch_bills_certified": true,
+        "reassigned_for_min": [
+          868,
+          534
+        ],
+        "reassigned_for_max": [
+          492,
+          852
+        ]
+      },
+      "relative": {
+        "cells": 7,
+        "min": 45,
+        "actual": 45,
+        "max": 45,
+        "both_signs": false,
+        "within_batch_bills_certified": false,
+        "reassigned_for_min": [
+          1025,
+          983
+        ],
+        "reassigned_for_max": [
+          999,
+          1018
+        ]
+      }
+    },
+    "optional_role_direct": {
+      "menu": [
+        "base",
+        "obj",
+        "link",
+        "digit",
+        "full"
+      ],
+      "n": 2560,
+      "source": {
+        "cells": 5,
+        "min": -280,
+        "actual": 97,
+        "max": 418,
+        "both_signs": true,
+        "within_batch_bills_certified": false,
+        "reassigned_for_min": [
+          358,
+          921
+        ],
+        "reassigned_for_max": [
+          356,
+          949
+        ]
+      },
+      "budget": {
+        "cells": 865,
+        "min": -16,
+        "actual": 97,
+        "max": 228,
+        "both_signs": true,
+        "within_batch_bills_certified": true,
+        "reassigned_for_min": [
+          130,
+          496
+        ],
+        "reassigned_for_max": [
+          156,
+          535
+        ]
+      },
+      "relative": {
+        "cells": 29,
+        "min": 97,
+        "actual": 97,
+        "max": 97,
+        "both_signs": false,
+        "within_batch_bills_certified": false,
+        "reassigned_for_min": [
+          988,
+          981
+        ],
+        "reassigned_for_max": [
+          560,
+          1208
+        ]
+      }
+    },
+    "confidence": {
+      "menu": [
+        "base",
+        "obj",
+        "link",
+        "digit",
+        "full"
+      ],
+      "n": 2560,
+      "source": {
+        "cells": 5,
+        "min": -257,
+        "actual": 66,
+        "max": 342,
+        "both_signs": true,
+        "within_batch_bills_certified": false,
+        "reassigned_for_min": [
+          358,
+          806
+        ],
+        "reassigned_for_max": [
+          356,
+          842
+        ]
+      },
+      "budget": {
+        "cells": 865,
+        "min": -58,
+        "actual": 66,
+        "max": 190,
+        "both_signs": true,
+        "within_batch_bills_certified": true,
+        "reassigned_for_min": [
+          130,
+          572
+        ],
+        "reassigned_for_max": [
+          156,
+          596
+        ]
+      },
+      "relative": {
+        "cells": 29,
+        "min": 66,
+        "actual": 66,
+        "max": 66,
+        "both_signs": false,
+        "within_batch_bills_certified": false,
+        "reassigned_for_min": [
+          988,
+          822
+        ],
+        "reassigned_for_max": [
+          560,
+          822
+        ]
+      }
+    }
+  },
+  "q8": {
+    "forced": {
+      "menu": [
+        "obj",
+        "link",
+        "digit"
+      ],
+      "n": 1536,
+      "source": {
+        "cells": 3,
+        "min": -240,
+        "actual": 2,
+        "max": 240,
+        "both_signs": true,
+        "within_batch_bills_certified": false,
+        "reassigned_for_min": [
+          992,
+          998
+        ],
+        "reassigned_for_max": [
+          990,
+          1051
+        ]
+      },
+      "budget": {
+        "cells": 384,
+        "min": -155,
+        "actual": 2,
+        "max": 155,
+        "both_signs": true,
+        "within_batch_bills_certified": true,
+        "reassigned_for_min": [
+          832,
+          516
+        ],
+        "reassigned_for_max": [
+          462,
+          879
+        ]
+      },
+      "relative": {
+        "cells": 6,
+        "min": 2,
+        "actual": 2,
+        "max": 2,
+        "both_signs": false,
+        "within_batch_bills_certified": false,
+        "reassigned_for_min": [
+          990,
+          989
+        ],
+        "reassigned_for_max": [
+          978,
+          1043
+        ]
+      }
+    },
+    "optional_role_direct": {
+      "menu": [
+        "base",
+        "obj",
+        "link",
+        "digit",
+        "full"
+      ],
+      "n": 2560,
+      "source": {
+        "cells": 5,
+        "min": -322,
+        "actual": 55,
+        "max": 397,
+        "both_signs": true,
+        "within_batch_bills_certified": false,
+        "reassigned_for_min": [
+          438,
+          649
+        ],
+        "reassigned_for_max": [
+          412,
+          626
+        ]
+      },
+      "budget": {
+        "cells": 861,
+        "min": -69,
+        "actual": 55,
+        "max": 146,
+        "both_signs": true,
+        "within_batch_bills_certified": true,
+        "reassigned_for_min": [
+          254,
+          338
+        ],
+        "reassigned_for_max": [
+          218,
+          345
+        ]
+      },
+      "relative": {
+        "cells": 28,
+        "min": 55,
+        "actual": 55,
+        "max": 55,
+        "both_signs": false,
+        "within_batch_bills_certified": false,
+        "reassigned_for_min": [
+          508,
+          1272
+        ],
+        "reassigned_for_max": [
+          1147,
+          701
+        ]
+      }
+    },
+    "confidence": {
+      "menu": [
+        "base",
+        "obj",
+        "link",
+        "digit",
+        "full"
+      ],
+      "n": 2560,
+      "source": {
+        "cells": 5,
+        "min": -294,
+        "actual": 79,
+        "max": 409,
+        "both_signs": true,
+        "within_batch_bills_certified": false,
+        "reassigned_for_min": [
+          438,
+          764
+        ],
+        "reassigned_for_max": [
+          412,
+          768
+        ]
+      },
+      "budget": {
+        "cells": 861,
+        "min": -57,
+        "actual": 79,
+        "max": 198,
+        "both_signs": true,
+        "within_batch_bills_certified": true,
+        "reassigned_for_min": [
+          254,
+          522
+        ],
+        "reassigned_for_max": [
+          218,
+          552
+        ]
+      },
+      "relative": {
+        "cells": 28,
+        "min": 79,
+        "actual": 79,
+        "max": 79,
+        "both_signs": false,
+        "within_batch_bills_certified": false,
+        "reassigned_for_min": [
+          508,
+          758
+        ],
+        "reassigned_for_max": [
+          1147,
+          746
+        ]
+      }
+    }
+  }
+}
