@@ -1,8 +1,11 @@
-# Which answer deserves a second pass?
+# Which answers are worth reviewing?
 
-Numerical research data for paired review decisions in controlled language-model lookups. This release includes successful and unsuccessful actions. It measures recovery from experimentally specified changes. The logged exchange positions are not annotations of naturally occurring hallucinations.
+This repository separates two questions: which answer is likely to be wrong, and which answer will improve after review? It contains successful reviews, failures and initially correct answers that a review spoiled.
 
-## Reproduce the main numbers
+* **[Additional analyses and public-table results (S13–S16)](additional_analysis/README.md)**: [analysis ZIP](additional_analysis/DKE_Analysis.zip?raw=true), including controlled reanalyses and scored WikiTableQuestions and WikiSQL records. Run `python -B verify_additional.py` from this directory. The original and exploratory parsing results are kept separate.
+* **[Original controlled release (S12)](https://github.com/Flash-momooo/lm-review-decisions/tree/42d2d5e7da644a35f8eee4b36f5cb34beb1e222d)**: the underlying records are unchanged. The logged exchanges are experimental manipulations, not annotations of the causes of natural hallucinations.
+
+## Reproduce the controlled release
 
 From this directory, use Python 3.12 and NumPy (collection version 2.3.2). No model download, GPU, user credentials, cloud login or network access is needed for the check.
 
@@ -12,7 +15,7 @@ python -B verify.py
 
 The verifier checks the public SHA-256 manifest, verifies the available parents in the historical locks, replays the budget analysis and bounds, refits the small readouts, reconstructs the physical-choice contrast and reruns the matched comparison. It tests the reported results, not a new sample. Do not use Python optimization flags. The historical standalone entry points can require original launch files. Use the top-level verifier for this data-only release.
 
-## How to read the panels
+## How to read the controlled panels
 
 | Directory | Contents | Statistical unit |
 | --- | --- | --- |
